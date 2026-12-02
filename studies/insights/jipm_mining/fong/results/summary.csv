@@ -1,0 +1,7 @@
+stratum,factor,n,JIPM_strict_hit,all_factors_correct,at_least_one_cancellation,true_rank_oracle_JIPM_midpoint,true_midpoint_oracle_JIPM_rank
+stable,both_flip,49,17,17,0,17,49
+stable,both_preserved,656,579,579,0,579,656
+stable,factor_differs_by_repeat,108,42,42,0,42,108
+switch,factor_differs_by_repeat,91,34,34,0,34,91
+switch,midpoint_side,155,76,76,0,76,155
+switch,parent_order,80,54,54,0,54,80

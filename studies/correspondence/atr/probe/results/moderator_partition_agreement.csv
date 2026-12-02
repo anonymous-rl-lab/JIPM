@@ -1,0 +1,9 @@
+direction,group_partition0,group_partition1,n_pairs
+D1_Y2,high,high,7680
+D1_Y2,high,low,205
+D1_Y2,low,high,181
+D1_Y2,low,low,7684
+D2_Y1,high,high,7665
+D2_Y1,high,low,186
+D2_Y1,low,high,209
+D2_Y1,low,low,7690

@@ -1,0 +1,7 @@
+source_year,target_year,search_space,n,original_equal,perfect_selection_hits,largest_possible_gain,min_one_sided_exact_sign_p_if_zero_losses
+2022,2023,guarded_proposals,291,279,281,2,0.25
+2022,2023,eligible_shortlist,291,279,282,3,0.125
+2022,2023,full_shortlist,291,279,285,6,0.015625
+2023,2022,guarded_proposals,291,264,266,2,0.25
+2023,2022,eligible_shortlist,291,264,269,5,0.03125
+2023,2022,full_shortlist,291,264,280,16,1.52587890625e-05

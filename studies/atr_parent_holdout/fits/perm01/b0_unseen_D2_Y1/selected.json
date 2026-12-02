@@ -1,0 +1,20 @@
+{
+  "sync": {
+    "arm": "sync",
+    "we": 0.1,
+    "wd": 1.0,
+    "alpha": 1.0,
+    "dev_mse": 0.1250630395113096,
+    "rank": 1536,
+    "inner_norm": 0.7259559035301208
+  },
+  "independent": {
+    "arm": "independent",
+    "we": 0.1,
+    "wd": 1.0,
+    "alpha": 1.0,
+    "dev_mse": 0.12345774836228456,
+    "rank": 1536,
+    "inner_norm": 0.712341845035553
+  }
+}

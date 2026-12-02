@@ -1,0 +1,18 @@
+{
+  "scope": "synthetic data only; no real experiment files opened",
+  "objective_equivalence_abs_difference": 0.0,
+  "chain_rule_gradient_max_abs_difference": 5.329070518200751e-15,
+  "finite_difference_max_abs_error": 3.345791199649284e-08,
+  "hidden_label_invariance": true,
+  "warmstart_prediction_error": 2.220446049250313e-16,
+  "warmstart_objective_error": 0.0,
+  "continuation_initial_objective": 3.845332217033627,
+  "continuation_final_objective": 3.8453278047751027,
+  "iterations": 30,
+  "success": true,
+  "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "whitened_gradient_inf_norm": 3.577428011325434e-07,
+  "canonical_gradient_inf_norm": 3.5774280074396536e-07,
+  "last_objective_relative_delta": 5.797497499897982e-14,
+  "all_checks_passed": true
+}

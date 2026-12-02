@@ -1,0 +1,100 @@
+{
+  "paper_version": 52,
+  "Fong": {
+    "training_pairs_per_design": 4547,
+    "separate_cell_line_ridge_refits": [
+      {
+        "design_shape": [
+          4547,
+          529
+        ],
+        "separate_fit_max_coefficient_gap": 7.563256468629681e-07,
+        "separate_fit_max_intercept_gap": 9.685576896067971e-09,
+        "native_lsqr_tolerance": 2e-06,
+        "max_relative_objective_gap": 1.741811139766014e-10,
+        "other_response_changed_max_coefficient_gap": 0.0
+      },
+      {
+        "design_shape": [
+          4547,
+          1058
+        ],
+        "separate_fit_max_coefficient_gap": 6.315492231379581e-07,
+        "separate_fit_max_intercept_gap": 9.66222605397471e-11,
+        "native_lsqr_tolerance": 2e-06,
+        "max_relative_objective_gap": 2.667199794359476e-11,
+        "other_response_changed_max_coefficient_gap": 0.0
+      },
+      {
+        "design_shape": [
+          4547,
+          1058
+        ],
+        "separate_fit_max_coefficient_gap": 5.75380447617041e-07,
+        "separate_fit_max_intercept_gap": 4.191263386701949e-10,
+        "native_lsqr_tolerance": 2e-06,
+        "max_relative_objective_gap": 7.826073122885191e-12,
+        "other_response_changed_max_coefficient_gap": 0.0
+      }
+    ],
+    "strict_switch_pairs": 326,
+    "JIPM_hits": 164,
+    "controls": {
+      "tm_legacy_simple": {
+        "comparison_hits": 133,
+        "JIPM_only": 48,
+        "comparison_only": 17
+      },
+      "tm_legacy_add": {
+        "comparison_hits": 131,
+        "JIPM_only": 45,
+        "comparison_only": 12
+      },
+      "end_all_best": {
+        "comparison_hits": 164,
+        "JIPM_only": 13,
+        "comparison_only": 13
+      }
+    }
+  },
+  "Hsp12": {
+    "original_pairs": 144,
+    "exclusive_static_subsets": {
+      "both_parents_held_out": 36,
+      "one_parent_held_out": 56
+    },
+    "original_panel_static_baseline_hits": 99,
+    "observed_trajectory_absolute_margin": {
+      "J": {
+        "both_correct": 113,
+        "true_switches_correct": 21,
+        "switch_budget": 29
+      },
+      "A": {
+        "both_correct": 111,
+        "true_switches_correct": 20,
+        "switch_budget": 29
+      }
+    }
+  },
+  "PARPi": {
+    "anchors_per_direction": 291,
+    "common_anchor_partner_records": 12458,
+    "fixed_anchor_method_direction_comparisons": 2328,
+    "target_dual_repeat_hits": {
+      "equal": [
+        279,
+        264
+      ],
+      "functional_disagree": [
+        277,
+        263
+      ]
+    },
+    "source_batch_gains_rescored": {
+      "target_ties": 3,
+      "target_losses": 1
+    }
+  },
+  "status": "PASS"
+}

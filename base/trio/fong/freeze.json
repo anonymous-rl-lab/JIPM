@@ -1,0 +1,37 @@
+{
+  "name": "PaD Fong",
+  "version": "1.0",
+  "scope": "Fong two-context day-9 parental resemblance, two early culture repeats",
+  "selected_model": "vr_decomp_main_5",
+  "source_alias": "vr_primary",
+  "ridge_alpha": 5,
+  "feature_scale_clip": [
+    -7,
+    7
+  ],
+  "secondary_feature_factor": 0.35,
+  "guide_signature_factor": 0.5,
+  "direction_threshold": 0,
+  "tie_policy": "zero is unassigned and does not count as correct",
+  "fit_partition": "folds 2, 3 and 4",
+  "primary_comparators": [
+    "tm_legacy_simple",
+    "tm_legacy_add"
+  ],
+  "mechanism_ablation": "end_all_best",
+  "parent_release_sha256": "db67b87d83e401e290142ecda1162ed0afbe408a4d36830c4e238031458df2dc",
+  "parent_release_file_id": "libfile_fde3_f-11eeef88b9e88191bcfda2080fa27d55_008c882b492081918e6a92cecc3aebfd",
+  "upstream_sha256": {
+    "n10_vary/vary.py": "53e2e3c3ef46581f4e21f6b0f06ad9b437a8f6e9c5868c286d550920f154aef0",
+    "n10_temporal/temporal.py": "26810f509ff8966a7470e5f61226012189b080e7dba6d3645b0ea29b676a4b75",
+    "n10_repeats/train.py": "9f348d04558fe9375bb4c3d19b0345babcb5e5b2fd4ab75ead160302d4b2208b",
+    "n10_physical/run.py": "f18fb4c8c9db77a837c3c8d2afe8b406ba8ab421167cd7d6650125635b09673b",
+    "n10_score/score.py": "479daa75cdbe6c2c3a3324d821c657c9a841b2dad5ca8091c5d464c51f444e27",
+    "n10_vary/fong2024/choices.json": "54d21485783271e771a84f40180afb9f49787db80211820301e9e479a0eea772",
+    "next9_score/fong2024/early.csv.gz": "38fccfae4be25efec1a8fc3109fb1516b1335a19780d702664f54cde3ff70245",
+    "next9_score/fong2024/late_train.csv.gz": "25e02c604c1e91c9b23b9e7eb72d62f4923b622e5b595249b122b2e77b26aaff",
+    "next9_score/fong2024/folds.csv": "b3127a566b3db75583181aaf92dfd04f2dc421bb2ff0d70e5f3e433d857e5d31",
+    "next9_score/fong2024/metadata.json": "037eac8092f665c1e6a5dd60c85578f509e908511bcc56547834f66223f52c82",
+    "n10_release/results/fong2024/predictions_0.csv.gz": "d90f2212565d5d0f5bd483b3a23d118f016d5901713d03b651760e3991070dd0"
+  }
+}

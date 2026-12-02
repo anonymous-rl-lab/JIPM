@@ -1,0 +1,53 @@
+{
+  "2022": {
+    "source_training_sha256": "43b9ce91286e47b2bb9376f3b026daf8165fdb700485833863a66937845ced55",
+    "source_rows": 36807,
+    "blocked_query_overlap": 0,
+    "query_pairs_checked": 6487,
+    "source_cv_sha256": "db510fb609eb2e719855aafcc1b91bd3a2061f3ffb05b61aaaedc08dcc8fad22",
+    "settings": {
+      "(1, 2)": [
+        4,
+        8,
+        1.0
+      ],
+      "(1,)": [
+        4,
+        64,
+        1.0
+      ],
+      "(2,)": [
+        4,
+        8,
+        1.0
+      ]
+    }
+  },
+  "2023": {
+    "source_training_sha256": "b95487699b1588beabf8f31cf249253bebe9bc050531beabd561a5faad296357",
+    "source_rows": 35408,
+    "blocked_query_overlap": 0,
+    "query_pairs_checked": 6487,
+    "source_cv_sha256": "117b7fb3abee64aa6e4331f1c726af399682344beca42677e8710022042a919e",
+    "settings": {
+      "(1, 2)": [
+        4,
+        64,
+        1.0
+      ],
+      "(1,)": [
+        4,
+        8,
+        1.0
+      ],
+      "(2,)": [
+        4,
+        64,
+        1.0
+      ]
+    }
+  },
+  "model_sha256": "9c3794c206358f504504c36ee3ca546792cbea03b0263baea2f851038e0c4c9a",
+  "nominations_sha256": "e6dbe1da2338e52a7cf5f4ea442e22d1336cf653b293ba40a07d429fd775f101",
+  "protocol_sha256": "340acdfbdb46b8d3eff4a2409dadc9db47f6c20a69712fcb8cfeda6b9c254c8e"
+}

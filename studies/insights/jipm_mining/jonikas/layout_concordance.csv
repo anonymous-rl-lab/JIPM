@@ -1,0 +1,13 @@
+panel,scope,n_comparisons,with_expression_net,without_expression_net,net_four_arm,G
+Jonikas_all,all,3087,556.0,-29.0,585.0,0.18950437317784258
+Jonikas_all,same_pair,21,3.0,-1.0,4.0,0.19047619047619047
+Jonikas_all,different_pairs_same_layout,866,148.0,-28.0,176.0,0.20323325635103925
+Jonikas_all,different_pairs_different_layout,2200,405.0,0.0,405.0,0.18409090909090908
+Jonikas_annotated,all,441,49.0,-17.0,66.0,0.14965986394557823
+Jonikas_annotated,same_pair,21,3.0,-1.0,4.0,0.19047619047619047
+Jonikas_annotated,different_pairs_same_layout,152,20.0,-20.0,40.0,0.2631578947368421
+Jonikas_annotated,different_pairs_different_layout,268,26.0,4.0,22.0,0.08208955223880597
+Biochemical47,all,2209,0.0,0.0,0.0,0.0
+Biochemical47,same_pair,47,0.0,0.0,0.0,0.0
+Biochemical47,different_pairs_same_layout,1202,0.0,0.0,0.0,0.0
+Biochemical47,different_pairs_different_layout,960,0.0,0.0,0.0,0.0

@@ -1,0 +1,9 @@
+{
+  "ATR_effects_sha256": "7519702d6d8d988976a57fd2c1be06bddd8e2747ada844a41cc3528c77921c2a",
+  "PARPi_summary_sha256": "97ced297f8100a15a1e5b6ad5d983a6d01c74968a5236fd2640ae70de8c15cbf",
+  "chart_data_sha256": "822c43c62ab40d7c363dcfaedc8b4381c15732af985f531a76e5b771f79a14ca",
+  "n_effects": 6,
+  "gain_ratio_max_abs_difference_pct": 1.1102230246251565e-14,
+  "range_definition": "central 95% descriptive paired gene-node reweighting range",
+  "font": "DejaVu Sans, Bitstream Vera Fonts license and DejaVu public-domain changes."
+}

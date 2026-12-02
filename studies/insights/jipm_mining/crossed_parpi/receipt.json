@@ -1,0 +1,8 @@
+{
+  "n": 25488,
+  "n_seeds": 12,
+  "max_reference_error": 1.5977441591985553e-11,
+  "max_crossed_reencode_kernel_error": 0.0,
+  "sha256": "0a7cd8b995cecbc6a18b8479a6fafcfe54fae77696ffbc9267b0609e9fbeea44",
+  "eval_outcomes_read": false
+}

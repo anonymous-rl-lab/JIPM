@@ -1,0 +1,8 @@
+{
+  "scientific_task": "Costanzo perturbation-induced expression response asymmetry, 657 published pairs",
+  "model": "Use the frozen v43 PaD and its original matched additive control as released. Keep the original prepared measurements, scales, training procedure, five outer endpoint-disjoint folds, candidate grids, one-standard-error rule and >=0 convention.",
+  "decision": "For each outer fold, generate one independent prediction from each original learner for each eligible outer-training pair via endpoint-disjoint inner cross-validation. Each learner independently reruns its standard hyperparameter selection strictly within the relevant inner training set, using the remaining endpoint-disjoint groups. Count inner corrections G and harms H among PaD/additive disagreements. Permit the original PaD prediction in the outer fold only if G>H; otherwise use original additive. No margin threshold, alternative tie rule or further search.",
+  "leakage_controls": "All fit and selection indices exclude both genes of the inner query fold as well as the outer test fold. Outer predictions and reference labels join to the persisted gate only in the scoring step. Source measurements use the same historically prepared matrix as v43; this diagnostic changes only the decision rule.",
+  "readouts": "Total and per-fold correct, raw PaD beneficial and harmful overrides kept/blocked relative to additive, gated rescues/losses versus v43 PaD, gene-pair ledger and full-fallback audit. Historical panels have already been used to develop the protocol.",
+  "eligibility": "No outer-scale change or denoiser. This is a single prespecified diagnostic sensitivity, with no evaluation-driven model selection."
+}

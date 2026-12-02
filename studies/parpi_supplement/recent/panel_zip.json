@@ -1,0 +1,101 @@
+{
+  "jipm_top3/inputs/truth_2022.csv.gz": {
+    "time": [
+      2026,
+      12,
+      1,
+      7,
+      4,
+      34
+    ],
+    "attr": 25165824
+  },
+  "jipm_top3/inputs/truth_2023.csv.gz": {
+    "time": [
+      2026,
+      12,
+      1,
+      7,
+      4,
+      34
+    ],
+    "attr": 25165824
+  },
+  "jipm_top3/inputs/features_2022.csv.gz": {
+    "time": [
+      2026,
+      12,
+      1,
+      7,
+      4,
+      36
+    ],
+    "attr": 25165824
+  },
+  "jipm_top3/inputs/features_2023.csv.gz": {
+    "time": [
+      2026,
+      12,
+      1,
+      7,
+      4,
+      36
+    ],
+    "attr": 25165824
+  },
+  "jipm_top3/results/scored_nominations.csv.gz": {
+    "time": [
+      2026,
+      12,
+      1,
+      7,
+      4,
+      36
+    ],
+    "attr": 25165824
+  },
+  "jipm_top3/history/original_27.csv": {
+    "time": [
+      2026,
+      12,
+      1,
+      7,
+      4,
+      36
+    ],
+    "attr": 25165824
+  },
+  "jipm_top3/inputs/provenance.md": {
+    "time": [
+      2026,
+      12,
+      1,
+      7,
+      4,
+      36
+    ],
+    "attr": 25165824
+  },
+  "jipm_top3/inputs/receipt.json": {
+    "time": [
+      2026,
+      12,
+      1,
+      7,
+      4,
+      36
+    ],
+    "attr": 25165824
+  },
+  "jipm_top3/PROTOCOL.md": {
+    "time": [
+      2026,
+      12,
+      1,
+      7,
+      4,
+      36
+    ],
+    "attr": 25165824
+  }
+}

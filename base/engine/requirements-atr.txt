@@ -1,0 +1,2 @@
+-r requirements-paper.txt
+h5py==3.16.0

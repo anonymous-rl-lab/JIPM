@@ -1,0 +1,23 @@
+{
+  "confirmation_input_sha": "a3582ede76f7653ec9ad6b4930af37ecfd8a3553b9edc913261ddb5cfcfe9430",
+  "decision_lock_sha": "28cc2132a4f176c9880a068e519835bcc09a599145cb6294f474d923f74063f7",
+  "confirmation_n": 3860,
+  "selection_status": "fallback_original",
+  "trained_rule": {
+    "n": 3860,
+    "correct": 3682,
+    "repairs_vs_B": 1803,
+    "harms_vs_B": 46,
+    "old_repairs_retained": 1803,
+    "old_repairs_lost": 0,
+    "old_harms_prevented": 0,
+    "old_harms_retained": 46,
+    "new_repairs": 0,
+    "new_harms": 0,
+    "net_correct_vs_old": 0,
+    "rule": "development_chosen"
+  },
+  "unique_ids": 3860,
+  "seed_count": 10,
+  "both_exact_targets": false
+}

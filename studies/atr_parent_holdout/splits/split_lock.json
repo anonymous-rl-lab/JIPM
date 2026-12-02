@@ -1,0 +1,36 @@
+{
+  "protocol_date": "2026-11-30",
+  "seed": 2026113019,
+  "quality_fields": [
+    "log_cells",
+    "response_rms",
+    "source_fold_expr",
+    "expression_missing_fraction"
+  ],
+  "population": 15750,
+  "test_pairs": 5191,
+  "test_genes": 178,
+  "quality_design": "Select three balanced blocks from 4096 seeded partitions using only original map, fixed donor maps and RNA QC. Choose matched-size substitute pool with same search, then Hungarian-match individual roles using genuine QC. Inner common holdout and matched controls use the same partition objective.",
+  "train_support": "Across warm and cold, retain only matched present edges of target-or-substitute x common, plus common x common. Other pairs outside these categories are unused. Actual pairs missing in either mapped arm are removed in both, before fitting.",
+  "inner_design": "One third of common parents supply the same inner validation pairs. Cold excludes every row involving these parents; warm excludes matched substitutes, keeping validation parents with other genes. Full outer fit restores buffered rows in both arms.",
+  "sd_definition": "Signed difference in paired-training endpoint-occurrence means divided by the SD among all 178 genuine genes (source RNA-QC variables after log1p of cell count).",
+  "pca_min_train_genes": 99,
+  "input_sha256": {
+    "eligibility_ids_source_csv": "8591439d1776cce5327532448fc02af67e5a09182a68ae9d78a462f56a96a984",
+    "gene_quality_csv": "21bf845be75cc74ac25addf450a54b245782319cd536089f03f78f7d131cbe82",
+    "mapping_csv": "b85bf10e14d042a381ae47f44260613c80d4344d91fefc68943916679cd4a3cf",
+    "original_universe_file": "a91819f788f3aa6945ebe513992a1bce92cb1625b8d9cdac8de2d1f7c711be37"
+  },
+  "split_sha256": {
+    "prepared/protocol/splits/b0_seen.json": "cc2e12f81e9c6ca46728f798694cb3d61b98911b5371b9639920c960b19f876b",
+    "prepared/protocol/splits/b0_unseen.json": "6e7f216a98f896a76bbc827055b4341fa43590056cb5cb8fef451c5b9b1659cc",
+    "prepared/protocol/splits/b1_seen.json": "d505ef94753809b108d31fb4c1c22e2e6c7707a8b6637fb65cf69ebc833b35b2",
+    "prepared/protocol/splits/b1_unseen.json": "f8fe7c96a836bcdd396017aaf85014c8658884deb6d8aeee6c32034cf3e25464",
+    "prepared/protocol/splits/b2_seen.json": "150a16d40f08771cf34825d03bda755d2884f0d006977356f47b863cb98f6755",
+    "prepared/protocol/splits/b2_unseen.json": "c6c055686c70bada6d06d4c50808f70bb8d367d904cf788c5362d49e79452854",
+    "splits/split_summary.tsv": "92ac6a533cca32a67d8acddfac12d3778fcc317158e80871438096692e16d19b",
+    "splits/gene_roles.tsv": "d7d018ce2b52572d5d8a65294044402b2c515503b54d5c8b95ef97079f94f2ad",
+    "splits/qc_balance.tsv": "87b6719501c68f195bfab1aab7823db65f6a096d2da38ec887d2af3074045ca4"
+  },
+  "builder_sha256": "fb4c36e4a69794d81dd782acc4c2d835e0f665979e16711a2a1b2872b72066a2"
+}

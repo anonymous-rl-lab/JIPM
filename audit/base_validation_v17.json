@@ -1,0 +1,1023 @@
+{
+  "status": "PASS",
+  "code_release": 17,
+  "paper_release": 52,
+  "environment": {
+    "python": "3.12.16",
+    "system": "Linux",
+    "machine": "x86_64",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "native_engine_archive": {
+    "files_verified_against_internal_manifest": 1008,
+    "verified_uncompressed_bytes": 11422687,
+    "sha256": "89ea5368f8556e1d356b8e28a4f7fc6909045f4a03ac0df32f0846dcac090e2a"
+  },
+  "primary_studies": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "fong",
+    "atr",
+    "parpi"
+  ],
+  "additional_historical_comparator": "partner",
+  "passed": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "fong",
+    "atr",
+    "parpi",
+    "partner"
+  ],
+  "pending": [],
+  "executions": {
+    "e1": {
+      "command_executed": "python reproduce.py base five --out ../five-results (E1 stage)",
+      "receipt": {
+        "status": "PASS",
+        "conditions": 6,
+        "blocks": 30,
+        "formal_fits": 120,
+        "formal_test_rows": 122880,
+        "formal_training_rows": 15360,
+        "family_size": 30,
+        "alpha": 0.05,
+        "B1_rows": 36864,
+        "B1_all_decompressed_original_csv_bytes_exact": true,
+        "B1_max_abs_score_difference": 0.0,
+        "B1_worst_risk_upper_bound": 0.09533714438413697,
+        "B1_additive_floor": 0.16361201644815632,
+        "B1_min_certification_gap_pp": 6.827487206401934,
+        "all_120_original_cell_metrics_exact": true,
+        "all_30_train_test_streams_and_fit_selections_match_reference": true,
+        "B1_to_B6_reference_mode": "B1 original predictions available; B2-B6 original per-block metrics and selections.",
+        "Dplus_source": "Published implementation reconstructing original generator and inputs. Original historical per-instance comparator unavailable.",
+        "Dplus_aggregate_additive_D": 3762,
+        "Dplus_aggregate_additive_expanded": 0,
+        "Dplus_test_rows": 12288,
+        "calibration_levels": [
+          {
+            "id": "noise1",
+            "relative_scale": 0.003,
+            "omega_P": 0.006499787802483789,
+            "omega_D": 0.013064891303191559,
+            "classification_budget_confirmed": true,
+            "auc_budget_confirmed": false
+          },
+          {
+            "id": "noise2",
+            "relative_scale": 0.01,
+            "omega_P": 0.021665959341612633,
+            "omega_D": 0.0435496376773052,
+            "classification_budget_confirmed": true,
+            "auc_budget_confirmed": false
+          }
+        ],
+        "noise_calibration_recomputed": true,
+        "payload_sha256": {
+          "Dplus_error_counts.csv": "116d868248f863afb2bcefba79f277887c90171cdbeb7fc0a767417dad27bcec",
+          "Dplus_seed17_reconstructed_predictions.csv.gz": "a9c31d4f2bbda9a1809741d12b0708fc8f4b4304126e6cdfca0c4b895605bf76",
+          "Dplus_seed29_reconstructed_predictions.csv.gz": "deb9cdb96c834effdcb34e93d1077110fad51c7f2920e1be630b06a943b71743",
+          "Dplus_seed43_reconstructed_predictions.csv.gz": "194baa995cb618e0e496360a63dd975039b1b04cf1443324f92e7944df658143",
+          "calibration.csv": "edae799a87fe67803237d54a13560430f9cbafed8c606e6f22a059a7242f7a15",
+          "directions.csv.gz": "4acc78ab86b50766b1a609700294c223c232e672685bc7d52b52ed2be4a6260e",
+          "formal_models.csv": "a7d4779aa1da7aed419e81fd67653d9c3765928d08049a0cf232da84bc3a7c3d",
+          "paired_changes.csv": "190986ed1a8b3ff87cd2d4e4ebd77adb578e935140d09846baefd66f84449c0f",
+          "population_risks.csv": "fdedc7e58104bced8fb7f06f054d0476bee0cb83bf91dd96c87f410f23b260fe",
+          "predictions_sha256.json": "5d3a8b56a42db529f0bf7711ab606c6edec00fcab68d931582d98838360a623e",
+          "report.json": "57b4be60b229ad9e849c68122c1b99d7b5ef46f7060ce9a9e72e8d74b9323988"
+        }
+      }
+    },
+    "e2": {
+      "command_executed": "python reproduce.py base e2 --out ../e2-results",
+      "receipt": {
+        "status": "PASS",
+        "unmasked_statistical_n": 10240,
+        "unmasked_scm_n": 3860,
+        "selected_rule": "fallback_original",
+        "original_float64_and_decisions_exact": true,
+        "payload_sha256": {
+          "guarded/results/confidence_and_consensus_diagnostic.csv": "ed05159078a5a3b51e1ed65f60348ab550118915c9be8711b69a3c402c97a445",
+          "guarded/results/confirmation_by_seed.csv": "3e395314f22091ed59f1b70d0ffac46652736377e9772c777ae0214c014d1a46",
+          "guarded/results/confirmation_ledger.csv.gz": "3092ce2ef6c0a78788cf542650c4b8d1a72e90148edfd9d76f7118073542fb6d",
+          "guarded/results/confirmation_rules.csv": "b20115be1a36c2511e55b192c5bcbe3159d48c78d31da8ae375469ebc58f7c0b",
+          "guarded/results/development_rules.csv": "1ed3bdd1ba90e0864436f8f5ad68016c2dcfa384a8e061cfd44bc7f98042a73f",
+          "results/confirmations.csv": "550201108638e609e42e47cf7a0bfd167dd42b5b04d2db30ed10ae205a8fdb72",
+          "results/paired_controls/same_world_controls.csv": "7bb93e7ec2ea2508ebf24245873f06098f20f438fb2a143a80e4d9610f280894",
+          "results/paired_controls/same_world_controls_ledger.csv.gz": "d6ac894b55b8e101e1a2a86f9e9cf3bdc02da9836d95522b0371b543360dd8af",
+          "results/primary_simulation_ledger.csv.gz": "cc2f8d3beb70f7ef4f87efd166471838e843d4103052a83292db0e71a1ec4357"
+        }
+      }
+    },
+    "e3": {
+      "command_executed": "python base/experiments/frozen_five/E3_E4/replay.py --study e3 --engine <private restored engine> --output ../jonikas-results",
+      "receipt": {
+        "status": "PASS",
+        "study": "e3",
+        "retained_csv_tables": 21,
+        "csv_text_byte_exact": 21,
+        "table_rows": {
+          "entries/jonikas_paired.csv": 168,
+          "entries/jonikas_unified_predictions.csv": 168,
+          "entries/jonikas_exchange.csv": 168,
+          "native/jblock/double/metrics.csv": 2,
+          "native/jblock/double/predictions.csv": 168,
+          "native/jblock/joint/jonikas_J_predictions.csv": 168,
+          "native/layout/layout/paired_contrasts.csv": 6,
+          "native/layout/layout/panel_metrics.csv": 4,
+          "native/layout/layout/panel_predictions.csv": 168,
+          "native/layout/layout/simulation_auc.csv": 9,
+          "native/jonikas_full/native/jonikas/A_match_predictions.csv": 168,
+          "native/jonikas_full/native/jonikas/PaD_predictions.csv": 168,
+          "native/frozen/Jonikas_background_counts.csv": 20,
+          "native/frozen/donor_known21.csv.gz": 210,
+          "curve_checks/profile/annotated_pairs_by_tolerance.csv": 84,
+          "curve_checks/profile/heldout_profile_756.csv": 756,
+          "curve_checks/profile/opposite_calls.csv": 11,
+          "curve_checks/profile/stability_summary.csv": 8,
+          "case_audit/jonikas_168_ordered.csv": 168,
+          "case_audit/jonikas_21_annotated.csv": 21,
+          "case_audit/jonikas_84_objectives.csv": 84
+        },
+        "numeric_comparison": {
+          "absolute_tolerance": 1e-10,
+          "relative_tolerance": 1e-10
+        },
+        "primary": {
+          "jonikas": {
+            "n_rows": 168,
+            "scorable": 21,
+            "unified_native_max_score_error": 3.2429614549300823e-13,
+            "PaD": {
+              "correct": 20,
+              "d_AUROC": 0.8448331713637836,
+              "F_AUROC": 0.8811143505021056
+            },
+            "matched_additive": {
+              "correct": 16,
+              "d_AUROC": 0.7142857142857143,
+              "F_AUROC": 0.8276643990929706
+            },
+            "repaired": [
+              [
+                "ANP1",
+                "MNN2"
+              ],
+              [
+                "ALG6",
+                "ALG5"
+              ],
+              [
+                "ALG12",
+                "ALG9"
+              ],
+              [
+                "ALG6",
+                "ALG9"
+              ]
+            ],
+            "lost": []
+          }
+        },
+        "curve_folds": "archived fold parameters; independent scores recomputed",
+        "curve_diagnostic": {
+          "arms": {
+            "A": {
+              "n_known": 21,
+              "known_correct": 20,
+              "F_auroc": 0.8811143505021056,
+              "d_auroc": 0.8448331713637836
+            },
+            "B": {
+              "n_known": 21,
+              "known_correct": 20,
+              "F_auroc": 0.8824101068999028,
+              "d_auroc": 0.8412698412698412
+            },
+            "C": {
+              "n_known": 21,
+              "known_correct": 20,
+              "F_auroc": 0.8814382896015549,
+              "d_auroc": 0.8483965014577259
+            },
+            "position_only": {
+              "n_known": 21,
+              "known_correct": 21,
+              "F_auroc": 0.8875931324910917,
+              "d_auroc": 0.8435374149659864
+            },
+            "best_nine": {
+              "n_known": 21,
+              "known_correct": 20,
+              "F_auroc": 0.8820861678004536,
+              "d_auroc": 0.8467768059604794
+            }
+          },
+          "margin_changes": {
+            "A_to_position_only": {
+              "better": 10,
+              "worse": 11,
+              "same": 0,
+              "repairs": [
+                "CWH41|ROT2"
+              ],
+              "losses": [],
+              "unannotated_direction_changes": [
+                "ALG9|MNS1",
+                "DOA4|STP22",
+                "HRD1|UBC7"
+              ]
+            },
+            "B_to_position_only": {
+              "better": 11,
+              "worse": 7,
+              "same": 3,
+              "repairs": [
+                "CWH41|ROT2"
+              ],
+              "losses": [],
+              "unannotated_direction_changes": [
+                "ALG9|MNS1"
+              ]
+            },
+            "C_to_position_only": {
+              "better": 12,
+              "worse": 9,
+              "same": 0,
+              "repairs": [
+                "CWH41|ROT2"
+              ],
+              "losses": [],
+              "unannotated_direction_changes": [
+                "ALG8|CWH41"
+              ]
+            },
+            "best_nine_to_position_only": {
+              "better": 10,
+              "worse": 10,
+              "same": 1,
+              "repairs": [
+                "CWH41|ROT2"
+              ],
+              "losses": [],
+              "unannotated_direction_changes": [
+                "ALG8|CWH41",
+                "ALG5|ALG9"
+              ]
+            }
+          },
+          "annotated_stability": {
+            "strict": {
+              "original_nine_mixed": [],
+              "sensitivity_after_appending_mixed": [],
+              "n_appended_point_qualifies_against_original_min": 4
+            },
+            "broad": {
+              "original_nine_mixed": [
+                "CWH41|ROT2"
+              ],
+              "sensitivity_after_appending_mixed": [
+                "CWH41|ROT2"
+              ],
+              "n_appended_point_qualifies_against_original_min": 13
+            }
+          }
+        },
+        "curve_crosscheck": {
+          "checked_ordered_scores": 168,
+          "checked_folds": 84,
+          "max_error_native_vs_independent_solve": 6.536993168992922e-13
+        }
+      }
+    },
+    "e4": {
+      "command_executed": "python reproduce.py base e4 --out ../e4-results",
+      "receipt": {
+        "status": "PASS",
+        "study": "e4",
+        "retained_csv_tables": 36,
+        "csv_text_byte_exact": 36,
+        "table_rows": {
+          "entries/costanzo_paired.csv": 657,
+          "entries/costanzo_unified_predictions.csv": 657,
+          "native/costanzo657/native/costanzo/A_match_predictions.csv": 657,
+          "native/costanzo657/native/costanzo/PaD_predictions.csv": 657,
+          "native/costanzo47/costanzo47_fit/blind_predictions.csv": 47,
+          "native/costanzo47/costanzo47_fit/development_selection.csv": 20,
+          "native/costanzo47/costanzo47_results/all_relations.csv": 47,
+          "native/costanzo47/costanzo47_results/changed_relations.csv": 0,
+          "native/costanzo47/costanzo47_results/four_arm_metrics.csv": 4,
+          "native/costanzo47/costanzo47_results/paired_intervals.csv": 6,
+          "native/costanzo47/costanzo47_results/reserved_truth.csv": 47,
+          "native/costanzo47/costanzo47_results/transition_counts.csv": 18,
+          "native/frozen/lock_23_ledger.csv.gz": 23,
+          "native/frozen/lock_386_ledger.csv.gz": 386,
+          "native/jurkat/development_pair_calls.csv": 1081,
+          "native/jurkat/nominated_pairs.csv": 49,
+          "native/jurkat/selected_pairs.csv": 6,
+          "jurkat_check/ledger/FINAL_49_tracking.csv": 49,
+          "jurkat_check/ledger/K562_denominator_49.csv": 49,
+          "jurkat_check/ledger/K562_six_directional_effects.csv": 24,
+          "jurkat_check/omissions/all_omissions.csv": 330,
+          "jurkat_check/omissions/by_pair.csv": 6,
+          "jurkat_check/omissions/full_data_recount.csv": 6,
+          "jurkat_check/primary/all_nt_components.csv": 21,
+          "jurkat_check/primary/all_nt_pairs.csv": 6,
+          "jurkat_check/primary/primary_components.csv": 21,
+          "jurkat_check/primary/primary_pairs.csv": 6,
+          "verified_foldscale/costanzo/A_match_predictions.csv": 657,
+          "verified_foldscale/costanzo/PaD_predictions.csv": 657,
+          "verified_foldscale/pairs.csv": 657,
+          "case_audit/costanzo_repair_loss_margins.csv": 4,
+          "case_audit/locked_386_five_observed_model_events.csv": 5,
+          "override_support/results/fold_counts.csv": 5,
+          "override_support/results/inner_oof.csv.gz": 2628,
+          "override_support/results/inner_selection.csv": 40,
+          "override_support/results/outer_pair_ledger.csv": 657
+        },
+        "numeric_comparison": {
+          "absolute_tolerance": 1e-10,
+          "relative_tolerance": 1e-10
+        },
+        "primary": {
+          "costanzo": {
+            "n_rows": 657,
+            "scorable": 657,
+            "unified_native_max_score_error": 1.1102230246251565e-15,
+            "PaD": {
+              "correct": 611,
+              "d_AUROC": 0.9751467419570548,
+              "F_AUROC": 0.9751467419570548
+            },
+            "matched_additive": {
+              "correct": 613,
+              "d_AUROC": 0.9753882160636005,
+              "F_AUROC": 0.9753882160636005
+            },
+            "repaired": [
+              [
+                "DAT1",
+                "DEF1"
+              ]
+            ],
+            "lost": [
+              [
+                "GAL80",
+                "IRA2"
+              ],
+              [
+                "MSN2",
+                "TPS2"
+              ],
+              [
+                "ROX1",
+                "TPS2"
+              ]
+            ]
+          }
+        },
+        "gated_calls": {
+          "PaD_ok": 611,
+          "A_match_ok": 613,
+          "gated_ok": 613,
+          "raw_beneficial": 1,
+          "raw_harmful": 3,
+          "rescued_vs_pad": 3,
+          "lost_vs_pad": 1,
+          "new_vs_add": 0,
+          "lost_vs_add": 0,
+          "raw_beneficial_pairs": [
+            "DAT1|DEF1"
+          ],
+          "raw_harmful_pairs": [
+            "GAL80|IRA2",
+            "MSN2|TPS2",
+            "ROX1|TPS2"
+          ],
+          "rescued_vs_pad_pairs": [
+            "GAL80|IRA2",
+            "MSN2|TPS2",
+            "ROX1|TPS2"
+          ],
+          "lost_vs_pad_pairs": [
+            "DAT1|DEF1"
+          ],
+          "new_vs_add_pairs": [],
+          "lost_vs_add_pairs": [],
+          "n": 657,
+          "gates_open": 1,
+          "gates_fallback": 4,
+          "outer_margins_exact_additive": 519,
+          "outer_orientations_equal_additive": 657,
+          "strictly_nested_selector_count": 40,
+          "reference_predictions": {
+            "PaD": "8d99604b3055b26cb8cc1ec55b63cc4c6543af83be49dd64bb065920cd08db95",
+            "A_match": "7b358335e0b9d7e1d52141c7b676e4294886142023887ba1772095abd536afe5"
+          },
+          "gate_seal_sha256": "d0c58e76773d1ac4d342444437c43ff39341ec8c96c264897e49ac1e4818d8ce"
+        },
+        "mask_check": {
+          "all_five_test_label_masks_passed": true,
+          "folds": [
+            {
+              "outer": 0,
+              "masked_outer_evaluation_rows": 149,
+              "inner_model_choices": 8,
+              "inner_predictions_exact": 508,
+              "gate_identical": true
+            },
+            {
+              "outer": 1,
+              "masked_outer_evaluation_rows": 105,
+              "inner_model_choices": 8,
+              "inner_predictions_exact": 552,
+              "gate_identical": true
+            },
+            {
+              "outer": 2,
+              "masked_outer_evaluation_rows": 138,
+              "inner_model_choices": 8,
+              "inner_predictions_exact": 519,
+              "gate_identical": true
+            },
+            {
+              "outer": 3,
+              "masked_outer_evaluation_rows": 159,
+              "inner_model_choices": 8,
+              "inner_predictions_exact": 498,
+              "gate_identical": true
+            },
+            {
+              "outer": 4,
+              "masked_outer_evaluation_rows": 106,
+              "inner_model_choices": 8,
+              "inner_predictions_exact": 551,
+              "gate_identical": true
+            }
+          ],
+          "original_gates_sha256": "beac8565080eb954243348e67ab55418d9f75ca03e257992983a7fc394b770a6"
+        }
+      }
+    },
+    "e5": {
+      "command_executed": "python reproduce.py base e5 --out ../e5-results",
+      "receipt": {
+        "status": "PASS",
+        "tables": [
+          {
+            "table": "native/hsp144_historical_budget.csv.gz",
+            "rows": 50,
+            "columns": 14,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp144_historical_primary_calls.csv.gz",
+            "rows": 720,
+            "columns": 10,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp144_known_endpoint_calls.csv.gz",
+            "rows": 288,
+            "columns": 25,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp144_known_endpoint_metrics.csv.gz",
+            "rows": 6,
+            "columns": 14,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp144_measured_decoder_calls.csv.gz",
+            "rows": 1152,
+            "columns": 25,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp144_measured_decoder_metrics.csv.gz",
+            "rows": 24,
+            "columns": 12,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp144_static_pair_calls.csv.gz",
+            "rows": 144,
+            "columns": 40,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp144_static_pair_count.csv.gz",
+            "rows": 12,
+            "columns": 12,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp36_metrics.csv.gz",
+            "rows": 21,
+            "columns": 11,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp36_pairs.csv.gz",
+            "rows": 36,
+            "columns": 28,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp524_repeat_pair_ledger.csv.gz",
+            "rows": 1145,
+            "columns": 23,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp524_repeat_reference_coverage.csv.gz",
+            "rows": 513,
+            "columns": 6,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp524_repeat_summary.csv.gz",
+            "rows": 30,
+            "columns": 20,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp56_metrics.csv.gz",
+            "rows": 16,
+            "columns": 12,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "native/hsp56_pairs_and_36_revisit.csv.gz",
+            "rows": 92,
+            "columns": 50,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "subexperiment/decoder29_fixes_losses.csv",
+            "rows": 20,
+            "columns": 22,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "subexperiment/decoder29_summary.csv",
+            "rows": 9,
+            "columns": 9,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "subexperiment/early_gate_all_pairs.csv",
+            "rows": 92,
+            "columns": 27,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "subexperiment/early_gate_oof52.csv",
+            "rows": 52,
+            "columns": 8,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "subexperiment/early_gate_oof_grid.csv",
+            "rows": 2,
+            "columns": 6,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "subexperiment/early_gate_sealed92.csv",
+            "rows": 92,
+            "columns": 14,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "subexperiment/early_gate_summary.csv",
+            "rows": 6,
+            "columns": 10,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "transfer/fixes_losses.csv",
+            "rows": 37,
+            "columns": 18,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "transfer/inner52.csv",
+            "rows": 52,
+            "columns": 7,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "transfer/paired92_by_comparator.csv",
+            "rows": 296,
+            "columns": 18,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "transfer/paired_summary.csv",
+            "rows": 18,
+            "columns": 10,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          },
+          {
+            "table": "transfer/sealed92.csv",
+            "rows": 92,
+            "columns": 8,
+            "exact_cells": true,
+            "exact_csv_bytes": true
+          }
+        ],
+        "matched_prediction_locks": 2,
+        "matched_static_fit_audits": 2,
+        "checked_proxy_source_reconstruction": true,
+        "known_endpoint_forecasts_and_blind_forecasts_scored_separately": true,
+        "historical_neural_arm": "archived per-pair scores",
+        "trajectory_proxy_524": "sealed scores, refitted replicate trajectories and rescored",
+        "primary_29_slot_decoder": "nested model refit plus threshold/rank decoding"
+      }
+    },
+    "fong": {
+      "command_executed": "python reproduce.py base fong --out ../fong-results",
+      "receipt": {
+        "status": "PASS",
+        "fold_endpoint_margins": {
+          "0": 10852,
+          "1": 7332
+        },
+        "exact_endpoint_margins": 18184,
+        "fitted_fields_verified": true,
+        "strict_switch": [
+          164,
+          326
+        ],
+        "strict_stable": [
+          638,
+          813
+        ],
+        "all_records": [
+          3723,
+          5426
+        ],
+        "strict_switch_comparisons": {
+          "tm_legacy_simple": {
+            "reference_correct": 133,
+            "candidate_only": 48,
+            "reference_only": 17
+          },
+          "tm_legacy_add": {
+            "reference_correct": 131,
+            "candidate_only": 45,
+            "reference_only": 12
+          },
+          "end_all_best": {
+            "reference_correct": 164,
+            "candidate_only": 13,
+            "reference_only": 13
+          }
+        },
+        "scorecard_rows": 3,
+        "comparator_sign_rows": 16278,
+        "strict_switch_change_records": 148,
+        "relationships_in_ledger": 2713
+      }
+    },
+    "atr": {
+      "command_executed": "python reproduce.py base trio --out ../trio-results (ATR stage)",
+      "receipt": {
+        "status": "PASS",
+        "outer_jobs": 20,
+        "study_genes": 178,
+        "transcripts": 8248,
+        "heldout_predictions_checked": 63000,
+        "unique_pairs_per_direction": 15750,
+        "pair_by_direction_scores_checked": 31500,
+        "exact_score_files": {
+          "summary.csv": "1eb9bc3a2d7de92fe144fa000fae83619be89bbf43a427367c4c74ca2e2b6115",
+          "all_oof.csv.gz": "94347f8d80a81c6f26070c880340269b43111b9ee83139a7a49ba1d42ce3866d",
+          "audit.json": "41ac23640e43ab7092033f28da3477242aa0cb3a2a0ff973c44e8ce9c6a8b81a",
+          "top_changes.csv": "d8b2727cf2edc88ff6a28ff27410794a0a5fecbef4cc1bc4708a9d556a19a80b",
+          "folds.csv": "e657b8635edd7806af4ceabe116544c29bd4b3964e7d21fe2c78527c798341e9",
+          "all_pairs.csv.gz": "fe17fb941285d71db922feb8d118397359e33be6e1487986142877d816290d92"
+        },
+        "verification": "Exact archived SHA-256 for all 20 old-and-new prediction tables and all six scored files",
+        "rna_panel": "All 178 rows used by any of the 20 fits/queries, 8248 expression features each. The 117 unqueried rows have no measurements in this release."
+      }
+    },
+    "parpi": {
+      "command_executed": "python reproduce.py base trio --out ../trio-results (PARPi stage)",
+      "receipt": {
+        "status": "PASS",
+        "prediction_rows": 122442,
+        "replayed_original_mse_count": 198,
+        "primary_nominations": 1174,
+        "repairs_vs_original_PaD": 1,
+        "losses_vs_original_PaD": 1,
+        "archive_input_kind": "Released three-seed fitted predictions, training-pool assignments and labels",
+        "newly_fitted_parameters": 4,
+        "hash_scheme": "SHA-256 of file bytes, gzip outputs after decompression",
+        "verified_outputs": {
+          "partners/anchor_reweighting.json": "146fedde53cb1c45813287bb6c4b3f5d5d38373dce18544bed29664082edf245",
+          "partners/changed_nominations.csv": "ced56be34eeac18a7ebe64489f94bb05b30c86b5d6317681c26dddb31e61c6d8",
+          "partners/comparison_ledger.csv.gz": "caa61774f622195d751f17053671cd422dd35c9f8791bc68f89f3f3349aaed49",
+          "partners/new_and_lost_hits.csv": "e09afd09e9c8cc4831cd48a5f07d1c8cc4520c093824b5fc07e51ad14c651248",
+          "partners/primary_rates.csv": "6eb5c866b4da35862816be82339d4000b6fa19d52058894075a3570cbe804bf3",
+          "partners/reproduction.json": "4ac652546234dcbea70647bdfbc08da48d1d1f08f1c2f1416312f974674e33e2",
+          "partners/scored_ledger.csv.gz": "65616af001d3ae6a3d3609facb75e9d39b3e303c08148d719981281c93c6d321",
+          "partners/seal.json": "41e8d451ab5661cbea6b8d0588679b3dd1d98ec7f5322c5e2267e46b551f5158",
+          "partners/sealed_nominations.csv.gz": "0f4e33f6091e379e499aa88768f17e7fb584d8db51ff2275e973e4bdee24c864",
+          "partners/task_counts.csv": "9a2f7e77143ec18625ca24303ceb82bf8ed0cf421d0dcc3c49c6ade293b72287",
+          "parpi/bootstrap_checks.csv": "2a38be56450864cc1e9f73e0ba741de0f51b9716069bad331608633fdf9933f1",
+          "parpi/coefficients.csv": "e72c60e715f654e491e09146a8cc1ee8dc2907a7cfcd1d3023312da64da6a4ae",
+          "parpi/extreme_pairs.csv": "e6e7a1c9c021eb9d51771af851580b64a3c94d84b6211b0a542d7cda8b373be4",
+          "parpi/metrics.csv": "25f7ab1b60e0d01e0725898c1a6d0537c994932eaf75149b35c3bd73c73c1699",
+          "parpi/pairs_evaluated.csv.gz": "d869a7b2924e815ae14c7382d120bc9ba840d14d2e87286650eef8eeb52dc50e",
+          "parpi/prediction_seal.json": "7c5fa6cd797162cbe04b35246c5ac063c7e2940f4d3e14c1f6e2506e0e553ec9",
+          "parpi/predictions.csv.gz": "ed5e2f8199b78785c4fb8a21f86bc939ff3ef2c42a233b211285095f3f2945b4",
+          "parpi/resplit_replay.csv": "3e070e4893fbaf5d90e697c32aa71ad68cf4d9e1128ec16de43822237c56da88",
+          "parpi/score_audit.json": "fb1f1eca507747563837727720b7ea5daf147e93ed01e8659f91e2aea3f4f0cd",
+          "parpi/three_seed_replay.csv": "69026f94bb54726de979ac7a9535144f98e8d8ae54449f6564d180fa9969c2ba",
+          "parpi/v42_all_10_warm_contrasts.csv": "ad25c83d32c38bb4dd03e694ba9b3b037b1643e4692cebf104cce95558ca882d",
+          "parpi/v42_all_11_original_models.csv": "f65c59b2b8e4e631017f25973ed53dbb0e9f91621679d52be6ec31c0eb122bc6",
+          "partners/v42_partner_verification.json": "346b35f8cd617e05c4b51a57b8994cfd974155bfe7020a33ceed544d10adfd7e"
+        },
+        "primary_decision_comparisons": {
+          "unified_vs_legacy": {
+            "hits": 1113,
+            "changed": 2,
+            "repairs": 1,
+            "losses": 1
+          },
+          "unified_vs_kpmf": {
+            "hits": 1113,
+            "changed": 88,
+            "repairs": 22,
+            "losses": 4
+          },
+          "legacy_vs_kpmf": {
+            "hits": 1113,
+            "changed": 86,
+            "repairs": 21,
+            "losses": 3
+          }
+        },
+        "fitted_gamma_changes_vs_gamma_1": [
+          {
+            "batch": 2022,
+            "direction": "D1_Y2",
+            "anchor": "RAD9A",
+            "gamma_1_partner": "SRSF11",
+            "fitted_gamma_partner": "SMG9",
+            "gamma_1_rank": 5,
+            "fitted_gamma_rank": 20
+          },
+          {
+            "batch": 2023,
+            "direction": "D1_Y2",
+            "anchor": "HUS1",
+            "gamma_1_partner": "CDC25A",
+            "fitted_gamma_partner": "FANCD2",
+            "gamma_1_rank": 7,
+            "fitted_gamma_rank": 3
+          }
+        ],
+        "warm_legacy": "gamma=1 equals v42 full PaD-SR on the original partner pool",
+        "cold_prediction": "refitted matched no-L output used with either warm variant"
+      }
+    },
+    "partner": {
+      "command_executed": "python reproduce.py base partner --out ../partner-results",
+      "receipt": {
+        "status": "PASS",
+        "reference_outputs": {
+          "anchor_ledger.csv": "349336f7ebb1f0cba44e41fc0d30dad8e125c65886af0ac2c06d79081a1e590f",
+          "anchor_ledger_complete_constructs.csv": "42b19b32d8564e115651579041eb2536d181d92cf756a090d641d9609288e170",
+          "anchor_single_control.csv": "3497e2dbe8ad7040ff5acb4b03558275eb4515ce1dc0a06e618025a8c83027a9",
+          "anchor_single_control_summary.csv": "5e605bb2361c36d2e7f1b4687dfa2c16c297bd8a0546d398a37a51863a3da100",
+          "anchor_weights_exact_best.json": "a90c8e8c5125ce61fba0be201558072cff4e3c0010b3bdfe2a8e3e2c20469e16",
+          "anchor_weights_primary.json": "170adfceed3654c1d1b679e1f1d5d57a38654dc58e54ca8d97a3d8f7c638eabe",
+          "crossbatch_anchors.csv": "1bd5e3ddc7408f64f33339f3c8077da0329927305e26f4d52fdc4a8686cc0341",
+          "crossbatch_both_replicates_required.csv": "91051b4a0a5320efcc2c12f7f6809bac19a241de8bb300744836a717c82c1c33",
+          "crossbatch_changes.csv": "95663e8ebb21bc31302e2a9f9c6a907d80745fe2f68c7b89e305214fd97b1552",
+          "crossbatch_separate_replicates.csv": "c39cb40e4c6b598ece8ac55a9bf0fe13b0f648c3d709942e0c3d65097142c24e",
+          "crossbatch_summary.csv": "46da8e1014d68d26ee600ebe305f5099aba16f04248f3a59162b265adf7b50ea",
+          "panel_stability_draws.csv.gz": "a55cbc951bac1ca870010534c4006c182634cbd8dbec13f7abfb845bb59a04df",
+          "panel_stability_joint.csv": "0cec2de8932d0a1d92d95aeac991390662efd1d7106ccf11146e96c2d34dcbcc",
+          "panel_stability_summary.csv": "118498862883959ad5fe024fb3464884f44340620aff496e29bd7965d2061cf9",
+          "repairs_losses.csv": "e575c465e3464d77c0cce047c71730d965a5c73b4811fb28247859d9793f3fa2",
+          "repairs_losses_complete_constructs.csv": "f4134db90d40a8c42619224419028c2946579060008f49d6a2523500802661c8",
+          "single_partner_baseline_ledger.csv": "8963d353cbdb5abc933df6f1837f7e873d52d3e9ad98104889ca6d3224324bb4",
+          "single_partner_baseline_summary.csv": "67092026a31da870416a627cadff140afb5a2ac7b9452c5d3302651e54346497",
+          "task_summary.csv": "c0c8eaf6cee63a7e69cb9d53e204111f8810e62542859125b8033fbd036fcb1b",
+          "task_summary_complete_constructs.csv": "9abdb9821b532ad784eaa4f13bff2599ab029a94a191a2cf5fb4f8bda14d07c9"
+        },
+        "figure7": {
+          "Fig7.pdf": "26f8851c6a3ef12164c20bd3091b6fc8c36b9c09ea31a880f0bcc9fea05f8ea3",
+          "Fig7.png": "e9ffeb11529e22574953a788a34d5cc469daae223e31d2398c756832d99143c5",
+          "Fig7.svg": "96520d989caf0d58bff3b1716799480b387345311f9c59fb750ef307d66b380d"
+        },
+        "comparison": "SHA-256 of exact bytes; gzip CSV compared after decompression."
+      }
+    }
+  },
+  "v16_to_v17_base_changes": [
+    {
+      "path": "base/README.md",
+      "old_sha256": "6c73fde86649868f9e731fbd4c5062656b0707c1bf74204b3ef073e2d0028c80",
+      "new_sha256": "9a10bb16dd917f05a905ffcace07effd807823770ffaea45960141b2d62227fa"
+    },
+    {
+      "path": "base/experiments/frozen_five/E1/README.md",
+      "old_sha256": "acc6bf86346e22a433c84182a51e559af84c7b8ff004d3e524bedfe38b1b3d62",
+      "new_sha256": "92ba17c7938499f997934d88bc5dcc4fa8df4b53b8c5ca12d69ae8a9d069d476"
+    },
+    {
+      "path": "base/experiments/frozen_five/E2/README.md",
+      "old_sha256": "9330098fef7770a44e6c1d05fb35671298036951ad5ce2dc81cbdfa769695f6d",
+      "new_sha256": "1103760ebb429a97d7218124acad861b0ca475588bb1127fac4233c753798737"
+    },
+    {
+      "path": "base/experiments/frozen_five/E3_E4/README.md",
+      "old_sha256": "453fdb85dd8f015b9849d239ea29fbc36bc086f6565d7c3e24205c15948ccf37",
+      "new_sha256": "461120a0d01aa271ab28a6bc091b82a41bc3afebcaa14720fde78e7f68efb5fb"
+    },
+    {
+      "path": "base/experiments/frozen_five/E5/README.md",
+      "old_sha256": "190db2dab5da70c9fdcd519d40cf07c4b743d803241c963ef01090bdfc87b17f",
+      "new_sha256": "d78025315244d8d3db106b4e86dd7c43370a7c2e9b70da11223b6bd56259d95a"
+    },
+    {
+      "path": "base/experiments/frozen_five/RESULTS_CN.md",
+      "old_sha256": "6fdcc85a5d72d8edfd5d52d31fff9a52dfb399d32361b8641ac324cec570484d",
+      "new_sha256": "18bc66246d6d9bfe1ff2836e696819623a4127cf2de5fc9947ac567be5f09f16"
+    },
+    {
+      "path": "base/reproduce.py",
+      "old_sha256": "b5d2def5a2177b48bf47a06247a163a28ed319da015434bbc3fc482ee04e9d77",
+      "new_sha256": "81123bce4c4898a1d589125af80bf440d6d388d41d8b474dd4830a0263ae9e64"
+    },
+    {
+      "path": "base/studies/within_gene_rho/README.md",
+      "old_sha256": "f4d7e85cf2e029161f83cb28a101e9bbec470f5de229fe34e50fc6c63d9ce858",
+      "new_sha256": "0571a5820a3267c77d6343532ef45175adac617f5635599e6dccf53d037598c4"
+    },
+    {
+      "path": "base/studies/within_gene_rho/README_zh.md",
+      "old_sha256": "7477c8b0b2c97a1f16a5e2d51c7eb33c4f8b9f5581afb545a74f7801fbd7050b",
+      "new_sha256": "8e4694dbb6d23c720029e66d147b5eef880c17cecfe24655d3569c554eef41a0"
+    },
+    {
+      "path": "base/studies/within_gene_rho/manifest.json",
+      "old_sha256": "863eb83fc83394a899f53306a52242c5b66d39f80471be68f3c267c9c281f1b6",
+      "new_sha256": "cf5b88e30c0c4c74bc569422e23ce796af9ef73b0627ed44eb057b014b95b36f"
+    },
+    {
+      "path": "base/trio/atr/README.md",
+      "old_sha256": "8f1cf336484040068e3f83c15553c42ce0d6663a2ecbf7153633a148efb51179",
+      "new_sha256": "21871888c2ef68b30261cf83cbc32f5b29fd11be12d463b2075d42a4e4e3b439"
+    },
+    {
+      "path": "base/trio/fong/README.md",
+      "old_sha256": "65fa512c39d2c4db13372f0adee185d75ae2ec4c9f5e48f2ae666bcedfa67fd7",
+      "new_sha256": "819dd79cd3b4aad0eae213f17403fcafb67344380a63ea7b643a665322f58224"
+    },
+    {
+      "path": "base/trio/fong/run.py",
+      "old_sha256": "1b5d71bd935ce6bf51a3d07e6f5f118e32a8bca74bf6e12b99f651d1280d179b",
+      "new_sha256": "6df818ebafb9fbfbe891b592c54af89e3d68e9f899a27d29e7ec5ff9cf70a57b"
+    },
+    {
+      "path": "base/trio/parpi/README.md",
+      "old_sha256": "6cd2c8314f4f162ab09af0b901cd90996f53e876c4afe4a164e136c988806ffc",
+      "new_sha256": "bebb1ec9cf325eaf224673f8d41e4c13ff5abef19f75af4e7159c678eae6c843"
+    }
+  ],
+  "interpretation": {
+    "Fong": "Actual coefficient refit from 4,547 training pairs, prediction and three comparator checks. v17 derives summary counts from the regenerated scorecard.",
+    "Hsp12": "Fold-specific static prediction on subsets of the original 144-pair cohort and decoding measured trajectories are separate protocols. The historical neural comparator uses archived scores.",
+    "ATR": "20 native outer refits conditional on originally selected settings. The stored source-additive predictions supply the comparator.",
+    "PARPi": "Four parameters refitted from training-pool scores. Native results use sealed historical predictions to derive comparison errors and partner calls.",
+    "Jonikas": "Primary fits from data. Secondary curve scoring uses archived fold coefficients.",
+    "Scope": "The nested engine hash catalogue describes a historical source tree. Root MANIFEST.json covers the current delivered files."
+  },
+  "base_identical_file_audit": {
+    "scope": "Files under base outside the packed historical engine snapshot",
+    "group_count": 7,
+    "duplicate_bytes": 91162,
+    "disposition": "Retained original legal notices and their distribution copies, pinned standalone ATR/PARPi adapters, and two historical Hsp12 comparator implementations.",
+    "groups": [
+      [
+        "engine/LICENSE.md",
+        "experiments/frozen_five/E5/audit/response_audit/hsp_blind/archive/scale/archive/LICENSE.md"
+      ],
+      [
+        "engine/studies/atr_v3/original_code/atr_core.py",
+        "engine/studies/parpi_external_v1/code/atr_core.py",
+        "engine/studies/parpi_optimization_v2/code/vendor/atr_core.py"
+      ],
+      [
+        "engine/studies/parpi_external_v1/code/run_kernel.py",
+        "engine/studies/parpi_optimization_v2/code/vendor/run_kernel.py"
+      ],
+      [
+        "engine/studies/parpi_external_v1/external_models/LICENSES/EMF_MIT.txt",
+        "engine/studies/parpi_external_v1/external_sources/emf/LICENSE"
+      ],
+      [
+        "engine/studies/parpi_external_v1/external_models/LICENSES/NGMC_GPL-3.0.txt",
+        "engine/studies/parpi_external_v1/external_sources/ngmc/LICENSE.txt"
+      ],
+      [
+        "experiments/frozen_five/E5/audit/response_audit/hsp_blind/archive/scale/archive/fit.py",
+        "experiments/frozen_five/E5/proxy/decisive_work/replays/supplement/pad_amount_time/model/archive/fit.py"
+      ],
+      [
+        "experiments/frozen_five/E5/audit/response_audit/hsp_blind/archive/scale/archive/upstream/fit_pad.py",
+        "experiments/frozen_five/E5/proxy/decisive_work/replays/supplement/pad_amount_time/model/archive/upstream/fit_pad.py"
+      ]
+    ]
+  },
+  "v52_S18_aggregate_receipt_compatibility": {
+    "method": "v17 base launcher with its numerical stages supplied by the current release’s completed study receipts. The expected relative paths, statuses and check objects are derived by calling the archived v12 run_stage and reading its SUCCESS mapping. The failure case injects a stage error.",
+    "v12_archive_sha256": "f44bc29f75d4a76c55f6dddf3ec8d143882985e5bce848bbe2063c5023a4b717",
+    "v12_member": "PaD/reproduce.py",
+    "v12_runner_sha256": "06cbfb1d0513151430791cd4802d9700ac9fdb66ea99561edb72e6db09949cd4",
+    "cases": [
+      {
+        "study": "five",
+        "injected_failure": null,
+        "observed_legacy_status": "PASS_FIVE_REPLAY",
+        "verified_per_study_entries": 5,
+        "status": "PASS"
+      },
+      {
+        "study": "all",
+        "injected_failure": null,
+        "observed_legacy_status": "PASS_COMPLETE_OFFLINE_REPLAY",
+        "verified_per_study_entries": 8,
+        "status": "PASS"
+      },
+      {
+        "study": "five",
+        "injected_failure": "e3",
+        "observed_legacy_status": "FAIL",
+        "verified_per_study_entries": 2,
+        "status": "PASS"
+      },
+      {
+        "study": "e2",
+        "status": "PASS",
+        "check": "Current single-study receipt still emitted"
+      }
+    ],
+    "status": "PASS"
+  },
+  "base_trio_group_receipt": {
+    "status": "PASS",
+    "study": "trio",
+    "reports": {
+      "fong": "fong/verification.json",
+      "atr": "atr/verification.json",
+      "parpi": "parpi/verification.json"
+    }
+  }
+}

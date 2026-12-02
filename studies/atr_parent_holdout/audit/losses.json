@@ -1,0 +1,7 @@
+{
+  "upstream_target_max_abs_difference": 8.881784197001252e-16,
+  "n_pairs": 5191,
+  "scalars_checked": 168,
+  "reference_solver": "Independent QR on each block",
+  "max_error_against_authored_loss_table": 4.996003610813204e-16
+}

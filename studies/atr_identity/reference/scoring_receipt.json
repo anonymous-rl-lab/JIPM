@@ -1,0 +1,22 @@
+{
+  "mappings": [
+    "real",
+    "perm01",
+    "perm02",
+    "perm03",
+    "perm04",
+    "perm05"
+  ],
+  "rows_per_mapping": 63000,
+  "pairs": 15750,
+  "genes": 178,
+  "per_mapping_jobs": 20,
+  "partitions_per_pair_and_direction": 2,
+  "gene_reweight_draws": 2000,
+  "node_resampling_seed": 20261130,
+  "max_raw_orthogonality_error": 3.1530333899354446e-14,
+  "max_projection_energy_difference": 1.27675647831893e-15,
+  "original_prediction_max_difference": 0.0,
+  "published_mse_max_difference": 2.7755575615628914e-17,
+  "evaluation_baseline_sha256": "f1fc65dee9ae6e74f744adaa4df7996158d8a0e789f5b990009b704315fce044"
+}

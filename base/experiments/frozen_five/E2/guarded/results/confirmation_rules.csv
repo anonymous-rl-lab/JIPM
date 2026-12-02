@@ -1,0 +1,6 @@
+n,correct,repairs_vs_B,harms_vs_B,old_repairs_retained,old_repairs_lost,old_harms_prevented,old_harms_retained,new_repairs,new_harms,net_correct_vs_old,rule
+3860,1925,0,0,0,1803,46,0,0,0,-1757,B_star
+3860,3682,1803,46,1803,0,0,46,0,0,0,original_gate
+3860,3682,1803,46,1803,0,0,46,0,0,0,development_chosen
+3860,3691,1842,76,1803,0,0,46,39,30,9,always_AJ
+3860,3699,1847,73,1803,0,0,46,44,27,17,always_J

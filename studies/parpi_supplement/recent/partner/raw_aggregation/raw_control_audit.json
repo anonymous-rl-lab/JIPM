@@ -1,0 +1,28 @@
+{
+  "2022_R1": {
+    "all_genes": 371,
+    "both_guides_measured": 370,
+    "max_abs_error": 2.220446049250313e-16
+  },
+  "2022_R2": {
+    "all_genes": 371,
+    "both_guides_measured": 370,
+    "max_abs_error": 9.71445146547012e-17
+  },
+  "2023_R1": {
+    "all_genes": 366,
+    "both_guides_measured": 361,
+    "max_abs_error": 1.1102230246251565e-16
+  },
+  "2023_R2": {
+    "all_genes": 366,
+    "both_guides_measured": 361,
+    "max_abs_error": 9.8879238130678e-17
+  },
+  "cross_year_query_overlap": {
+    "train_2022_query_2022": 0,
+    "train_2022_query_2023": 0,
+    "train_2023_query_2022": 0,
+    "train_2023_query_2023": 0
+  }
+}

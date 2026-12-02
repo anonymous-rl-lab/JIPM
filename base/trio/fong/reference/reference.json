@@ -1,0 +1,39 @@
+{
+  "early.csv.gz": {
+    "sha256_csv": "7441826f61ecf37786fdb3fd08fcac7587b7f4aec39ae2afeff46d57ff78ce94",
+    "rows": 18186
+  },
+  "late_train.csv.gz": {
+    "sha256_csv": "3756d2cf3162d8bae72ef249b80bcab895ad9966e93b74234a2b3e2a44815fa4",
+    "rows": 9094
+  },
+  "late_reserve.csv.gz": {
+    "sha256_csv": "3b0c8f307708774246fe008f6219b3e9dde8f350c3e8bd15459047c3f2717dfe",
+    "rows": 5426
+  },
+  "folds.csv": {
+    "sha256_csv": "b3127a566b3db75583181aaf92dfd04f2dc421bb2ff0d70e5f3e433d857e5d31",
+    "rows": 9093
+  },
+  "fold_predictions": {
+    "0": {
+      "Gal15": "b010174a6ed74926469aa873f0cf8d675c5429ec56d968dceab6693654f63cc6",
+      "Anti15": "0ab5a8f46a3fc7cc59c738d100baf17eeb9abad10873e9358d7806ce4939f7a3",
+      "keys": "83b8a0908b4e5ed8530ad8ac0265f3424e99bd27674be374043c30dbb1427423"
+    },
+    "1": {
+      "Gal15": "19222c613f146820cf9dde873b5039e8e4b57b15563e826c1e930bcdf61dee84",
+      "Anti15": "ec5e820de603a7b74453cedf19c7f333d12f17c979e622276ad47ca39c30e131",
+      "keys": "86d53d18a7ebe8abda4709e70f03464f4c0693983ce6c73987a270323aef4333"
+    },
+    "controls": {
+      "tm_legacy_simple": "59bebc4ec487eb794d682a61c11edc04b41c6d9fecbba7bbf6d5a881a4de5666",
+      "tm_legacy_add": "5533954915599b0ae80f00d71b14714d8e2539fad09c26ed48d1db97dcb7f9f0",
+      "end_all_best": "fa879705000bdd00d3da13e8d9ee068ea73fdf70ea6584fb62db51c781fc25fa"
+    }
+  },
+  "state": {
+    "index.json": "a0f3709774a9f66ad6f074311c6ad477eeefce7d49918c989be481eac492cb02",
+    "coefficients.npz": "8954e13a6ef7e6bb67192f68bdeca3f86d4af619e6b7839f091dcef21b1efd7f"
+  }
+}

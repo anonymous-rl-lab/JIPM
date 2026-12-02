@@ -1,0 +1,35 @@
+{
+  "source": "Fong et al. 2024",
+  "reference": "MCF10A",
+  "target_contexts": [
+    "MCF7",
+    "MDA-MB-231"
+  ],
+  "raw_constructs": 110726,
+  "plasmid_QC": 109332,
+  "phenotype_complete_pairs": 11621,
+  "local_cells_infection_repeats": 2,
+  "plasmid_shared": true,
+  "roles": {
+    "Glc15": [
+      "MCF10A_T4_1",
+      "MCF10A_T4_2"
+    ],
+    "Gal3": [
+      "MCF7_T4_1",
+      "MCF7_T4_2"
+    ],
+    "Anti3": [
+      "MDAMB231_T6_1",
+      "MDAMB231_T3_2"
+    ],
+    "Gal15": [
+      "MCF7_T9_1",
+      "MCF7_T9_2"
+    ],
+    "Anti15": [
+      "MDAMB231_T9_1",
+      "MDAMB231_T9_2"
+    ]
+  }
+}

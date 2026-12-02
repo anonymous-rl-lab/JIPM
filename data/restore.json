@@ -1,0 +1,38 @@
+[
+ {
+  "path": "base/engine/studies/parpi_external_v1/parp_data/2023/scoring_targets/prediction_gate.json",
+  "source": "base/engine/studies/parpi_external_v1/parp_data/2022/scoring_targets/prediction_gate.json",
+  "sha256": "145917e629f25671ad5c49b07d356accb3833097424acab0ecae19967f84d9bb",
+  "kind": "copy"
+ },
+ {
+  "path": "base/experiments/frozen_five/E5/audit/response_audit/hsp_blind/results/neural_scores.csv",
+  "source": "base/experiments/frozen_five/E5/audit/response_audit/hsp_blind/input/archived_neural_step60.csv",
+  "sha256": "8eb4a7b810de9ae9744c9c69928eac075f33faa48178304d1ccb642f5e847775",
+  "kind": "copy"
+ },
+ {
+  "path": "base/experiments/frozen_five/E5/audit/response_audit/hsp_conditional/input/labels.csv",
+  "source": "base/experiments/frozen_five/E5/audit/response_audit/hsp_blind/input/practice_labels.csv",
+  "sha256": "286547f00dd0456832baa8507b83d21386a3d99a2149069eaf535d7e553ea371",
+  "kind": "copy"
+ },
+ {
+  "path": "studies/atr_parent_holdout/engine/atr_rna_maps.csv",
+  "source": "studies/atr_identity/protocol/atr_rna_maps.csv",
+  "sha256": "b85bf10e14d042a381ae47f44260613c80d4344d91fefc68943916679cd4a3cf",
+  "kind": "copy"
+ },
+ {
+  "path": "studies/correspondence/atr/analysis/primary/largest_changes.csv",
+  "source": "studies/correspondence/atr/analysis/fair/largest_changes.csv",
+  "sha256": "dc840b909fc985f14d01779d363b6533c7ab95836e007cf2e2c5a07830c5c94b",
+  "kind": "copy"
+ },
+ {
+  "path": "studies/insights/jipm_mining/fong/results/pair_ledger.csv.gz",
+  "source": "paper/data/applications/Fong_pair_ledger.csv.gz",
+  "sha256": "c641318a4e93252c538a693f0c533c7e7156cf724bb6a4b91c1fbbe0849094fa",
+  "kind": "copy"
+ }
+]

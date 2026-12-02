@@ -1,0 +1,6 @@
+{
+  "benefit/results/secondary_residual_pair_ledger.csv.gz": "f1c68830308fb18c4d61aa890db878c97019081c17f96e0b48841ae2440912e1",
+  "benefit/results/cross_batch_pairs.csv.gz": "9bd98a99b3d0458284dfca5a84525a35809c137313125c77a3133f5360ee4c1e",
+  "fong/results/measurements_and_signs.csv.gz": "ac2c20d935b7d3ed0c21b3089f4dccdfcd6260b7f056eb0ea916a420d76d6ae3",
+  "response/results/leave_one_gene.csv": "1699d9072079cc6424046156f88ac97e2f3deb9997585985d89b5a51303ac882"
+}

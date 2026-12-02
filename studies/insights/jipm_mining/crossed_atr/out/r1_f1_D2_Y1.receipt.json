@@ -1,0 +1,15 @@
+{
+  "job": "r1_f1_D2_Y1",
+  "n_train": 12600,
+  "n": 3150,
+  "prediction_sha256": "f7547ce67307e9bfe3d2774ceab991fc6435dfb700e2eb8f0b586d2d34646c94",
+  "archived_prediction_sha256": "02987a4b1d2f18e8f6e9d34c5194a982d405cd6aafff27d940ab3ef2bc5932a8",
+  "train_target_sha256": "26f47fe88fdf8142c85fdc5fcb72ed022cf5f3b68f4e5229b40a4b4c4dbbfdb9",
+  "split_sha256": "4559bffc7b369fbbe7cd403ef2b11e6185a40800d477efad4cb0176ad7de840d",
+  "selection_sha256": "290371bc1fddaf4c1cb776afe061172648d17527003215a9aac22cbdd2d159c7",
+  "normal_error": 0.0,
+  "RNA_swap_kernel_max_absolute": 0.0,
+  "ridge_residual": 1.9187403147308285e-16,
+  "rank": 1536,
+  "test_targets_read": false
+}

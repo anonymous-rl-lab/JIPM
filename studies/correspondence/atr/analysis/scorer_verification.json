@@ -1,0 +1,5 @@
+{
+  "checks": "Archived two-direction MSEs, absolute/relative gains and four range endpoints for 2,000 HGNC-node draws; artificial-strata split membership and policy arithmetic from direct OOF means.",
+  "absolute_max_metric_disagreement": 7.318590178329032e-13,
+  "status": "pass"
+}

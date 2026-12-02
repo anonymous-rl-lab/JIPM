@@ -1,0 +1,46 @@
+{
+  "xlsx": [
+    {
+      "file": "2015-2.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.15252%2Fmsb.20156451/MediaObjects/44320_2015_BFMSB156451_MOESM2_ESM.xlsx",
+      "sha256": "4b7d51779207d066fc3fd08af727713402b019d2612c98e2b0ce0d6fc2d65a16",
+      "role": "EV1 gene/ORF metadata"
+    },
+    {
+      "file": "2015-3.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.15252%2Fmsb.20156451/MediaObjects/44320_2015_BFMSB156451_MOESM3_ESM.xlsx",
+      "sha256": "eea827dabbafb2db81400108c0bb52fad0588de55c73f2626f52f763dbe69ee8",
+      "role": "EV2 strain provenance (not numeric outcomes)"
+    },
+    {
+      "file": "2015-4.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.15252%2Fmsb.20156451/MediaObjects/44320_2015_BFMSB156451_MOESM4_ESM.xlsx",
+      "sha256": "94fe0271b49534ee442f89ed3cc98753d5f36eebb3b4c4467f0b1791752dd680",
+      "role": "EV3 input double and single phenotypes"
+    },
+    {
+      "file": "2019-4.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.15252%2Fmsb.20198939/MediaObjects/44320_2019_BFMSB198939_MOESM4_ESM.xlsx",
+      "sha256": "c5c94404f7de8415e48212ed60124588245fb3c5a55972a749c028a59f40315b",
+      "role": "EV2 functional label coverage only"
+    },
+    {
+      "file": "2019-5.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.15252%2Fmsb.20198939/MediaObjects/44320_2019_BFMSB198939_MOESM5_ESM.xlsx",
+      "sha256": "fa59a240e145c10079a24146061a28ee4c1e52f0feb2d8711dc6fd608a1a078e",
+      "role": "EV3 time series measurement completeness only"
+    }
+  ],
+  "project_archives": [
+    {
+      "file": "PaD_NewPanel_Data_v1.zip",
+      "source": "Existing project archive; see paper validation inputs",
+      "sha256": "45f2b984acb935478edf5ad5ad9598edff84b7c9864600701e10241dd2a36469"
+    },
+    {
+      "file": "PaD_New_Direction_Panel_Feasibility.zip",
+      "source": "Existing project archive; see paper feasibility inputs",
+      "sha256": "989226135635f28f522d60d0912e4c4e08ee54122f6db674f0870af5cad02970"
+    }
+  ]
+}

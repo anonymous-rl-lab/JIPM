@@ -1,0 +1,21 @@
+{
+  "batch": "2023",
+  "heldout_pairs": 29991,
+  "all_pairs": 65399,
+  "heldout_constructs": 229546,
+  "heldout_NIRAP_numeric_values_parsed_after_prediction_gate": 459092,
+  "test_groups": {
+    "bridge_secondary_only": 21102,
+    "primary_pair_test": 6258,
+    "strict_gene_test": 2631
+  },
+  "source_sha256": "8570b6678b6f04199e788addad6cd6a77de54d414bda4830c242b9cea39ceb28",
+  "prediction_seal_sha256": "f48eeb83180b23ae1fc36aba8ebab80ea4071264d8d443ea88b607dd7e489c8e",
+  "targets_sha256": {
+    "test_targets.csv": "0b613e7cf9f6a21b4315ffa562a3312224ba0e6465100a58e28df4fde17f7f7b",
+    "all_targets_FOR_SCORING.csv": "93da1c30a1e0d4e5a96099dbf31388844439f3a39916c4f93c52897a9accc342"
+  },
+  "status": "PASS",
+  "elapsed_seconds": 7.544774415000575,
+  "code_sha256": "0fc148488dcca3a91da306069945870bbf280ced2d8aa012a92879ff7daa4763"
+}

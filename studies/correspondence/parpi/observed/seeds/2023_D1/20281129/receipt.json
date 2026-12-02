@@ -1,0 +1,41 @@
+{
+  "native_checked_entries": 24576,
+  "native_normalized_kernel_maxdiff": 0.0,
+  "reencoded_query_swaps": 6258,
+  "seed_sha256": "dc9ae292ce71c3aa3e17f7f8846006b950582c67ff5558629b5e6403484cb741",
+  "year": 2023,
+  "rep": 1,
+  "seed": 20281129,
+  "n_fit": 35408,
+  "n_query": 6258,
+  "landmarks": 1536,
+  "pca": 64,
+  "rna_bandwidth": 0.1,
+  "functional_bandwidth": 1.0,
+  "alpha": 0.01,
+  "read_query_targets": false,
+  "sync_diag": 0.7375229597091675,
+  "ind_diag": 0.7226961851119995,
+  "max_swap": 0.0,
+  "max_raw_identity": 5.551115123125783e-17,
+  "nystrom_diagnostics": [
+    {
+      "rank": 1536,
+      "kernel_min_eigenvalue": 1.5482237050185588e-05
+    },
+    {
+      "rank": 1536,
+      "kernel_min_eigenvalue": 1.2383324622095353e-05
+    }
+  ],
+  "solver_residuals": [
+    3.3621671780641524e-16,
+    7.656571647724743e-17
+  ],
+  "original_code": {
+    "vendor/atr_core.py": "e73a979dc1b976fc63ee1aa6d85ef0ea941b70ecdbae2bd1dc1afbccaea59422",
+    "vendor/run_kernel.py": "2bcd8e0d9d7912939aabe12f36790146b875910de9a761e20ba0a042dfb0e030",
+    "pad_shared.py": "e6b038c44c699eb04369eb66803fe3f8408b2b4fa9fadd89cd940ab9e0ccb2e3"
+  },
+  "elapsed_seconds": 22.954791133997787
+}

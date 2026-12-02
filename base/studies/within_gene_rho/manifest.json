@@ -1,0 +1,81 @@
+{
+  "paper": "PaD v42, Results 2.8, Figure 7, Supplementary Section S13",
+  "source_files": {
+    "README.md": "0571a5820a3267c77d6343532ef45175adac617f5635599e6dccf53d037598c4",
+    "README_zh.md": "8e4694dbb6d23c720029e66d147b5eef880c17cecfe24655d3569c554eef41a0",
+    "anchor_bootstrap.py": "1141460f731956b641e98251a7a0835189a19c7a9db0a5677bf8832a3a8b48bb",
+    "assemble.py": "f4264c881ae7cfceb31d8e3ec1f85ecfd7aecf8dd4db7b54cffd597220f32d9c",
+    "confirm_lists.py": "5f93afb4cc746142c812f14f4f0acbb6c80a71c2e42050599bd2e228236e988f",
+    "crossbatch.py": "99b051e9839e0b5f10afcf450eb8e1be867dfafd0913e0bf86007b7ff103fd3b",
+    "draw_fig7.py": "43f685ffeddcfa1fc993d2c98a254b19e35e7d1e1f669baf0cb1a9d7c11e0182",
+    "evaluate.py": "d43f2c7384b8eb9371f1aa646ac15bacb9eb0c826f932f1460b4823cc1d289ae",
+    "pairs.csv.gz": "aa5afb55bfb63b949f57a14220d764a7b3aa0130a96450fc415283c512a4333f",
+    "protocol.md": "1ffe2b5049d5743ec3ad6b1d59fc9b07b6d8e2a589ea45e3442ad8f2b764678e",
+    "protocol.sha256": "add2a8c64c09bc2fe225c582316e74f19df0e5fc1f98e6a1fb789c7c6c71b342",
+    "reproduce.py": "ae06fff124a271ebe0cbdf7548cabd654d3b265e577728b164b80de857740c7a",
+    "requirements.txt": "3f83b33e31ecc58cb3192d7733fb20ab42e87213ab0eb321765cd5b9b882127c",
+    "robustness.py": "8a3c39bfc0dd09cb21c190a3ebd0fbe928a48fac2988b3693c1e3f82f4bd4610",
+    "run_replay.py": "5d6c81c25fd1182abcec81f65188d39594ef1bbde235102e63209e29436531dc",
+    "runtime.json": "804c3e6f3e07e0d1b1190c8f340236b593206f87448af2af04ec9c1acd3b3cf6",
+    "secondary.py": "a0b3c09742c003f0fe6adeb20e642282cf0893a1f4b62173185898a317d1a06a",
+    "stage/SOURCE_README.md": "10eedf4894176a598b652c97701c304d85f1568b0fe60f3c50321617a1196811",
+    "stage/anchor_singles_2022.csv": "11bbbcb6c20cdeaf4375141f73740f5977dfe85104a67adf9cccff5bd9a0b858",
+    "stage/anchor_singles_2023.csv": "3776d26dd606754c737e303fc5e030418670513c5b5df293b3385d1fcd4342f2",
+    "stage/coverage.json": "0a4c10db213f7f7c586126f7a057eba65c3059b8f6af1996e8efe433811e02d0",
+    "stage/coverage_singles.json": "d5c6aef8a7a1479e0d9bea5bd48039d69f7cf99640c96ef8ee97111c8e006576",
+    "stage/export_inputs.py": "65fa2b45ef93c479da826b93fccc6a0c8859d9195faabf7fd474a4bf8f464b80",
+    "stage/make_pairs.py": "ec9427ccb1d23be0210ccff4c26235e913e545005d9a5567cb6605914ec4441b",
+    "stage/make_single_anchors.py": "564cfd7223e8366919eacc56d23a56109c2cf9a341433d380717d1aa2c5c48e3"
+  },
+  "replay_inputs": [
+    "reproduce.py",
+    "evaluate.py",
+    "crossbatch.py",
+    "confirm_lists.py",
+    "secondary.py",
+    "robustness.py",
+    "anchor_bootstrap.py",
+    "draw_fig7.py",
+    "pairs.csv.gz",
+    "stage/anchor_singles_2022.csv",
+    "stage/anchor_singles_2023.csv"
+  ],
+  "reference_outputs": {
+    "anchor_ledger.csv": "349336f7ebb1f0cba44e41fc0d30dad8e125c65886af0ac2c06d79081a1e590f",
+    "anchor_ledger_complete_constructs.csv": "42b19b32d8564e115651579041eb2536d181d92cf756a090d641d9609288e170",
+    "anchor_single_control.csv": "3497e2dbe8ad7040ff5acb4b03558275eb4515ce1dc0a06e618025a8c83027a9",
+    "anchor_single_control_summary.csv": "5e605bb2361c36d2e7f1b4687dfa2c16c297bd8a0546d398a37a51863a3da100",
+    "anchor_weights_exact_best.json": "a90c8e8c5125ce61fba0be201558072cff4e3c0010b3bdfe2a8e3e2c20469e16",
+    "anchor_weights_primary.json": "170adfceed3654c1d1b679e1f1d5d57a38654dc58e54ca8d97a3d8f7c638eabe",
+    "crossbatch_anchors.csv": "1bd5e3ddc7408f64f33339f3c8077da0329927305e26f4d52fdc4a8686cc0341",
+    "crossbatch_both_replicates_required.csv": "91051b4a0a5320efcc2c12f7f6809bac19a241de8bb300744836a717c82c1c33",
+    "crossbatch_changes.csv": "95663e8ebb21bc31302e2a9f9c6a907d80745fe2f68c7b89e305214fd97b1552",
+    "crossbatch_separate_replicates.csv": "c39cb40e4c6b598ece8ac55a9bf0fe13b0f648c3d709942e0c3d65097142c24e",
+    "crossbatch_summary.csv": "46da8e1014d68d26ee600ebe305f5099aba16f04248f3a59162b265adf7b50ea",
+    "panel_stability_draws.csv.gz": "a55cbc951bac1ca870010534c4006c182634cbd8dbec13f7abfb845bb59a04df",
+    "panel_stability_joint.csv": "0cec2de8932d0a1d92d95aeac991390662efd1d7106ccf11146e96c2d34dcbcc",
+    "panel_stability_summary.csv": "118498862883959ad5fe024fb3464884f44340620aff496e29bd7965d2061cf9",
+    "repairs_losses.csv": "e575c465e3464d77c0cce047c71730d965a5c73b4811fb28247859d9793f3fa2",
+    "repairs_losses_complete_constructs.csv": "f4134db90d40a8c42619224419028c2946579060008f49d6a2523500802661c8",
+    "single_partner_baseline_ledger.csv": "8963d353cbdb5abc933df6f1837f7e873d52d3e9ad98104889ca6d3224324bb4",
+    "single_partner_baseline_summary.csv": "67092026a31da870416a627cadff140afb5a2ac7b9452c5d3302651e54346497",
+    "task_summary.csv": "c0c8eaf6cee63a7e69cb9d53e204111f8810e62542859125b8033fbd036fcb1b",
+    "task_summary_complete_constructs.csv": "9abdb9821b532ad784eaa4f13bff2599ab029a94a191a2cf5fb4f8bda14d07c9"
+  },
+  "paper_figure7": {
+    "Fig7.pdf": "26f8851c6a3ef12164c20bd3091b6fc8c36b9c09ea31a880f0bcc9fea05f8ea3",
+    "Fig7.png": "e9ffeb11529e22574953a788a34d5cc469daae223e31d2398c756832d99143c5",
+    "Fig7.svg": "96520d989caf0d58bff3b1716799480b387345311f9c59fb750ef307d66b380d"
+  },
+  "v17_readme_alignment": {
+    "updated_files": [
+      "README.md",
+      "README_zh.md"
+    ],
+    "previous_sha256": {
+      "README.md": "f4d7e85cf2e029161f83cb28a101e9bbec470f5de229fe34e50fc6c63d9ce858",
+      "README_zh.md": "7477c8b0b2c97a1f16a5e2d51c7eb33c4f8b9f5581afb545a74f7801fbd7050b"
+    },
+    "reason": "Distinguish the historical fixed unit-amplitude control from the v52 calibrated native comparator and provide the v17 command."
+  }
+}

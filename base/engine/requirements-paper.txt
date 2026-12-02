@@ -1,0 +1,4 @@
+-r requirements-core.txt
+matplotlib==3.10.8
+PyMuPDF==1.26.6
+Pillow==13.0.0

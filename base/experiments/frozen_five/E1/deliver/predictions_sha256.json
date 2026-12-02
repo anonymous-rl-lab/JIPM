@@ -1,0 +1,101 @@
+{
+  "B1_seed17_ideal": {
+    "rerun_native_csv_sha256": "f1ef7d80d1f11413876e0d3fadca5ca69636a674fe8901011b77bbae2cf75004",
+    "reference_decoded_sha256": "f1ef7d80d1f11413876e0d3fadca5ca69636a674fe8901011b77bbae2cf75004"
+  },
+  "B1_seed17_noise1": {
+    "rerun_native_csv_sha256": "ca050446d742b35ad8dddc327fc76a37d836a36abf9452f1dab16ab2bd8d0f70",
+    "reference_decoded_sha256": "ca050446d742b35ad8dddc327fc76a37d836a36abf9452f1dab16ab2bd8d0f70"
+  },
+  "B1_seed17_noise2": {
+    "rerun_native_csv_sha256": "a692f4ee9aaa3fb711115f45eddba7b494244d7696b60e172636d2fde9b2e90d",
+    "reference_decoded_sha256": "a692f4ee9aaa3fb711115f45eddba7b494244d7696b60e172636d2fde9b2e90d"
+  },
+  "B1_seed29_ideal": {
+    "rerun_native_csv_sha256": "77064b450d40cbebdec970e59995294b80f5b8ea4d9ef094bf67f41f7373e9c4",
+    "reference_decoded_sha256": "77064b450d40cbebdec970e59995294b80f5b8ea4d9ef094bf67f41f7373e9c4"
+  },
+  "B1_seed29_noise1": {
+    "rerun_native_csv_sha256": "8d69fcf25ed74ebb0e21cdebae568cbb55827957635b7f82ad206850d101b8ab",
+    "reference_decoded_sha256": "8d69fcf25ed74ebb0e21cdebae568cbb55827957635b7f82ad206850d101b8ab"
+  },
+  "B1_seed29_noise2": {
+    "rerun_native_csv_sha256": "d1197bfbc9e879059cf9986da4fcd612211a2899486846d6fc7a8ac1358f85be",
+    "reference_decoded_sha256": "d1197bfbc9e879059cf9986da4fcd612211a2899486846d6fc7a8ac1358f85be"
+  },
+  "B1_seed43_ideal": {
+    "rerun_native_csv_sha256": "88460b9f01c63eaeaa42196072b2f65c2527303783d716e11df15214fa45cac8",
+    "reference_decoded_sha256": "88460b9f01c63eaeaa42196072b2f65c2527303783d716e11df15214fa45cac8"
+  },
+  "B1_seed43_noise1": {
+    "rerun_native_csv_sha256": "4aed46ee50793a7005e3713d65b813a923ccd61b97b05a4f1baab4d3cfe2bb45",
+    "reference_decoded_sha256": "4aed46ee50793a7005e3713d65b813a923ccd61b97b05a4f1baab4d3cfe2bb45"
+  },
+  "B1_seed43_noise2": {
+    "rerun_native_csv_sha256": "4fa0cf82eb115fff33f6f7ca5a9400f4d13d3293308eab5c2b09049d1dd7e2d1",
+    "reference_decoded_sha256": "4fa0cf82eb115fff33f6f7ca5a9400f4d13d3293308eab5c2b09049d1dd7e2d1"
+  },
+  "B2_seed17_ideal": {
+    "rerun_native_csv_sha256": "1f8f37ed1f5fe99cdf9be19459f80abb1c8e615b1bf0eaae0b671452f0e9aa2b"
+  },
+  "B2_seed17_noise1": {
+    "rerun_native_csv_sha256": "806b547b5eaaf280cdb8a6ac7cbc35a5a19f485dd754561d1325e8b7290182f4"
+  },
+  "B2_seed17_noise2": {
+    "rerun_native_csv_sha256": "6cd6ae860182f7a28891c12eec9d0e931c578aeb144ea9d3a1f15599ea39b7d6"
+  },
+  "B2_seed29_ideal": {
+    "rerun_native_csv_sha256": "28863984264709618c1d3c1cdb0a5b8587d229f64fd19f4dc20aededc6bdbd7f"
+  },
+  "B2_seed29_noise1": {
+    "rerun_native_csv_sha256": "f553e1ae992c053336bb16bb5d08b77edfd69534a9ad0d0cd3e3a57146704f7a"
+  },
+  "B2_seed29_noise2": {
+    "rerun_native_csv_sha256": "353f5db5e613c737338a9c509bb885ad5a89db542d53d7186781b94befdb4157"
+  },
+  "B2_seed43_ideal": {
+    "rerun_native_csv_sha256": "44d25136ca6f88b5391708b71b3ecd2e16289d2e0402532955b11bb2ac80b64d"
+  },
+  "B2_seed43_noise1": {
+    "rerun_native_csv_sha256": "c7608ed7baf0924437771cee6d949625ff808ac4071b09bf2597315bfa3e2388"
+  },
+  "B2_seed43_noise2": {
+    "rerun_native_csv_sha256": "b27a22140a8af52e42f06d716dcaa780511ec08fb35381b52951c2f4364213d9"
+  },
+  "B3_seed17_ideal": {
+    "rerun_native_csv_sha256": "1b06cc38dc23fe44a15c04aae84e7f5fdb4fcaae35d30ce2943d080bbdfb71a4"
+  },
+  "B3_seed29_ideal": {
+    "rerun_native_csv_sha256": "5bc227af74de79e6dc6b8f66e52f826db38a516bec97fe58760d80befb212c5c"
+  },
+  "B3_seed43_ideal": {
+    "rerun_native_csv_sha256": "4816c33f43b39a3ee3b85309a79e369c2f75f2012aefb0af4628ae6930c7db9d"
+  },
+  "B4_seed17_ideal": {
+    "rerun_native_csv_sha256": "c81ce09f6b3f386847d2c8737af30146f27c279f2048b987e30e3dda95b8f1b7"
+  },
+  "B4_seed29_ideal": {
+    "rerun_native_csv_sha256": "cf9e64e380cbffe54fc406a8391e0fb4eb8a3bd902b6a1eeab66d1cb782dbae3"
+  },
+  "B4_seed43_ideal": {
+    "rerun_native_csv_sha256": "78436e9385dde32f5a81c6ffa9540e2d24773e6093c851e017e154170721e688"
+  },
+  "B5_seed17_ideal": {
+    "rerun_native_csv_sha256": "eae747f985191da8e8dbfa6ba23bf0b745cdba34a52bc96982c29fc76a5f5108"
+  },
+  "B5_seed29_ideal": {
+    "rerun_native_csv_sha256": "3d8276f1122bade2a1756f6eae49327428d5802a553262f8ea4ad2307029b645"
+  },
+  "B5_seed43_ideal": {
+    "rerun_native_csv_sha256": "ad66eb93e872abd8aaf9714c35a2dde85f52308855b52107f816658e58033535"
+  },
+  "B6_seed17_ideal": {
+    "rerun_native_csv_sha256": "c7a5f11486b9621f9d0c938f1fd95848ae66188296f3374db05af9b7b6f31aa0"
+  },
+  "B6_seed29_ideal": {
+    "rerun_native_csv_sha256": "db8c4f1dbc564d4d531429859eb1b30665e0eba72704e922ca5bc5cf8ababfec"
+  },
+  "B6_seed43_ideal": {
+    "rerun_native_csv_sha256": "c32e2fbe6373a92a9f4010c95d63e5e5a1f8550c930d128676ae4c40fbd86969"
+  }
+}

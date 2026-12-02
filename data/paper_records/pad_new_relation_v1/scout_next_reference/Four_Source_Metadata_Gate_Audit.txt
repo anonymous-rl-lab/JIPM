@@ -1,0 +1,45 @@
+PaD 下一参考数据源：四来源有限元数据侦察结案
+
+结论：本轮没有找到同时满足“独立实验、独立生物重复、新关系、原567节点P接口”四项门槛的来源。所有判定在设计与身份元数据层完成；未下载/打开任何新来源表达矩阵、DE结果或跨基因结局，未读取 GSE274661 NaCl。没有修改模型，也未声称穷尽搜索。
+
+1. GSE254648：设计最好，但关系已经使用过
+PLoS Genetics 2025；PMID39836664；DOI10.1371/journal.pgen.1011566。
+W303背景，WT、htz1Δ、swr1Δ、htz1Δswr1Δ；未处理与200mM HU处理90分钟；每组6个明确生物重复，共48个bulk RNA-seq样本，并有S. pombe spike-in。原始counts Excel官方大小1.7MB，未下载。
+HTZ1与SWR1都在原P的fold4，但root已核对HTZ1|SWR1在old_1228参考及旧P/Jonikas监督中。因此该来源可以用于旧关系的独立测量复核，不能作为本任务的新关系主证据。当前五个核心pair仅覆盖SWR1一端，没有CHA4扰动。
+未处理样本：WT GSM8047770-775；htz1Δ GSM8047782-787；swr1Δ GSM8047794-799。
+官方来源：https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254648
+论文：https://pmc.ncbi.nlm.nih.gov/articles/PMC11761084/
+未下载counts：https://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254648/suppl/GSE254648_RNA-seq_raw_read_counts.xlsx
+
+2. GSE25644：PBS2/SSK2是P来源的同一批GSM
+Cell 2010；PMID21145464；DOI10.1016/j.cell.2010.11.021。
+BY4742激酶/磷酸酶删除微阵列；GEO说明两个独立培养、两张染料交换双色阵列，重复探针产生四次测量，不能记作四个生物重复。
+身份审计：PBS2的GSM630219、GSM630220，以及SSK2的GSM630329、GSM630330，同时列在GSE25644与已用于P的GSE42527中。整个GSE25644有464个GSM，其中114个与GSE42527相同。因此目标pair不能形成独立来源验证。
+补充：GSE25909染色质删除旧数据共有319个GSM，262个也与P-GSE42527共享；不能仅凭不同系列号称新数据。
+官方来源：https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE25644
+已用P来源：https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE42527
+样本身份：https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM630219
+样本身份：https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM630220
+样本身份：https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM630329
+样本身份：https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM630330
+
+3. GSE115556：有深度，但缺同条件生物重复
+论文：Multi-kinase control of environmental stress responsive transcription；PMC7065805。
+28个analog-sensitive激酶等位基因、12种环境的bulk RNA-seq；GEO列392个原始文库，其中一次低质量重复测序被排除，论文分析使用301份质控后的深测数据。
+官方论文明确说明，各突变株在每个条件没有独立生物重复。不同环境、不同处理和重复测序均不能补成同一条件的生物重复。故不满足本轮参考精度的基本门槛，未读取counts。
+官方来源：https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115556
+论文：https://pmc.ncbi.nlm.nih.gov/articles/PMC7065805/
+PBS2-as样本：https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3182225
+
+4. GSE270781：有生物重复，但无当前P接口
+Molecular Biology of the Cell 2024；PMID39083355；DOI10.1091/mbc.E24-06-0270。
+BY4741衍生菌株，WT、ssk1Δ、sho1ΔΔ、ssk1Δkss1Δ；未处理与350mM KCl处理15分钟，每组3个生物重复，共24个培养物bulk RNA-seq样本。
+原567节点表中SSK1、SHO1、KSS1全部缺失，因此冻结P接口不支持；来源没有KSS1单删除。即使未来补充接口，最多先有SSK1/SHO1一个互扰pair，不能宣传为大规模多基因板。
+元数据问题已保留：sho1ΔΔ实际指两份chromosome V上的SHO1均删除；GEO的single cell字段与方法中的bulk培养物RNA提取不符；GSM8351792-1794标题为未处理/0，而treatment字段写KCl。当前因P资格已失败，不再追读结局。
+官方来源：https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270781
+论文与菌株构建方法：https://pmc.ncbi.nlm.nih.gov/articles/PMC11481699/
+六个Group*-vs-Group*压缩包混合counts、DE与图，均未下载/打开。
+
+本轮行动：四来源均已在明确门槛处关闭，停止扩搜。不把旧关系复核换称新关系成功，不把新系列号换称独立样本，也不通过读取结果后挑选来源改善成功率。
+
+可复核附件：Four_Source_Metadata_Gate_Audit.json；shared_GSM_identity_evidence.csv；confirmed_GEO_sample_overlap.json；两个新来源的sample_identity_only.csv及官方原始元数据文本。HTZ1|SWR1历史归类采用root独立审计结论；原567节点与fold在本地再次核验。

@@ -1,0 +1,53 @@
+{
+  "protocol_sha256": "bd07590d5152da622ae1c03bf0d20c8737cd4a765aa91d181c77935765e07fd6",
+  "source_fits_sha256": "3d07edccd03702a9f2d1841e379cafc3f0ddef2e03d41a3589a6fdabdff7d980",
+  "source_paths_sha256": "8123abeb6be16030da3b3f7af5f8aa59de03870c0163b006e2c394fbe624073c",
+  "script_sha256": "9e3dc3773143a29ce64297bc11c63e40f7369da0bfd2cf391e4cc4d74f8e3883",
+  "component_reconstruction_max_error": 2.220446049250313e-16,
+  "scale_undefined_count": 0,
+  "sign_tolerance": 1e-08,
+  "n_known_directions": 21,
+  "known_original_correct": 20,
+  "known_unscaled_neutral_correct": 14,
+  "known_RMS_scaled_neutral_correct": 13,
+  "known_original_correct_to_RMS_strict_wrong": 7,
+  "known_original_correct_to_RMS_abstain": 0,
+  "known_full_P_sign_flip_actual_vs_neutral": 8,
+  "known_full_P_sign_flip_actual_vs_RMS_scaled_neutral": 7,
+  "known_affected_pairs_after_RMS": [
+    {
+      "a": "ANP1",
+      "b": "MNN2"
+    },
+    {
+      "a": "DIE2",
+      "b": "ALG5"
+    },
+    {
+      "a": "ALG6",
+      "b": "ALG5"
+    },
+    {
+      "a": "ALG8",
+      "b": "ALG9"
+    },
+    {
+      "a": "ALG12",
+      "b": "ALG9"
+    },
+    {
+      "a": "ALG6",
+      "b": "ALG9"
+    },
+    {
+      "a": "MNS1",
+      "b": "ANP1"
+    }
+  ],
+  "scale_median_known": 1.010192256674979,
+  "scale_range_known": [
+    0.9544143438127591,
+    3.640990193882806
+  ],
+  "interpretation": "A robustness check on a fitted function. No independent transfer test, biological intervention, or pure interaction estimate. No positive-result-dependent choice of reference or multiplier."
+}

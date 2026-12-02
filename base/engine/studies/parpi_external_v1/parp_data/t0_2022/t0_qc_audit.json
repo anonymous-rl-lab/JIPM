@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "source_file": "GSE284018_read_counts2022.txt.gz",
+  "source_sha256": "2b2b14f757adfb6f9a1fffe9850bbaf98696693922bd78f2fb37b9d3ed634842",
+  "guide_fasta_sha256": "fd121321ab2c2e5642d61e00c893cd9dcee8ccac1d8e4aa189bf30d7dd279f18",
+  "rna_coverage_sha256": "e88c5bb60a3b756aeb67edbbc10ab58e3e262a6f35c7d6325d7a7d82c02c1eb6",
+  "code_sha256": "3b6f90209b49a58b65da07b62253fe84923372cebd944dbe9f37345e836f6b39",
+  "qc_contract": {
+    "construct_t0_min_each_rep": 50,
+    "pair_min_constructs": 4,
+    "pair_min_guides_each_gene": 2,
+    "pair_min_constructs_each_orientation": 1,
+    "single_min_constructs_each_guide": 8,
+    "single_min_distinct_ntc_each_guide": 4,
+    "single_min_constructs_each_orientation_each_guide": 2,
+    "ntc_min_constructs": 20,
+    "ntc_min_distinct_guides": 4
+  },
+  "raw_rows": 1301881,
+  "guide_library_size": 1141,
+  "absent_ordered_guide_pairs": 0,
+  "T0_numeric_fields_parsed": 2603762,
+  "endpoint_numeric_fields_parsed": 0,
+  "no_targets_derived": true,
+  "all_library_genes": 543,
+  "all_genes_passing_single_T0_QC": 533,
+  "primary_RNA_genes": 374,
+  "primary_RNA_genes_passing_single_T0_QC": 371,
+  "primary_RNA_pairs_before_T0_QC": 69751,
+  "primary_RNA_pairs_after_T0_QC": 68037,
+  "genes_in_eligible_pairs": 371,
+  "NTC_constructs_designed": 3025,
+  "NTC_constructs_T0_qualified": 3011,
+  "NTC_distinct_qualified_guides": 55,
+  "pair_exclusion_reasons": {
+    "insufficient_target_guide_coverage": 478,
+    "single_gene_QC": 466,
+    "fewer_than_4_constructs;insufficient_target_guide_coverage;missing_orientation;single_gene_QC": 321,
+    "fewer_than_4_constructs;insufficient_target_guide_coverage;single_gene_QC": 189,
+    "insufficient_target_guide_coverage;single_gene_QC": 134,
+    "fewer_than_4_constructs;insufficient_target_guide_coverage": 94,
+    "fewer_than_4_constructs;insufficient_target_guide_coverage;missing_orientation": 18,
+    "fewer_than_4_constructs": 5,
+    "fewer_than_4_constructs;single_gene_QC": 5,
+    "missing_orientation": 2,
+    "fewer_than_4_constructs;missing_orientation;single_gene_QC": 1,
+    "fewer_than_4_constructs;missing_orientation": 1
+  },
+  "pair_qualified_construct_histogram": {
+    "0": 127,
+    "1": 156,
+    "2": 158,
+    "3": 193,
+    "4": 747,
+    "5": 1004,
+    "6": 2407,
+    "7": 3864,
+    "8": 61095
+  },
+  "T0_quantiles": {
+    "rep1": {
+      "0": 0.0,
+      "0.01": 18.0,
+      "0.05": 51.0,
+      "0.25": 140.0,
+      "0.5": 227.0,
+      "0.75": 335.0,
+      "0.95": 527.0,
+      "0.99": 692.0,
+      "1": 2026.0
+    },
+    "rep2": {
+      "0": 0.0,
+      "0.01": 17.0,
+      "0.05": 50.0,
+      "0.25": 139.0,
+      "0.5": 227.0,
+      "0.75": 335.0,
+      "0.95": 526.0,
+      "0.99": 691.0,
+      "1": 2112.0
+    }
+  },
+  "scope": "RNA>=100 candidate full-screen cohort, input/T0-defined eligibility only; no pair split or label-based cohort selection.",
+  "output_sha256": {
+    "gene_qc.csv": "c960d646fa0927bf163cde341af9e0ad4ad0a5e4f51136d157d154b7ec641e3c",
+    "guide_qc.csv": "1e01305e74beb44779f59b669efc9f6761928848bdaedd68ccc275b62dfdb7b8",
+    "pair_qc_primary_RNA.csv": "f11eff1a3307236a3e5a680ef2661122a962d0a2cd65c3ab1cf5d08c07a4d1f2",
+    "t0_counts.npz": "a742baeda91036d7a0e5c0d85188e975dfeb9cab83eadfa43c3313e40b816edf"
+  }
+}

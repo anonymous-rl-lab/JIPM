@@ -1,0 +1,7 @@
+comparison,contrast,input_rep,target_rep,value,unit,low,high,point_positive,range_above_zero
+primary,overall sync gain,1,2,4.397760918274929,percent MSE reduction,2.847088098710457,6.005733709372134,True,True
+primary,overall sync gain,2,1,3.081022218779628,percent MSE reduction,1.6338262466842746,4.649496546946031,True,True
+primary,high-minus-low paired gain,1,2,0.001176363352914,squared-response units,-0.0007320958042206,0.0031431799583432,True,False
+primary,high-minus-low paired gain,2,1,0.0013166585041787,squared-response units,-0.0003240061145218,0.0029451514672225,True,False
+equal_budget,overall sync gain,1,2,4.397760918274929,percent MSE reduction,2.847088098710457,6.005733709372134,True,True
+equal_budget,overall sync gain,2,1,3.081022218779628,percent MSE reduction,1.6338262466842746,4.649496546946031,True,True

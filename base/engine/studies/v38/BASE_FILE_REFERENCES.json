@@ -1,0 +1,221 @@
+{
+  "format": "pad-shared-original-file-v1",
+  "files": [
+    {
+      "component_path": "core/PaD_source_data/yeast/evidence/scc/scc_predictions/A_match_costanzo.csv",
+      "base_path": "scc_results/scc_predictions/A_match_costanzo.csv",
+      "sha256": "9e7bfb8e656d12ff95885a679bd6dde99f84e589b7f16a3e6d14936f3d3b80e7",
+      "bytes": 57397
+    },
+    {
+      "component_path": "core/PaD_source_data/yeast/evidence/scc/scc_predictions/A_match_jonikas.csv",
+      "base_path": "reference/jonikas/A_match_predictions.csv",
+      "sha256": "76cc8ddccc7e3b13aa8279eb0ad1ab63e547d739852d6e757064750caab02ece",
+      "bytes": 17479
+    },
+    {
+      "component_path": "core/PaD_source_data/yeast/evidence/scc/scc_predictions/A_rbf_costanzo.csv",
+      "base_path": "scc_results/scc_predictions/A_rbf_costanzo.csv",
+      "sha256": "f19857d8da3658f39c7b12d8d78514431f4e6648406ecafb233dc8c829575471",
+      "bytes": 57446
+    },
+    {
+      "component_path": "core/PaD_source_data/yeast/evidence/scc/scc_predictions/A_rbf_jonikas.csv",
+      "base_path": "reference/jonikas/A_rbf_predictions.csv",
+      "sha256": "62f1458de7f4f648a4a85d23fd579fcf6ada6a366573370c32d9df7e262b0a52",
+      "bytes": 17620
+    },
+    {
+      "component_path": "core/PaD_source_data/yeast/evidence/scc/scc_predictions/D_only_costanzo.csv",
+      "base_path": "scc_results/scc_predictions/D_only_costanzo.csv",
+      "sha256": "b38f76bbf1a98cfc793c5c67d494879e1be1d5c60e927c325edebc86df00ed9e",
+      "bytes": 58365
+    },
+    {
+      "component_path": "core/PaD_source_data/yeast/evidence/scc/scc_predictions/D_only_jonikas.csv",
+      "base_path": "scc_results/scc_predictions/D_only_jonikas.csv",
+      "sha256": "28876732813bd18dce446d576fbc1a9cd73700b0a02d5aa927e478cbc6664ca4",
+      "bytes": 17575
+    },
+    {
+      "component_path": "core/PaD_source_data/yeast/evidence/scc/scc_predictions/P_only_costanzo.csv",
+      "base_path": "scc_results/scc_predictions/P_only_costanzo.csv",
+      "sha256": "42ddc384a586fbacee4f9394b0e2b7ed600f5fb67c3ee84fe6a3c87767582617",
+      "bytes": 58140
+    },
+    {
+      "component_path": "core/PaD_source_data/yeast/evidence/scc/scc_predictions/P_only_jonikas.csv",
+      "base_path": "scc_results/scc_predictions/P_only_jonikas.csv",
+      "sha256": "e36f266e9757d0150ae48c70a369fb46db852cce1888f3c0dd0c3545382cf0ff",
+      "bytes": 17740
+    },
+    {
+      "component_path": "core/PaD_source_data/yeast/evidence/scc/scc_predictions/PaD_costanzo.csv",
+      "base_path": "scc_results/scc_predictions/PaD_costanzo.csv",
+      "sha256": "7a5d4026b3d86e340b88173aa8b1b3f53610346bc73201dbbf4a20e01f17b6c0",
+      "bytes": 57378
+    },
+    {
+      "component_path": "core/PaD_source_data/yeast/evidence/scc/scc_predictions/PaD_jonikas.csv",
+      "base_path": "scc_results/scc_predictions/PaD_jonikas.csv",
+      "sha256": "7f94c125ab38c56e875ca63a9ab175491c5e7e7b70e0de5a8bdc913fc3516a1d",
+      "bytes": 17678
+    },
+    {
+      "component_path": "core/PaD_source_data/yeast/experiments/results/joint_control/costanzo_J_predictions.csv",
+      "base_path": "experiments/source/results/joint_control/costanzo_J_predictions.csv",
+      "sha256": "0a1406f4eccad08c4c4ed56c982c9982a9f87ffca9be81b5e571cca8f2fe27b1",
+      "bytes": 58448
+    },
+    {
+      "component_path": "core/PaD_source_data/yeast/experiments/results/joint_control/jonikas_J_predictions.csv",
+      "base_path": "experiments/source/results/joint_control/jonikas_J_predictions.csv",
+      "sha256": "8e6456b4e97a54d8074eb8001c435e78fb4f6038ab38a3159080b262d0737a9c",
+      "bytes": 17643
+    },
+    {
+      "component_path": "core/PaD_source_data/yeast/experiments/results/paper_source_predictions.csv",
+      "base_path": "experiments/source/results/paper_source_predictions.csv",
+      "sha256": "bdebae0e39215eaadd758edff09013d587d244d478f0f42da6c5dd76dfb74b25",
+      "bytes": 83238
+    },
+    {
+      "component_path": "core/external_v36/costanzo/ENVIRONMENT.json",
+      "base_path": "docs/environment_costanzo.json",
+      "sha256": "7e1311ea4e6d04b97aa0afdd3a6a0acde3a049601899eaea4d7755a240ece051",
+      "bytes": 323
+    },
+    {
+      "component_path": "core/external_v36/costanzo/PROTOCOL.md",
+      "base_path": "configs/costanzo.md",
+      "sha256": "92a21cb19fcf2cf98f7c9a6efcd49b718b5e961391fe6a3ce3d933c4312961ef",
+      "bytes": 5381
+    },
+    {
+      "component_path": "core/external_v36/costanzo/results/compute_summary.json",
+      "base_path": "reference/costanzo/compute_summary.json",
+      "sha256": "421f38ebea9828a7c9e790dcad9ff1bf239235e21381db9ffca3d0bf835dffaf",
+      "bytes": 513
+    },
+    {
+      "component_path": "core/external_v36/costanzo/results/leave_one_gene.csv",
+      "base_path": "reference/costanzo/leave_one_gene.csv",
+      "sha256": "afe063abf91575c38f70f195aea2a46a97befc47a2bab76f0e4bc7bbed465ad2",
+      "bytes": 130456
+    },
+    {
+      "component_path": "core/external_v36/costanzo/results/method_summary.csv",
+      "base_path": "reference/costanzo/method_summary.csv",
+      "sha256": "7f2e548d15b4158adc6aeded127a24d661c5eaf646ef78710f81c39a321655cc",
+      "bytes": 2386
+    },
+    {
+      "component_path": "core/external_v36/costanzo/results/pair_predictions.csv",
+      "base_path": "reference/costanzo/pair_predictions.csv",
+      "sha256": "c1bfdccb8dcea66705325b8475c2403863bed1fce7c9c5a7c713785e50e95ae8",
+      "bytes": 209132
+    },
+    {
+      "component_path": "core/external_v36/jonikas/ENVIRONMENT.json",
+      "base_path": "docs/environment_jonikas.json",
+      "sha256": "e5437cba821ee4eead329f18384d7c6360d095d6eb33d7437e15f471eb11bacf",
+      "bytes": 372
+    },
+    {
+      "component_path": "core/external_v36/jonikas/PROTOCOL.md",
+      "base_path": "configs/jonikas.md",
+      "sha256": "303d553b092fa015f563fa8be01d37796d1724c6923a6f19a1b194511e310d94",
+      "bytes": 4987
+    },
+    {
+      "component_path": "core/external_v36/jonikas/results/compute_summary.json",
+      "base_path": "reference/jonikas/compute_summary.json",
+      "sha256": "5d9b2638722a1402b12468026948eb6c586bdbda61d71cdc233280857b19da8f",
+      "bytes": 1149
+    },
+    {
+      "component_path": "core/external_v36/jonikas/results/known_direction_records.csv",
+      "base_path": "reference/jonikas/known_direction_records.csv",
+      "sha256": "6d51eea4521eafb49216fcb01c49e65fad7d85768ada8e5ae332c0dcfb07074d",
+      "bytes": 28801
+    },
+    {
+      "component_path": "core/external_v36/jonikas/results/leave_one_gene.csv",
+      "base_path": "reference/jonikas/leave_one_gene.csv",
+      "sha256": "98d8b1a5a40f0407420483a55f6aeb811965b5a552c6045888ba03644e4a0118",
+      "bytes": 33224
+    },
+    {
+      "component_path": "core/external_v36/jonikas/results/method_summary.csv",
+      "base_path": "reference/jonikas/method_summary.csv",
+      "sha256": "ba506f55023ee407a0ccacd0a34647e7ce94323f9e4dd2dd5f612b303ebea76a",
+      "bytes": 2042
+    },
+    {
+      "component_path": "core/external_v36/jonikas/results/pair_predictions.csv",
+      "base_path": "reference/jonikas/pair_predictions.csv",
+      "sha256": "bacbd81a464117aa780621c1410895f16d723634a39ce8edd6687ffb81b7eae4",
+      "bytes": 50827
+    },
+    {
+      "component_path": "core/external_v36/jonikas/results/ranking_changes.csv",
+      "base_path": "reference/jonikas/ranking_changes.csv",
+      "sha256": "bc4ba37a3518b94cd0f10197eca451e64b4d655aef8257bc220e81fabc253ea3",
+      "bytes": 543772
+    },
+    {
+      "component_path": "core/jonikas_background/inputs/J_original_predictions.csv",
+      "base_path": "experiments/source/results/joint_control/jonikas_J_predictions.csv",
+      "sha256": "8e6456b4e97a54d8074eb8001c435e78fb4f6038ab38a3159080b262d0737a9c",
+      "bytes": 17643
+    },
+    {
+      "component_path": "core/jonikas_background/inputs/PaD_original_predictions.csv",
+      "base_path": "reference/jonikas/PaD_predictions.csv",
+      "sha256": "fc7814cb5df5ae5fa9d949f6eed398dce1bf2882e2b5eb40b659de48beb49374",
+      "bytes": 16305
+    },
+    {
+      "component_path": "core/jonikas_background/inputs/features.npz",
+      "base_path": "experiments/source/data/jonikas/KEGG.npz",
+      "sha256": "3c30baec5ec0c2f3d036a8cf564fc06afb1634ffcd26ca502307189c7e43e5f5",
+      "bytes": 41092
+    },
+    {
+      "component_path": "core/jonikas_background/inputs/legacy_kernel.py",
+      "base_path": "src/pad/kernel.py",
+      "sha256": "00a3f0a9909394dd7e7cad20cc175cd92f8926f1e2fb90c4bf14cfdc0b3b3b9b",
+      "bytes": 2938
+    },
+    {
+      "component_path": "core/jonikas_background/inputs/rows.csv",
+      "base_path": "experiments/source/data/jonikas/KEGG.csv",
+      "sha256": "36963b87f86cab91d3b7a3a52c5dfa7a137f3c4d6ed81d9f06e168f6bbfa735f",
+      "bytes": 57873
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/model/archive/upstream/fit_pad.py",
+      "base_path": "studies/gb37/hsp12_36/code/fit_pad.py",
+      "sha256": "3ae9481eeac3009c8682cdac50b949479793af954f369a372bcce0c9511a6651",
+      "bytes": 9541
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/model/data/expression.npz",
+      "base_path": "studies/gb37/hsp12_56/inputs/expression.npz",
+      "sha256": "b49163f05beebd0a1b96ce447442e31b66b9a95b636d45d67272dcfb6d8d02fb",
+      "bytes": 27689
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/model/data/phenotypes.csv",
+      "base_path": "studies/gb37/hsp12_56/inputs/phenotypes.csv",
+      "sha256": "7852dfcc81d16dd6ff46a6be758c88f77f6edb06f49014ae69dfaaeb26234a29",
+      "bytes": 57008
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/model/data/practice_labels.csv",
+      "base_path": "studies/gb37/hsp12_144/inputs/practice_labels.csv",
+      "sha256": "286547f00dd0456832baa8507b83d21386a3d99a2149069eaf535d7e553ea371",
+      "bytes": 19119
+    }
+  ]
+}

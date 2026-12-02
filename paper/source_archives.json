@@ -1,0 +1,27 @@
+{
+  "manuscript": {
+    "name": "JIPM_v52_NCS_Paper.zip",
+    "bytes": 9539511,
+    "sha256": "5db63ff53c0af66f1ed13b91bece1441e4980da1b0157f1681da9b5b0dd5bfd7"
+  },
+  "historical_v15": {
+    "name": "JIPM_GitHub_v15_Complete.zip",
+    "bytes": 178560976,
+    "sha256": "036ed7729161735e49b12837756449715956d4d8829000612b8e5f6c6915987b"
+  },
+  "prior_code": {
+    "name": "JIPM_GitHub_v16_Paper_v51.zip",
+    "bytes": 88194749,
+    "sha256": "0e319872c4f8fa3fd2a822527b0484eb74f13ab1a97f72512cd5e6438c734dac"
+  },
+  "historical_SI_plot_sources": {
+    "name": "PaD_Paper_v36.zip",
+    "bytes": 4295789,
+    "sha256": "dbb9eac8d119b93641d04b707fc9066357914d5ab2e048403aae553a3bfe8bab",
+    "scripts": [
+      "make_figures.py",
+      "make_experiment_figures.py",
+      "make_external_figures.py"
+    ]
+  }
+}

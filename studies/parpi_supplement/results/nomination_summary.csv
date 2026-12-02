@@ -1,0 +1,12 @@
+method,cross_2022_to_2023_strong_of_291,cross_2023_to_2022_strong_of_291,within_strong_of_1174,within_first_of_1174,first_recovered_of_188,first_recovered_of_153,first_lost_from_908
+partner_single,276,262,1105,887,15,8,36
+equal_rank,279,264,1115,884,35,0,59
+original_pair,276,263,1114,908,0,0,0
+consensus,277,265,1116,906,3,1,5
+consensus_disagree,277,265,1115,907,2,0,3
+functional,277,262,1126,934,48,34,22
+functional_disagree,277,263,1117,915,17,3,10
+listwise,276,261,1114,908,0,0,0
+listwise_disagree,276,263,1114,908,0,0,0
+neighbor,273,262,1114,901,9,4,16
+neighbor_disagree,276,263,1113,904,5,0,9

@@ -1,0 +1,14 @@
+{
+  "sealed_utc": "2026-11-26T08:38:47.173150+00:00",
+  "simulation_results_accessed": false,
+  "files": {
+    "prepare_reference_simulation.py": "d623bd605f160e6fd902afcb2d9b0c522f4f1a02a56964af83cdbf585431d3f1",
+    "simulation_protocol.json": "b061ec16bbead2d8dc34b7fed8ce7fb9dc5158e8d0f97911bbced1e853e18c7a",
+    "pair_identity_and_cell_counts.csv": "340bd37d800c7d694dc90330370c8da627068c6ddcc70479ffeb487860262719",
+    "calibration_WT_and_coverage.npz": "869fa263f7eb076114843572e4fb3aef3a7494fcae6a1510a8e750f6e4407324",
+    "WT_marginal_calibration.csv": "012ebfccbbf6b42a3a51c7a6015934523f7c2c7444736195c1059ac3be5b9b4a",
+    "run_reference_simulation.py": "1339ebdbaed7b81c3da7f0bfcec283fd5dc4bcf8121ca86e8e1608bcf7833ab1"
+  },
+  "original_reference_sha256": "9a2124e883f7913e7a9b1a90b379bfc2c4fc1dd26a435bf15069dead0893838e",
+  "original_real_trial_seal_sha256": "0d8c729ba35de958d1e0508813ff7228893673170c6edcf8fc99911a4ed2327b"
+}

@@ -1,0 +1,11 @@
+{
+  "target_sha256": {
+    "2022": "7a80b46dfe35c0fb3eab7e483bba6b7de3eb4692f46ba5bed62380cfc46befb2",
+    "2023": "0b613e7cf9f6a21b4315ffa562a3312224ba0e6465100a58e28df4fde17f7f7b"
+  },
+  "prediction_seal_sha256": "4ccf1d40ab439a8da17fc743cbb693f046cb10b9624c1581aaf404bd11da978e",
+  "gene_node_draws": 2000,
+  "rng_seed": 20261130,
+  "bootstrap_gene_universe": "union of primary HGNC nodes, same draws in all cells",
+  "all_four_cells_pass": false
+}

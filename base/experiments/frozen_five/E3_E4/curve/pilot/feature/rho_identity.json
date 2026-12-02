@@ -1,0 +1,41 @@
+{
+  "raw_matrix_sha256": "b143ac6eaabe529b7a029a9cd9ac6d8c891a4be75e66ce3c7db6fc946a509f03",
+  "source_matrix_n_genes": 444,
+  "training_label_use_for_features": false,
+  "absolute_nonzero_matrix_entries_for_original_odd8_scale": 84452,
+  "fixed_odd8_scale": 0.12811811874101975,
+  "max_identity_error": {
+    "odd": 0.0,
+    "xd": 0.0,
+    "xdr": 0.0
+  },
+  "n_records": 168,
+  "n_unordered": 84,
+  "n_rho_measured": 61,
+  "n_annotated_rho_measured": 15,
+  "n_annotated": 21,
+  "unique_pair_zeroed_missing": 23,
+  "support_abs_r_quantiles": [
+    0.014600596180953218,
+    0.1371712726613592,
+    0.3095833559880652,
+    0.5323690612615537,
+    1.108222850365295,
+    1.4603646497470297,
+    2.99478204354897
+  ],
+  "observed_pair_counts_below_at_or_above_point3": [
+    14,
+    47
+  ],
+  "observed_annotated_counts_below_at_or_above_point3": [
+    0,
+    15
+  ],
+  "observed_annotated_abs_r_range": [
+    0.4222925224528675,
+    1.6592256229291653
+  ],
+  "even_index_zero_based": 10,
+  "odd_index_zero_based": 7
+}

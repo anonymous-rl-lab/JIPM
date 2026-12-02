@@ -1,0 +1,18 @@
+{
+  "prediction_sha256": "686e2e221b0c99d18eee1a6baa6072c934e338da0a861e4c6652d623e7bec05a",
+  "scorer_sha256": "4eafd55d7f51ccfe83af5677288f1edb85479b5042e2ce955dced840e4ce7a58",
+  "candidate": "PaD_static_WTearlylate",
+  "comparators": [
+    "nearest",
+    "B2",
+    "R_taskrank",
+    "original_kernel",
+    "matched_no_WT"
+  ],
+  "zero_margin": 1e-10,
+  "queries_per_study": {
+    "Hsp12_524_blind_roster": 524
+  },
+  "orientation": "canonical A is +1; zero or abs(score)<=1e-10 is a tie",
+  "candidate_priority": "both endpoints correct on all and true switch pairs; report stable retention across each registered comparator"
+}

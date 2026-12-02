@@ -1,0 +1,21 @@
+{
+  "PaD_Paper_v36.zip": {
+    "sha256": "dbb9eac8d119b93641d04b707fc9066357914d5ab2e048403aae553a3bfe8bab",
+    "bytes": 4295789
+  },
+  "PaD_Reproducibility_v38.zip": {
+    "sha256": "bcb51c1fef28c5f6a4f121b05951a156fc3e7a4f19a4c27c66b3b6ead6fa2da6",
+    "bytes": 215621249,
+    "source_file": "PaD_Paper_v39_Full_Package_20261127.zip",
+    "outer_sha256": "a4959bf7a96fd9e6b8ff3aee91bd1071049dd7bdbaa95bd9920cbb7389385a8f",
+    "outer_member": "PaD_Paper_v39/Reproducibility/archive/PaD_Reproducibility_v38.zip"
+  },
+  "PaD_Real_Data_Experiments_Cycle1_20261126.zip": {
+    "sha256": "53a8b25e0540bd996f84b37a2e9e15639cf8ce29b04a0158b14498b9fa096884",
+    "bytes": 48986508
+  },
+  "PaD_Paper_v33.zip": {
+    "sha256": "63997eab0afd49f9bf3d534081e01be487888c4c1f2212fc8b4e5e7612c38464",
+    "bytes": 4249349
+  }
+}

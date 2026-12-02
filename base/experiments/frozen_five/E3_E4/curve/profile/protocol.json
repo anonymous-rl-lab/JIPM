@@ -1,0 +1,15 @@
+{
+ "description": "Jonikas historical development audit, profile conditional on original endpoint-excluded kernel hyperparameters; preregistered before initialization of this run.",
+ "gamma_grid_in_units_log4": [-1,-0.75,-0.5,-0.25,0,0.25,0.5,0.75,1],
+ "eta_bounds_in_units_log16": [-1,1],
+ "eta_initial_grid_points": 9,
+ "eta_search": "Evaluate nine equally spaced eta values including both limits. Refine all discrete local minima (endpoints included) over the two adjacent half-open intervals combined, or the one adjacent interval at boundaries, using bounded scalar optimization. Compare these results and the initial grid values. Tie break by |eta|. xatol=0.00005. This is a numerical profile, without a global-optimum guarantee.",
+ "relative_near_tolerances": {"strict":0.001,"broad":0.01},
+ "absolute_sensitivity_tolerances": {"absolute_0p001":0.001,"absolute_0p01":0.01},
+ "definition":"Relative tolerance q retains candidates with penalized within-outer-training objective <= (1+q) * minimum among the nine profiled gamma values of that fold. Absolute checks compare to minimum+epsilon in the original balanced squared F-loss plus curve penalty units. Baseline plain constant and complete fitted curve are historical references, not used to choose the profile thresholds.",
+ "objective": "Unchanged rho_pilot/model/fit_curves.py TrainingObjective.details with 0.05 mean squared deviation from original curve. Use original pair-specific mixture and ridge. Solve kernel ridge anew for every eta/gamma.",
+ "separation": "Phase 1 uses only endpoint-excluded inner validation labels to locate optima and select near-optimal sets in all 84 outer folds. Write and hash all selections before phase 2 constructs test predictions and joins external directions.",
+ "readout":"For each held-out pair, F_AB and F_BA are the two ordered classification scores; chi (original d)=(F_AB-F_BA)/2. Report the sign in lexicographic pair order for all 84, and orient to the recorded arrow for the 21 annotated. Reverse means minimum chi < -1e-10 and maximum chi > +1e-10; a tie is tracked separately. Do not interpret the signs of unannotated pairs as correct or incorrect.",
+ "support":"Normalize observed residual to u=x/(x+0.3) and to heldout-fold training empirical midrank (less + 0.5 equalled)/n among unique measured pairs. Use NA if missing and record both all-measured and measured annotated support counts. Record spans of calibrated rho and normalized full admissible gamma range per retained set; report all folds including those with no measurement.",
+ "reporting":"The near-optimal width is descriptive sensitivity of a fitted criterion, not a confidence interval. Retain all thresholds. Include the ROT2-CWH41 example because it is historically known, and list ALL 21 annotated and ALL background pairs. No best outer curve may be reported as a fitted result."
+}

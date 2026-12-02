@@ -1,0 +1,30 @@
+{
+  "study": "fong2024",
+  "organism": "human",
+  "contexts": "MCF10A d4 reference; MCF7 vs MDA-MB-231 at d9 after earliest d4 and d6/d3. Biological cancer cell replicates rotate, shared plasmid library baseline.",
+  "cycles": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "mapped": 11621,
+  "historical": 2500,
+  "rna_pair_count": 11554,
+  "eligible": 9093,
+  "split_counts": {
+    "0": 2713,
+    "1": 1833,
+    "2": 1807,
+    "3": 938,
+    "4": 1802
+  },
+  "frozen_protocol": "bc6b96c9549a04c38c47f30e06fdd20d8205366836c5101fef6877d2400f2e84",
+  "history_hash": "7c0df8c1344046fa5b9972f914469aa149f097e332dd85392cd15a9cec75ff88",
+  "extra_canonical_exclusions_total": 75,
+  "extra_canonical_exclusions_with_rna": 75
+}

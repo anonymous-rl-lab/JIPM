@@ -1,0 +1,10 @@
+{
+  "break_even_percentage_max_abs_error": 4.1611158962950867e-13,
+  "residual_gain_percentage_max_abs_error": 2.3803181647963356e-13,
+  "known_risk_at_10pct_max_abs_error": 5.898059818321144e-17,
+  "source_hashes": {
+    "results.csv": "42372de23b2cf8ef79fac54ffc492533b30d4b28981d2067ce5ae68b3828afdf",
+    "components.csv": "47dea32cabf717b8ec9eba66bfac141cd96acd0ba5476220bb96a4470669617f",
+    "gene_reweight.csv": "428af11586e918c1c2aa7f8d45814537c89a4549ed6f64565a3ba27d802d10c1"
+  }
+}

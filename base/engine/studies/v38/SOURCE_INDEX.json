@@ -1,0 +1,394 @@
+{
+  "original_container": "PaD_Reproducibility_v38.zip",
+  "files": [
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/PROTOCOL.md",
+      "sha256": "952910f1fc4bfac93c826efa531aa645d67641b8c9609403ddffba637b19c97a",
+      "bytes": 4025,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/PROTOCOL.md"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/code/evaluate_decoders.py",
+      "sha256": "1222c5d9e72ea62d51a7c9e255d22bac7a8f0c2d959017e178eb85c6b9b7dfc3",
+      "bytes": 13004,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/code/evaluate_decoders.py"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/code/nested_scores.py",
+      "sha256": "5b6fb3f988355bd363f95f8a1169fc60ccab5b79ef0c53bc3f0887e999ae604e",
+      "bytes": 14764,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/code/nested_scores.py"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/environment.json",
+      "sha256": "59cc65657fbbb28e061adc97c67f0415afc3d72ee73d17a9c14feb7c796dc13b",
+      "bytes": 115,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/environment.json"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/reproduce.py",
+      "sha256": "bd460b6e99fa857aee49d5f9eb47f944ed4a8e29cbfb2da2255f1787c4b3c7fc",
+      "bytes": 1857,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/reproduce.py"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/requirements.txt",
+      "sha256": "c639b07032d400a52f8f6d6a708acf064afa40e00fd3ff8a35aa67b6b39e4d02",
+      "bytes": 69,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/requirements.txt"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/results/metrics.csv",
+      "sha256": "87ad73341adea0196a2c88b2e914011f765fa277ee134440ac0660d0c75179c6",
+      "bytes": 1366,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/results/metrics.csv"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/results/paired_summary.csv",
+      "sha256": "00ed43d3d67fb925e235fe3d6be15fe85d5ae1e86947e030261c352aaabac987",
+      "bytes": 552,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/results/paired_summary.csv"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/README.md",
+      "sha256": "4df40b7930a30bfa9a7e45496acd644609d2e34d1e33d23fa3a770dbb56197cb",
+      "bytes": 5116,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/source/README.md"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/measurement/results/pairs.csv",
+      "sha256": "38e8aebec75f4add927e5bacfbb5a0134b2d221a4be61a974fa7a110d3ed5620",
+      "bytes": 98982,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/source/measurement/results/pairs.csv"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/model/README.md",
+      "sha256": "4da8e570d83af59574d36f9c9248e5b40926aa82189ca9bd793409d4cb77219e",
+      "bytes": 3122,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/source/model/README.md"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/model/SPEC.md",
+      "sha256": "bc0e0040ba3bce71c71b0b5fabd2333957208a4f6e023fc30d21c39d0dfc15cf",
+      "bytes": 2619,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/source/model/SPEC.md"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/model/archive/fit.py",
+      "sha256": "9152944ec64a051debfd4fb729d4826d84fd7db73b72ee01282513d49809b3db",
+      "bytes": 5730,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/source/model/archive/fit.py"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/model/data/single_inputs.csv",
+      "sha256": "33902b72b30b03d02bf3c99cd53f049b39ba089d5fa194b2272d17949fcc77d1",
+      "bytes": 1853,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/source/model/data/single_inputs.csv"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/model/results/scores.csv",
+      "sha256": "96b97dede429fc9334dacb563f87a2fb64ed7daa9aba2a897522a92df869e3aa",
+      "bytes": 107351,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/source/model/results/scores.csv"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source_manifest.json",
+      "sha256": "32edb92eac894f6b5767b3090bcf18174083e996509f0579ca4601041b148428",
+      "bytes": 1811,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/source_manifest.json"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/README_REPRODUCE.txt",
+      "sha256": "147b08b55414da789e83e8d1d2eed009ef916c1d6ae6b7eae9de0bc70e4e3c76",
+      "bytes": 2853,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/README_REPRODUCE.txt"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/audit/audit_confirmation_results.py",
+      "sha256": "a850c37162ae029c6882da1736656df1998261f9762f5b644e22ebd2cf361692",
+      "bytes": 14071,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/audit/audit_confirmation_results.py"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/audit/audit_continuous_generator.py",
+      "sha256": "114259ebd2a380593553c257bcab090ee27007b25cfb4c279830e8297adeeec2",
+      "bytes": 3275,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/audit/audit_continuous_generator.py"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/audit/audit_mechanistic_confirmation.py",
+      "sha256": "a2ead6a65421146216d050a4eccffa01657b2891250dad672dda237ba194b541",
+      "bytes": 12003,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/audit/audit_mechanistic_confirmation.py"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/confirmation_lock.json",
+      "sha256": "a1323a3a1424308f47c14149e41c36529e38645e68adcc73424af096907a4ba4",
+      "bytes": 12684,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/confirmation_lock.json"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/continuous_generator.py",
+      "sha256": "8e719ca47ec9cf38031e3100b350349034ccb8b80d7801038de91e21a5801f6b",
+      "bytes": 6339,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/continuous_generator.py"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/development/candidate_grid_before_scores.json",
+      "sha256": "7efe10550d8af6f05792879303ecba84abd0389ce98918fd99ba499472033ed5",
+      "bytes": 104858,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/development/candidate_grid_before_scores.json"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/development/selection.json",
+      "sha256": "0319bacb19997b5d1844b8d2311f7bc08ba40f768201737cc6852599a19fb532",
+      "bytes": 4093,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/development/selection.json"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/development_plan.json",
+      "sha256": "b68de09945eef182bc6d709ec24c6c0ec734729736a8950282114288046b7695",
+      "bytes": 3842,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/development_plan.json"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/kernel_dev/kernel_mixture.py",
+      "sha256": "04f2db333729ec8f51ebe603e2b0c164317c7ccba59102d16b68ae7206864af1",
+      "bytes": 10181,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/kernel_dev/kernel_mixture.py"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/kernel_dev/run_mechanistic_validation.py",
+      "sha256": "47a0c81ef92175484d3876bc6480d6601ea6386a4bf5a66c761564d4252fb2ef",
+      "bytes": 21362,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/kernel_dev/run_mechanistic_validation.py"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/pre_confirmation_statistical_addendum.json",
+      "sha256": "e6fa64d32e297bd9cde924cff675c5b80ef1889e56b31d28f6a12e85a4a73764",
+      "bytes": 1207,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/pre_confirmation_statistical_addendum.json"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/requirements.txt",
+      "sha256": "d1e817948151834b56e6851d7639177460a7980937a81363bef2731fc96dc50f",
+      "bytes": 41,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/requirements.txt"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/run_direction_gain.py",
+      "sha256": "644d64628b683bb64e28a5d38c1e16254d2f8fbb66a0616736839c77ee2578d5",
+      "bytes": 19576,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/run_direction_gain.py"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/scm_design/mechanistic_joint_generator.py",
+      "sha256": "3b53a6684515a0cfd1b3cb743f4a0a0c9caa46d1e895b5af99902a7f94828f7d",
+      "bytes": 15455,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/scm_design/mechanistic_joint_generator.py"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/scm_design/mechanistic_plan_before_scores.json",
+      "sha256": "5f0e778fb3c4f71611ca4c9dc84a2bd8c944f7881eb49ff925cbcef459bf0085",
+      "bytes": 5993,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/scm_design/mechanistic_plan_before_scores.json"
+    },
+    {
+      "component_path": "upstream/pad_direction_gain_v2/scm_design/mechanistic_plan_before_scores.sha256",
+      "sha256": "f5b5dec61a3678ba59cc875826976ee9178aedeb5aa76d7055167c9764a76874",
+      "bytes": 65,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_direction_gain_v2/scm_design/mechanistic_plan_before_scores.sha256"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/adapter/__init__.py",
+      "sha256": "b7091a653b0403be623fe73a8bccc64c08489e837023dab7b21522219eaecb91",
+      "bytes": 206,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/adapter/__init__.py"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/adapter/costanzo_d_adapter.py",
+      "sha256": "3a5af7adcf09e55420c11f43cc98dcb9e1c66e0c481a8ece4d2bb1c074de5b0b",
+      "bytes": 6103,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/adapter/costanzo_d_adapter.py"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/adapter/costanzo_d_fixed_constants.json",
+      "sha256": "4885b3bfa1f31fd8d8bb193457d81b22faa64a30351c95e2819d021e06a3272a",
+      "bytes": 2936,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/adapter/costanzo_d_fixed_constants.json"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/adapter/costanzo_row_features_original.py",
+      "sha256": "7db2099657db4e0f38551f01f0c5ed8c349dd070e9fc31b13122be77d3485217",
+      "bytes": 1082,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/adapter/costanzo_row_features_original.py"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/input_restore/legacy_P_recovery/legacy_P_exact_recovery.json",
+      "sha256": "169258588f6e9ee4b89b4b9e3653dc341ba5fcd919886ecc74256cc21b761a63",
+      "bytes": 53047,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/input_restore/legacy_P_recovery/legacy_P_exact_recovery.json"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/input_restore/legacy_p_encoder.py",
+      "sha256": "8a2acb08ba62b255a091624e0d5eee11d646689774b7eb9f2f879883a7ee46ad",
+      "bytes": 5538,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/input_restore/legacy_p_encoder.py"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/model_suite/__init__.py",
+      "sha256": "8f6993f510864a2b2c195a75abbf0f401ae7f3f4f684181afa0a803a5f7a668a",
+      "bytes": 80,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/model_suite/__init__.py"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/model_suite/fold_models/fold0/manifest.json",
+      "sha256": "75c772da510473a9f75e6a038a87780d3161704bb4ff860b1ef41e2c4cd7d2a0",
+      "bytes": 7532,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/model_suite/fold_models/fold0/manifest.json"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/model_suite/fold_models/fold1/manifest.json",
+      "sha256": "6076dd73e26397967553652b66a71612fd8f697b1d5529a34bcdc3c51531aece",
+      "bytes": 7471,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/model_suite/fold_models/fold1/manifest.json"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/model_suite/fold_models/fold2/manifest.json",
+      "sha256": "fe0f20bd05133f332f4c8258856b5df13e0abb7ec43f36b5241985f551c26fa0",
+      "bytes": 7514,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/model_suite/fold_models/fold2/manifest.json"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/model_suite/fold_models/fold3/manifest.json",
+      "sha256": "5d9b6557f5f900312d18cca56eb89fd0240b2e44bd130fa34aa0390575dd491b",
+      "bytes": 7520,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/model_suite/fold_models/fold3/manifest.json"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/model_suite/fold_models/fold4/manifest.json",
+      "sha256": "e06c1c36e653643ce6b39f0b5ef6b34fbaee6d02d75b30ca1ba133784780c6df",
+      "bytes": 7506,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/model_suite/fold_models/fold4/manifest.json"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/model_suite/fold_models/manifest.json",
+      "sha256": "ac7c42f97a81f08d84ffa111578fe7fa535bccb8ccf6efa35e76792e8acec33f",
+      "bytes": 811,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/model_suite/fold_models/manifest.json"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/model_suite/predict.py",
+      "sha256": "8c1652abedf10b3bdf0b0419bf7cbc927cddae143ad123cc63c07cfd9f06b95b",
+      "bytes": 10938,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/model_suite/predict.py"
+    },
+    {
+      "component_path": "upstream/pad_new_relation_v1/protocol/prediction_seal.json",
+      "sha256": "0d8c729ba35de958d1e0508813ff7228893673170c6edcf8fc99911a4ed2327b",
+      "bytes": 3571,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_new_relation_v1/protocol/prediction_seal.json"
+    },
+    {
+      "component_path": "upstream/pad_paper_v38/analysis/scm_joint_audit/run_scm_joint_audit.py",
+      "sha256": "2a1397c9818aebbc1e45824792ca635ae543998b3731bb8cb9cd2480e5f35591",
+      "bytes": 25053,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_paper_v38/analysis/scm_joint_audit/run_scm_joint_audit.py"
+    },
+    {
+      "component_path": "upstream/pad_synthetic_validation_v1/frozen_learner.py",
+      "sha256": "596feb814dd9ca8acff428f0b5a35f9176914973aa1f22b247d4fc84318b5736",
+      "bytes": 3864,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_synthetic_validation_v1/frozen_learner.py"
+    },
+    {
+      "component_path": "upstream/pad_synthetic_validation_v1/model/forward_scm.py",
+      "sha256": "38aea841fa3b6af5e83cfa6a32c61e0a4bac88804d6fdf7d53198c74ba629591",
+      "bytes": 25108,
+      "storage": "solid_xz",
+      "original_member": "v38_extension/pad_synthetic_validation_v1/model/forward_scm.py"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/model/archive/upstream/fit_pad.py",
+      "base_path": "studies/gb37/hsp12_36/code/fit_pad.py",
+      "sha256": "3ae9481eeac3009c8682cdac50b949479793af954f369a372bcce0c9511a6651",
+      "bytes": 9541,
+      "storage": "shared_base",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/source/model/archive/upstream/fit_pad.py"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/model/data/expression.npz",
+      "base_path": "studies/gb37/hsp12_56/inputs/expression.npz",
+      "sha256": "b49163f05beebd0a1b96ce447442e31b66b9a95b636d45d67272dcfb6d8d02fb",
+      "bytes": 27689,
+      "storage": "shared_base",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/source/model/data/expression.npz"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/model/data/phenotypes.csv",
+      "base_path": "studies/gb37/hsp12_56/inputs/phenotypes.csv",
+      "sha256": "7852dfcc81d16dd6ff46a6be758c88f77f6edb06f49014ae69dfaaeb26234a29",
+      "bytes": 57008,
+      "storage": "shared_base",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/source/model/data/phenotypes.csv"
+    },
+    {
+      "component_path": "upstream/pad_decoder_upgrade_v1/source/model/data/practice_labels.csv",
+      "base_path": "studies/gb37/hsp12_144/inputs/practice_labels.csv",
+      "sha256": "286547f00dd0456832baa8507b83d21386a3d99a2149069eaf535d7e553ea371",
+      "bytes": 19119,
+      "storage": "shared_base",
+      "original_member": "v38_extension/pad_decoder_upgrade_v1/source/model/data/practice_labels.csv"
+    }
+  ]
+}

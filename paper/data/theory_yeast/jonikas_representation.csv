@@ -1,0 +1,3 @@
+model,original_full_score_auroc,expanded_full_score_auroc,ordered_records,positive_records
+Matched additive,0.827664,0.585358,168,21
+JIPM,0.881114,0.866213,168,21

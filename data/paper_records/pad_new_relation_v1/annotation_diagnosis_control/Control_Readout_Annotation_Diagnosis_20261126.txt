@@ -1,0 +1,122 @@
+Control nominated-readout annotation diagnosis
+Date: 2026-11-26
+Scope: post-unblinding technical diagnosis only; frozen reference unchanged
+
+MAIN CONCLUSION
+The exact YTA7 readout was not assigned to the wrong ORF or an off-by-one matrix
+row. YTA7 maps to YGR270W, which appears uniquely in the author features file.
+However, that same file also contains a separate composite feature named
+"YGR269W, YGR270W" with gene name "YGR269W, YTA7". The exact YGR270W row has
+zero UMI across all 3,946 already-selected Control cells, while the composite
+row has 249 UMI in those cells. This is a concrete measurement/annotation
+ambiguity. Zero exact-row counts do not establish that YTA7 is biologically
+inactive or untranscribed. The composite feature is not a validated synonym
+for YTA7 and cannot simply be substituted or added to the frozen readout.
+
+AUTHORIZED DIAGNOSTIC BOUNDARY
+Only the 67 already nominated readout identities, their exact/composite feature
+metadata, and corresponding rows in GSM8454314 Control were inspected. The
+only new count summaries were total UMI and nonzero matrix entries across the
+3,946 already-selected cells as one group. There was no genotype stratification,
+new contrast, effect estimate, hypothesis test, model fit or composite merging.
+NaCl was not opened. Frozen nominees, predictions, reference protocol, reference
+ledger and prediction seal hashes were checked before and after and unchanged.
+
+IDENTITY CHAIN
+Author source: GSM8454314_2022_features.tsv.gz
+  Exact feature ID YGR270W, name YTA7:
+    zero-based feature row 449; Matrix Market row 450.
+  Composite feature ID "YGR269W, YGR270W", name "YGR269W, YTA7":
+    zero-based feature row 10746; Matrix Market row 10747.
+  Barcode feature bc_YGR270W:
+    a different feature (zero-based row 4420), not the endogenous readout.
+  YGR270C-A:
+    a different reverse-strand ORF feature, not an alias for YGR270W.
+
+IOC3 maps to YFR013W, endogenous zero-based feature row 10313.
+The genotype barcode rows bc_YFR013W_1 and bc_YFR013W_2 are separate from it.
+
+The saved nominated compact extraction records zero YGR270W UMI for every
+planned measurement of that readout: 1,481 cells total, including 1,029 WT
+cells and 42 IOC3-deletion cells. Its other 2,465 entries are -1 because those
+readout/genotype combinations were unplanned, not because they measured zero.
+The separately authorized aggregate raw-matrix check confirms exact-row zero
+across all 3,946 selected cells, so the zero is not caused by that sentinel.
+
+ALL 67 NOMINATED READOUTS
+All 67 have a unique exact feature ID, and all exact feature names match the
+old gene symbols. Exactly three nominated readouts also occur in a composite
+feature. These are also exactly the three whose exact row has aggregate zero:
+
+Gene    Exact ID   Exact UMI   Composite ID         Composite UMI
+ITC1    YGL133W            0   YGL133W, YGL132W                78
+YTA7    YGR270W            0   YGR269W, YGR270W               249
+KTI12   YKL110C            0   YKL111C, YKL110C               232
+
+These UMI values are totals across all 3,946 selected Control cells. They are
+not WT-versus-mutant comparisons, and they do not assign the composite counts
+to one of its ORFs.
+
+The frozen nominee identities contain ITC1 in 12 pairs, YTA7 in 11 pairs and
+KTI12 in 7 pairs. These sets do not overlap, giving 30 of 386 pairs with this
+specific annotation issue. Only IOC3|YTA7 among the five AJ C_D pairs falls in
+this subset. The remaining 356 pairs cannot be explained by these three
+composite-feature ambiguities. This diagnosis does not explain away the full
+zero-complete-direction result or establish that a revised readout would pass.
+
+WHAT THE ANNOTATION DOES AND DOES NOT ESTABLISH
+The frozen reference script deliberately performs exact ID lookup. Therefore
+its mechanical behavior is consistent with the locked protocol: it selects
+YGR270W and leaves the separate composite feature out of the YTA7 numerator.
+Both rows are part of the source expression feature inventory. Consequently,
+unique exact IDs alone were insufficient as a pre-unblinding measurement audit.
+
+The restored SGD feature annotation assigns distinct identifiers to YGR269W
+and YGR270W, to YGL132W and YGL133W, and to YKL111C and YKL110C. The extra ORFs
+are classified as dubious, but that does not make their identifiers synonyms
+for the nominated verified genes. The current SGD CDS coordinates also do not
+justify treating the two IDs as the same feature; custom transcript boundaries
+may differ. No claim that these CDS intervals themselves overlap is made here.
+
+The authors report Cell Ranger v4.0.0 with a reference originating from the
+Nadal-Ribelles et al. 2014 study and added barcode sequences. The public Zenodo
+file listing inspected here contains figure scripts, Seurat objects, tables
+and microscopy code. The exact custom Cell Ranger GTF/FASTA and read-assignment
+provenance were not found in that listing or the available GEO feature outputs.
+Without these, the cause of composite-feature construction and the allocation
+of individual molecules to YTA7 versus the other ORF remain unresolved.
+
+Current evidence supports this wording:
+  "The frozen exact-ORF RNA readout was not measurable for YTA7. A separate
+   composite reference feature containing YGR270W carries counts, so absence
+   of YTA7 transcription cannot be inferred from exact-row zeros. The
+   composite counts cannot be attributed uniquely to YTA7 in this analysis."
+
+It does not support:
+  - YTA7 has no biological effect.
+  - All 249 composite UMI belong to YTA7.
+  - This annotation issue rescues the current external validation.
+
+NEXT RESOLUTION, OUTSIDE THE FROZEN PRIMARY ANALYSIS
+The required missing evidence is the exact custom reference GTF/FASTA plus
+read/UMI assignment provenance, or a separately declared re-quantification from
+raw reads using an annotation rule validated before inspecting contrasts.
+Any amended outcome mapping must be explicitly post hoc for this dataset and
+must not overwrite the frozen reference. A future untouched dataset or new
+measurement would be needed for a fresh confirmatory claim.
+
+FILES
+  nominated67_exact_and_composite_feature_ledger.csv
+  nominated67_readout_annotation_summary.csv
+  annotation_diagnosis_audit.json
+Script:
+  ../input_restore/audit_nominated_feature_annotation.py
+
+SOURCE LINKS (methods/metadata only)
+  https://www.nature.com/articles/s41467-025-57911-6
+  https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274661
+  https://zenodo.org/records/13731922
+  https://pubmed.ncbi.nlm.nih.gov/24508389/
+
+Primary local evidence is the author's exact features.tsv and the nominated
+Control matrix rows, bound by the SHA256 values in annotation_diagnosis_audit.json.

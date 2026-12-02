@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "historical_records_verified": 130,
+  "costanzo_paired": {
+    "n": 657,
+    "JIPM": 611,
+    "matched_additive": 613,
+    "repairs": 1,
+    "losses": 3
+  },
+  "reference_availability": {
+    "pairs": 386,
+    "directions": 772,
+    "eligible_directions": 306,
+    "both_eligible": 55,
+    "one_eligible": 196,
+    "neither_eligible": 135,
+    "complete_directions": 0
+  },
+  "reference_simulations": {
+    "families": 70,
+    "pair_rows": 27020,
+    "direction_rows": 54040,
+    "hypothesis_tests_per_direction": 2,
+    "seed_summaries_match_pair_outcomes": true
+  },
+  "rerun": {
+    "source": "original sealed reference simulation",
+    "checked_rows": {
+      "seed_level_metrics.csv": 70,
+      "scenario_Monte_Carlo_summary.csv": 63,
+      "all_direction_claims.csv.gz": 54040,
+      "all_pair_reference_calls.csv.gz": 27020
+    },
+    "rtol": 1e-10,
+    "atol": 1e-12
+  },
+  "mode": "simulate"
+}

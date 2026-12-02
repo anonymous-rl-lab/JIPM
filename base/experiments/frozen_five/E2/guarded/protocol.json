@@ -1,0 +1,9 @@
+{
+  "purpose": "Protect every previously repaired developmental relation while reducing harmful AJ overrides. Fixed published prediction functions; separately evaluate candidate gate.",
+  "inputs": "Only fixed predicted scores B_star, AJ and J, and the original train-only AJ D-read context-flip guard. Only training and development supply information before the resulting gate is sealed.",
+  "baseline": "B_star. The original gate overrides only on nonzero sign conflict when abs(AJ) >= original development threshold 0.05. A veto reverts to B_star.",
+  "candidate_family": "At a cutoff drawn only from original {0,0.05,0.1,0.2,0.3,0.5} and never below original 0.05, previously admitted overrides with abs(AJ) below this cutoff revert if the corroboration rule fails. Four prespecified corroboration variants: never (ordinary threshold only), pure J agrees, original guarded D-read context flip agrees with AJ, or either. No expansion of original override set.",
+  "selection": "On the original 600-row development set, require retaining every original repair by identity, with strictly fewer original harms. Minimize remaining harms, then prefer smallest new cutoff, then simplicity order ordinary/J/D/either. Fallback to unchanged original gate if no rule qualifies. Fixed prediction models were trained only on original independent 600 training rows.",
+  "score": "Only after writing the selection receipt, evaluate the ten original confirmation seeds and unchanged 3860 no-removal rows. Report per-ID retention of original 1803 repairs and 46 harms, gains, losses and net. Pure J and unrestricted AJ are fixed published benchmark diagnostics. Report oracle-common repair retention only for each actual predicted rule.",
+  "scope": "This is a redevelopment on a historical simulated confirmation panel, with original totals previously known. Selection code cannot access a confirmation file."
+}

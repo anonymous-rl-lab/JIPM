@@ -1,0 +1,8 @@
+{
+  "purpose":"Apply the previously specified static Hsp12 A/pair_count rule to both original v42 evaluation splits using only the original development labels.",
+  "method":"Genotype swap-projected additive KCl phenotype plus expression kernel modulated by readout, ridge 0.3 fixed. Use original archived learn_pair_count_gain() on the 52 paired development relations' endpoint-excluded out-of-fold margins. Preserve close-to-one tie break. One fit and one gain for the shared train data.",
+  "input":"v11 Hsp12 56 original static KCl and frozen eight expression coordinates, same training and 36-query features audited against the original 36 source. No measured double kinetics, query labels, switch state, neural denoiser or estimated response from the other readout as input.",
+  "comparison":"Against historical P_D_T on both panels. On 36 also report preselected developmental comparator. On 56 separately compare historical main K_repair, R_taskrank and single-readout B2_readout. No algorithm selection.",
+  "units":"36 two genes absent from development; 56 exactly one seen; label is which parent dominates which readout. Count only if both correctly oriented; pair accuracy and fixes/losses split by switch vs stable. Strict tolerance 1e-10 from v42 panel.",
+  "scope":"Both panels are included in the separate historical 144-row development audit. Target labels isolated during this fit; this experiment assesses transfer between original training partitions of the same published measurement."
+}

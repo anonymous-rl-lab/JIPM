@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "created_at_utc": "2026-11-28T09:38:50.028242+00:00",
+  "score_code_sha256": "f227d49ad50f1cbc7d36d11a8c5881e3ca17bd55722ef1822471b7864628720b",
+  "real_targets_opened": false,
+  "real_predictions_opened": false,
+  "experiment_inputs_opened": false,
+  "checks": [
+    "manual_triangle_multiplicity_products_and_zero_weight_detection",
+    "2000_draw_fixed_seed_exact_replay",
+    "shared_weights_preserve_proportional_gain_across_directions",
+    "two_node_empty_draws_regenerated_and_explicitly_counted",
+    "improvement_sign_percent_scale_and_zero_denominator_NA",
+    "Pearson_Spearman_ties_sign_constants_missingness_and_small_sample_NA",
+    "two_direction_squared_loss_before_pair_average_no_error_cancellation",
+    "all_14_models_13_comparators_and_three_direction_summaries",
+    "directional_and_mean_loss_percentile_CIs_preserve_pairing",
+    "empty_prespecified_subset_NA_without_fabricated_bootstrap"
+  ],
+  "synthetic_triangle_zero_weight_draws": 246,
+  "synthetic_single_edge_zero_weight_draws": 20,
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  }
+}

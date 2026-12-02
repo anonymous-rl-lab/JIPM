@@ -1,0 +1,212 @@
+[
+  {
+    "member": "PaD/studies/parpi_external_v1/parp_data/2022/data/development_targets.csv",
+    "v15_rows": 36807,
+    "v15_sha256": "04e4a43110b57d38766e7224e7e4b81c385e4b496023b24ce7a382c1ce73f32e",
+    "retained_rows": 36807,
+    "retained_sha256": "04e4a43110b57d38766e7224e7e4b81c385e4b496023b24ce7a382c1ce73f32e"
+  },
+  {
+    "member": "PaD/studies/parpi_external_v1/parp_data/2023/data/development_targets.csv",
+    "v15_rows": 35408,
+    "v15_sha256": "46a2f8b3958b3cc42e40c31ce2f53fe8f14c531185aefdaaee8fea1a356a770e",
+    "retained_rows": 35408,
+    "retained_sha256": "46a2f8b3958b3cc42e40c31ce2f53fe8f14c531185aefdaaee8fea1a356a770e"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_full/2022_D1_Y2/predictions_by_seed.csv",
+    "v15_rows": 655830,
+    "v15_sha256": "55e5232ed39433eba6a0febd4527c75d38854b01cd731d6286e6818a55d0f789",
+    "retained_rows": 187380,
+    "retained_sha256": "6ba52e5b73b4f41b35feb54b68932226b6347243d18b390a24c98fad8ac5734c"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_full/2022_D1_Y2/predictions_mean.csv",
+    "v15_rows": 218610,
+    "v15_sha256": "0323923362c84e2842deb14c3ca093cd477f718ad2cc0c3cbd05f7d407b29419",
+    "retained_rows": 218610,
+    "retained_sha256": "0323923362c84e2842deb14c3ca093cd477f718ad2cc0c3cbd05f7d407b29419"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_full/2022_D2_Y1/predictions_by_seed.csv",
+    "v15_rows": 655830,
+    "v15_sha256": "3aede3259779cda52d7e91ea115aacf4c6ced0800b6bfb381c863450bc40deac",
+    "retained_rows": 187380,
+    "retained_sha256": "19dd14f6370be69c78277dc28327112d86f54a70eb4885d144bca92be937b418"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_full/2022_D2_Y1/predictions_mean.csv",
+    "v15_rows": 218610,
+    "v15_sha256": "557687f43bd5f40d1108d28daf97861a2772bb4963bf5bda5d60809cd33cbb67",
+    "retained_rows": 218610,
+    "retained_sha256": "557687f43bd5f40d1108d28daf97861a2772bb4963bf5bda5d60809cd33cbb67"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_full/2023_D1_Y2/predictions_by_seed.csv",
+    "v15_rows": 629811,
+    "v15_sha256": "419e7350305ac36e07ef4a4075daf5ffcf8a423781bea050f112eba31ce4bd53",
+    "retained_rows": 179946,
+    "retained_sha256": "ffe107c8df68407d291d1e77cb32e23f21afcd5a2da732f9637ed8b3c7e92e1e"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_full/2023_D1_Y2/predictions_mean.csv",
+    "v15_rows": 209937,
+    "v15_sha256": "730789e09aedcb3c0ec11558197f9c72017e3c1a6aa688af191c47ed4081cb41",
+    "retained_rows": 209937,
+    "retained_sha256": "730789e09aedcb3c0ec11558197f9c72017e3c1a6aa688af191c47ed4081cb41"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_full/2023_D2_Y1/predictions_by_seed.csv",
+    "v15_rows": 629811,
+    "v15_sha256": "aa483850a35b5ae01b950805b78fd9e47bdf668455aaab25c9940301c6f4e839",
+    "retained_rows": 179946,
+    "retained_sha256": "42beab1090b23e6867cc01dd65e658d154b53779a5da380e09dbb6b8e47d1de9"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_full/2023_D2_Y1/predictions_mean.csv",
+    "v15_rows": 209937,
+    "v15_sha256": "a8ae55af66854d28707988f2274d4fc368ef67f4c1d0f4fb08bb4136916712eb",
+    "retained_rows": 209937,
+    "retained_sha256": "a8ae55af66854d28707988f2274d4fc368ef67f4c1d0f4fb08bb4136916712eb"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2022_D1_Y2_split_141421/predictions_mean.csv",
+    "v15_rows": 12956,
+    "v15_sha256": "c3bab893d5c90590521e574a3c4169cecdd97e08a5e910ff628b513857cd62ec",
+    "retained_rows": 12956,
+    "retained_sha256": "c3bab893d5c90590521e574a3c4169cecdd97e08a5e910ff628b513857cd62ec"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2022_D1_Y2_split_161803/predictions_mean.csv",
+    "v15_rows": 12956,
+    "v15_sha256": "3f671f2a759caf698948ed353c441a509cca0cab2fd053ac5a991a3d59ea0c71",
+    "retained_rows": 12956,
+    "retained_sha256": "3f671f2a759caf698948ed353c441a509cca0cab2fd053ac5a991a3d59ea0c71"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2022_D1_Y2_split_173205/predictions_mean.csv",
+    "v15_rows": 12956,
+    "v15_sha256": "e5d31efbe8452ae31b715c09c5b548f8aa555e42f28e4310fc61ee3045ca9954",
+    "retained_rows": 12956,
+    "retained_sha256": "e5d31efbe8452ae31b715c09c5b548f8aa555e42f28e4310fc61ee3045ca9954"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2022_D1_Y2_split_271828/predictions_mean.csv",
+    "v15_rows": 12956,
+    "v15_sha256": "216f109fb5cbeff3b844f1da9840718bd0a6fdcf3a7e2e63cd5b1297612d943f",
+    "retained_rows": 12956,
+    "retained_sha256": "216f109fb5cbeff3b844f1da9840718bd0a6fdcf3a7e2e63cd5b1297612d943f"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2022_D1_Y2_split_314159/predictions_mean.csv",
+    "v15_rows": 12956,
+    "v15_sha256": "60987df54ddb4fb1a9415fc40534b8aa127db13618c223a600e813b928708ed3",
+    "retained_rows": 12956,
+    "retained_sha256": "60987df54ddb4fb1a9415fc40534b8aa127db13618c223a600e813b928708ed3"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2022_D2_Y1_split_141421/predictions_mean.csv",
+    "v15_rows": 12956,
+    "v15_sha256": "a8bafaee1d3ea640d3bb9ce7339ad5f4e39c95953100a0cc14a9456c1ce2d191",
+    "retained_rows": 12956,
+    "retained_sha256": "a8bafaee1d3ea640d3bb9ce7339ad5f4e39c95953100a0cc14a9456c1ce2d191"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2022_D2_Y1_split_161803/predictions_mean.csv",
+    "v15_rows": 12956,
+    "v15_sha256": "536de0f7cad171f4f326c65ef21756bcbcd31a40901fb1bdf85cfa1e7cd33547",
+    "retained_rows": 12956,
+    "retained_sha256": "536de0f7cad171f4f326c65ef21756bcbcd31a40901fb1bdf85cfa1e7cd33547"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2022_D2_Y1_split_173205/predictions_mean.csv",
+    "v15_rows": 12956,
+    "v15_sha256": "9d11068be634e92f36624e26e1758d39e9f25277729b5bf3fa2d45eeb541dba7",
+    "retained_rows": 12956,
+    "retained_sha256": "9d11068be634e92f36624e26e1758d39e9f25277729b5bf3fa2d45eeb541dba7"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2022_D2_Y1_split_271828/predictions_mean.csv",
+    "v15_rows": 12956,
+    "v15_sha256": "d883490d70787c1fae3330b625d240d534625ee15666e3de666c26d9e1fba242",
+    "retained_rows": 12956,
+    "retained_sha256": "d883490d70787c1fae3330b625d240d534625ee15666e3de666c26d9e1fba242"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2022_D2_Y1_split_314159/predictions_mean.csv",
+    "v15_rows": 12956,
+    "v15_sha256": "ae6609985430ae6760deb3573710f16993fb633019d4cf13192f221f9b3a5993",
+    "retained_rows": 12956,
+    "retained_sha256": "ae6609985430ae6760deb3573710f16993fb633019d4cf13192f221f9b3a5993"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2023_D1_Y2_split_141421/predictions_mean.csv",
+    "v15_rows": 12450,
+    "v15_sha256": "be019395263a3b36df47017ed057d4667549b25d6ad5818dd2a773c37422dad0",
+    "retained_rows": 12450,
+    "retained_sha256": "be019395263a3b36df47017ed057d4667549b25d6ad5818dd2a773c37422dad0"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2023_D1_Y2_split_161803/predictions_mean.csv",
+    "v15_rows": 12450,
+    "v15_sha256": "b18b00c0ea2ac0279089a1cbe6d8874d660dfa122a5a93333f699dc8d6686f90",
+    "retained_rows": 12450,
+    "retained_sha256": "b18b00c0ea2ac0279089a1cbe6d8874d660dfa122a5a93333f699dc8d6686f90"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2023_D1_Y2_split_173205/predictions_mean.csv",
+    "v15_rows": 12450,
+    "v15_sha256": "fe2e276c56b56df0d342f8c6c117f965bf87cec2e69dda01c3f13e9ba92e23c2",
+    "retained_rows": 12450,
+    "retained_sha256": "fe2e276c56b56df0d342f8c6c117f965bf87cec2e69dda01c3f13e9ba92e23c2"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2023_D1_Y2_split_271828/predictions_mean.csv",
+    "v15_rows": 12450,
+    "v15_sha256": "16e457d93dd5ae031a2092e51b9ce1e5defe9b042a1050e3c88b62ad1212595b",
+    "retained_rows": 12450,
+    "retained_sha256": "16e457d93dd5ae031a2092e51b9ce1e5defe9b042a1050e3c88b62ad1212595b"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2023_D1_Y2_split_314159/predictions_mean.csv",
+    "v15_rows": 12450,
+    "v15_sha256": "fb4c07639670f795acaa63a3604eb574618148892ea266ed1812bba03c103611",
+    "retained_rows": 12450,
+    "retained_sha256": "fb4c07639670f795acaa63a3604eb574618148892ea266ed1812bba03c103611"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2023_D2_Y1_split_141421/predictions_mean.csv",
+    "v15_rows": 12450,
+    "v15_sha256": "894e861553b7feb421c580483597f51cf314ddcdf787211cbb7799edc75df4f9",
+    "retained_rows": 12450,
+    "retained_sha256": "894e861553b7feb421c580483597f51cf314ddcdf787211cbb7799edc75df4f9"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2023_D2_Y1_split_161803/predictions_mean.csv",
+    "v15_rows": 12450,
+    "v15_sha256": "4b37c5119adf6283681fdade6b185ee1f30c573811da3f4c0ae4ef560ea753ac",
+    "retained_rows": 12450,
+    "retained_sha256": "4b37c5119adf6283681fdade6b185ee1f30c573811da3f4c0ae4ef560ea753ac"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2023_D2_Y1_split_173205/predictions_mean.csv",
+    "v15_rows": 12450,
+    "v15_sha256": "1ab7e4bc8bd7339b1fb6f317cca43b7011574bd976685d71191fed1539a99d1b",
+    "retained_rows": 12450,
+    "retained_sha256": "1ab7e4bc8bd7339b1fb6f317cca43b7011574bd976685d71191fed1539a99d1b"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2023_D2_Y1_split_271828/predictions_mean.csv",
+    "v15_rows": 12450,
+    "v15_sha256": "09317e9fc623524798e3c2cf275317de78039689dedb54e697d8a0e65bafe8f5",
+    "retained_rows": 12450,
+    "retained_sha256": "09317e9fc623524798e3c2cf275317de78039689dedb54e697d8a0e65bafe8f5"
+  },
+  {
+    "member": "PaD/studies/parpi_optimization_v2/results/frozen_resplit/2023_D2_Y1_split_314159/predictions_mean.csv",
+    "v15_rows": 12450,
+    "v15_sha256": "81f60149cc5c903d93a35346873522d3dd2f4261c49fcf8912d7392c0ccb873f",
+    "retained_rows": 12450,
+    "retained_sha256": "81f60149cc5c903d93a35346873522d3dd2f4261c49fcf8912d7392c0ccb873f"
+  }
+]

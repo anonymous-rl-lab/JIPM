@@ -1,0 +1,16 @@
+[
+  {
+    "name": "K562_gwps_normalized_bulk_01.h5ad",
+    "url": "https://ndownloader.figshare.com/files/35773217",
+    "bytes": 374587922,
+    "sha256": "37e48c474d8b5dead4151f96ea8f5fe7bbe6beb10eeea48685b740c3f74490a2",
+    "seconds": 26.170921658000225
+  },
+  {
+    "name": "hgnc_complete_set.txt",
+    "url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt",
+    "bytes": 17037207,
+    "sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651",
+    "seconds": 7.74572602399985
+  }
+]

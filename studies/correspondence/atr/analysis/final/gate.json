@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "62621c6973e0e0cd03111236c9337dce91904cbc933cde7c18fea1bae7a72ca0",
+  "minimum_fold_group_fraction": 0.48095238095238096,
+  "all_twenty_fold_directions_meet_two_group_coverage": true,
+  "positive_points": 6,
+  "required_points": 6,
+  "lower_range_above_zero": 4,
+  "advance_to_parpi": true,
+  "range_used_as_gate": false
+}

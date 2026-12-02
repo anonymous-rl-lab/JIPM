@@ -1,0 +1,17 @@
+method,reference_choices,opportunities_188,repairs_188,opportunities_153,repairs_153
+consensus,E_differs_B,55,2,20,0
+consensus,E_equals_B,133,1,133,1
+consensus_disagree,E_differs_B,55,2,20,0
+consensus_disagree,E_equals_B,133,0,133,0
+functional,E_differs_B,55,17,20,3
+functional,E_equals_B,133,31,133,31
+functional_disagree,E_differs_B,55,17,20,3
+functional_disagree,E_equals_B,133,0,133,0
+listwise,E_differs_B,55,0,20,0
+listwise,E_equals_B,133,0,133,0
+listwise_disagree,E_differs_B,55,0,20,0
+listwise_disagree,E_equals_B,133,0,133,0
+neighbor,E_differs_B,55,5,20,0
+neighbor,E_equals_B,133,4,133,4
+neighbor_disagree,E_differs_B,55,5,20,0
+neighbor_disagree,E_equals_B,133,0,133,0

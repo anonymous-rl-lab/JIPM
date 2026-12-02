@@ -1,0 +1,5 @@
+# Reference measurements and historical records for v52
+
+The [130-row source inventory](../../audit/supplement_sources.tsv) records each historical member, parent archive, SHA-256, byte count and release location. A tar-member field locates identical bytes already held in a compact base archive. The 79 recovered members in this directory supply records absent from v16. The other 51 inventory entries use existing release bytes. Historical scripts, protocols and metadata retain the filenames and terminology of their originating studies.
+
+From the repository root run `python reproduce.py records check --out ../reference-check`. This checks each member, joins the experimental reference measurements by pair and direction, and recomputes the seed-level simulated pair calls. To stage the sealed inputs in the layout expected by the original S9 simulator and rerun all 70 scenario–seed combinations, run `python reproduce.py records simulate --out ../reference-rerun`. The receipt compares both detailed output tables and both summary tables with the archived results.

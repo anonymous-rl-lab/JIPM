@@ -1,0 +1,47 @@
+{
+  "single_odd": [
+    "a_minus_b",
+    "log_a_minus_log_b",
+    "(a-1)^2_minus_(b-1)^2",
+    "(a-b)/scale",
+    "normalized_single_pattern_difference",
+    "missing_a_minus_missing_b"
+  ],
+  "single_symmetric": [
+    "mean_single_fitness",
+    "abs_a_minus_b",
+    "a_times_b",
+    "abs_a_minus_1_plus_abs_b_minus_1_plus_EPS",
+    "missing_single_count"
+  ],
+  "double_odd": [
+    "abs_z_minus_a_minus_abs_z_minus_b",
+    "mask_minus_multiplicative_null_mask",
+    "centered_mask_over_scale",
+    "residual_times_regularized_single_retain_difference",
+    "residual_times_single_difference_over_scale",
+    "residual_times_normalized_single_pattern_difference"
+  ],
+  "double_symmetric": [
+    "interaction_residual",
+    "abs_interaction_residual",
+    "double_fitness",
+    "double_sd",
+    "reported_epsilon_over_sd_plus_0.01_clipped",
+    "minus_log10_p_capped20",
+    "published_vs_computed_epsilon_difference",
+    "published_vs_computed_inconsistency_flag",
+    "log1p_number_records",
+    "published_epsilon",
+    "abs_published_epsilon",
+    "missing_single_flag",
+    "centered_mask_median_absolute_deviation",
+    "centered_retain_median_absolute_deviation",
+    "centered_mask_layout_agreement",
+    "centered_retain_layout_agreement"
+  ],
+  "best_PD_coefficient_order": "single_odd followed by double_odd. Divide each column by saved training RMS scale, clip [-8,8], multiply by saved coefficients and add frozen P.",
+  "EPS": 0.05,
+  "missing_handling": "Missing single fitness uses neutral 1 only inside model features and explicit mask. Double odd features requiring both singles are set to zero for those raw records; raw source NaN remains a missing value.",
+  "aggregation": "Feature-wise median over matched raw records; reliability scatter/agreement computed before median aggregation. See run_analysis.py for exact definitions."
+}

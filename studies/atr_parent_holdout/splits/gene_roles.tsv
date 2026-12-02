@@ -1,0 +1,535 @@
+block	gene	outer_role	substitute	inner_role	inner_substitute
+0	HGNC:10071	substitute			
+0	HGNC:10289	common		validation	HGNC:11999
+0	HGNC:10452	target	HGNC:13056		
+0	HGNC:1058	substitute			
+0	HGNC:10700	target	HGNC:1058		
+0	HGNC:10788	common		validation_substitute	
+0	HGNC:10840	target	HGNC:21208		
+0	HGNC:10894	substitute			
+0	HGNC:1100	common		validation	HGNC:9968
+0	HGNC:1101	common		validation	HGNC:21898
+0	HGNC:11101	substitute			
+0	HGNC:11355	common			
+0	HGNC:11465	target	HGNC:17303		
+0	HGNC:11544	substitute			
+0	HGNC:11813	common			
+0	HGNC:11999	common		validation_substitute	
+0	HGNC:12347	target	HGNC:30764		
+0	HGNC:12470	substitute			
+0	HGNC:12613	common			
+0	HGNC:12829	common		validation	HGNC:17364
+0	HGNC:13056	substitute			
+0	HGNC:13780	substitute			
+0	HGNC:13918	target	HGNC:20134		
+0	HGNC:14340	target	HGNC:24025		
+0	HGNC:14410	substitute			
+0	HGNC:14458	common		validation	HGNC:18291
+0	HGNC:14662	substitute			
+0	HGNC:14957	common			
+0	HGNC:15630	substitute			
+0	HGNC:1579	target	HGNC:8806		
+0	HGNC:1581	target	HGNC:17261		
+0	HGNC:15925	substitute			
+0	HGNC:16085	target	HGNC:30563		
+0	HGNC:16185	target	HGNC:20368		
+0	HGNC:16672	common			
+0	HGNC:16713	target	HGNC:3004		
+0	HGNC:16857	substitute			
+0	HGNC:16951	substitute			
+0	HGNC:17008	substitute			
+0	HGNC:1722	target	HGNC:14662		
+0	HGNC:1726	substitute			
+0	HGNC:17261	substitute			
+0	HGNC:17303	substitute			
+0	HGNC:17307	target	HGNC:15630		
+0	HGNC:17310	common		validation	HGNC:33702
+0	HGNC:17364	common		validation_substitute	
+0	HGNC:17663	target	HGNC:9970		
+0	HGNC:1771	target	HGNC:2000		
+0	HGNC:17796	substitute			
+0	HGNC:17808	substitute			
+0	HGNC:17928	substitute			
+0	HGNC:18184	substitute			
+0	HGNC:18278	common			
+0	HGNC:18291	common		validation_substitute	
+0	HGNC:18435	substitute			
+0	HGNC:18646	substitute			
+0	HGNC:18752	common			
+0	HGNC:18782	target	HGNC:14410		
+0	HGNC:1925	target	HGNC:16857		
+0	HGNC:19874	target	HGNC:18646		
+0	HGNC:2000	substitute			
+0	HGNC:20063	substitute			
+0	HGNC:20134	substitute			
+0	HGNC:20157	target	HGNC:10071		
+0	HGNC:20327	substitute			
+0	HGNC:20368	substitute			
+0	HGNC:20505	target	HGNC:15925		
+0	HGNC:20959	target	HGNC:23194		
+0	HGNC:20995	common			
+0	HGNC:21055	common			
+0	HGNC:21208	substitute			
+0	HGNC:21225	substitute			
+0	HGNC:21642	substitute			
+0	HGNC:21898	common		validation_substitute	
+0	HGNC:2285	common		validation_substitute	
+0	HGNC:23041	common			
+0	HGNC:23170	target	HGNC:13780		
+0	HGNC:23194	substitute			
+0	HGNC:23207	target	HGNC:40045		
+0	HGNC:23357	substitute			
+0	HGNC:24025	substitute			
+0	HGNC:24304	common		validation_substitute	
+0	HGNC:24415	target	HGNC:17796		
+0	HGNC:24449	common		validation	HGNC:2673
+0	HGNC:24543	substitute			
+0	HGNC:24644	target	HGNC:9642		
+0	HGNC:24727	common		validation_substitute	
+0	HGNC:25160	target	HGNC:5359		
+0	HGNC:25189	target	HGNC:26318		
+0	HGNC:2551	substitute			
+0	HGNC:25522	substitute			
+0	HGNC:25525	common			
+0	HGNC:26074	target	HGNC:795		
+0	HGNC:26075	common		validation	HGNC:7871
+0	HGNC:26144	common		validation_substitute	
+0	HGNC:26166	target	HGNC:17808		
+0	HGNC:26274	target	HGNC:18435		
+0	HGNC:26318	substitute			
+0	HGNC:2673	common		validation_substitute	
+0	HGNC:2683	target	HGNC:29622		
+0	HGNC:26979	common		validation	HGNC:6402
+0	HGNC:28005	target	HGNC:9807		
+0	HGNC:28218	substitute			
+0	HGNC:28773	target	HGNC:17008		
+0	HGNC:28866	target	HGNC:11101		
+0	HGNC:29622	substitute			
+0	HGNC:29650	substitute			
+0	HGNC:29813	target	HGNC:6400		
+0	HGNC:29877	common		validation	HGNC:2285
+0	HGNC:29991	substitute			
+0	HGNC:3003	common		validation_substitute	
+0	HGNC:3004	substitute			
+0	HGNC:30064	target	HGNC:20327		
+0	HGNC:30563	substitute			
+0	HGNC:3061	common			
+0	HGNC:30750	substitute			
+0	HGNC:30764	substitute			
+0	HGNC:31412	target	HGNC:7109		
+0	HGNC:3164	target	HGNC:9344		
+0	HGNC:31792	common		validation	HGNC:3003
+0	HGNC:32068	target	HGNC:12470		
+0	HGNC:3312	target	HGNC:23357		
+0	HGNC:33499	common		validation_substitute	
+0	HGNC:3350	substitute			
+0	HGNC:33702	common		validation_substitute	
+0	HGNC:3424	target	HGNC:30750		
+0	HGNC:3581	common		validation_substitute	
+0	HGNC:3583	common			
+0	HGNC:3585	target	HGNC:17928		
+0	HGNC:3942	common		validation_substitute	
+0	HGNC:395	target	HGNC:16951		
+0	HGNC:40045	substitute			
+0	HGNC:4610	target	HGNC:25522		
+0	HGNC:4647	target	HGNC:21642		
+0	HGNC:4739	common		validation	HGNC:26144
+0	HGNC:4741	target	HGNC:24543		
+0	HGNC:4837	common			
+0	HGNC:4923	target	HGNC:29991		
+0	HGNC:5048	target	HGNC:10894		
+0	HGNC:5359	substitute			
+0	HGNC:6053	common		validation	HGNC:33499
+0	HGNC:6400	substitute			
+0	HGNC:6402	common		validation_substitute	
+0	HGNC:6913	common		validation	HGNC:3942
+0	HGNC:7109	substitute			
+0	HGNC:7692	common		validation	HGNC:24304
+0	HGNC:7732	common			
+0	HGNC:7871	common		validation_substitute	
+0	HGNC:795	substitute			
+0	HGNC:7996	common		validation	HGNC:9330
+0	HGNC:8052	target	HGNC:3350		
+0	HGNC:8140	substitute			
+0	HGNC:846	target	HGNC:8140		
+0	HGNC:8806	substitute			
+0	HGNC:9173	common		validation_substitute	
+0	HGNC:9283	target	HGNC:18184		
+0	HGNC:9302	common			
+0	HGNC:9330	common		validation_substitute	
+0	HGNC:9344	substitute			
+0	HGNC:952	common			
+0	HGNC:9530	common			
+0	HGNC:9642	substitute			
+0	HGNC:9716	target	HGNC:2551		
+0	HGNC:9757	common			
+0	HGNC:9806	target	HGNC:28218		
+0	HGNC:9807	substitute			
+0	HGNC:9811	target	HGNC:21225		
+0	HGNC:9816	target	HGNC:29650		
+0	HGNC:9823	common		validation	HGNC:10788
+0	HGNC:9827	common		validation	HGNC:3581
+0	HGNC:9850	target	HGNC:11544		
+0	HGNC:9887	common			
+0	HGNC:9898	common		validation	HGNC:9173
+0	HGNC:9904	target	HGNC:1726		
+0	HGNC:9968	common		validation_substitute	
+0	HGNC:9970	substitute			
+0	HGNC:9972	target	HGNC:20063		
+0	HGNC:9973	common		validation	HGNC:24727
+1	HGNC:10071	target	HGNC:20157		
+1	HGNC:10289	substitute			
+1	HGNC:10452	substitute			
+1	HGNC:1058	target	HGNC:28773		
+1	HGNC:10700	common			
+1	HGNC:10788	target	HGNC:10840		
+1	HGNC:10840	substitute			
+1	HGNC:10894	target	HGNC:10289		
+1	HGNC:1100	target	HGNC:23041		
+1	HGNC:1101	substitute			
+1	HGNC:11101	common		validation	HGNC:795
+1	HGNC:11355	common		validation	HGNC:29813
+1	HGNC:11465	common		validation_substitute	
+1	HGNC:11544	target	HGNC:17307		
+1	HGNC:11813	substitute			
+1	HGNC:11999	common		validation	HGNC:14662
+1	HGNC:12347	common		validation	HGNC:1579
+1	HGNC:12470	target	HGNC:18646		
+1	HGNC:12613	common			
+1	HGNC:12829	target	HGNC:1101		
+1	HGNC:13056	substitute			
+1	HGNC:13780	target	HGNC:23170		
+1	HGNC:13918	common			
+1	HGNC:14340	substitute			
+1	HGNC:14410	target	HGNC:4610		
+1	HGNC:14458	common			
+1	HGNC:14662	common		validation_substitute	
+1	HGNC:14957	substitute			
+1	HGNC:15630	substitute			
+1	HGNC:1579	common		validation_substitute	
+1	HGNC:1581	common			
+1	HGNC:15925	substitute			
+1	HGNC:16085	common			
+1	HGNC:16185	common		validation	HGNC:24644
+1	HGNC:16672	target	HGNC:4647		
+1	HGNC:16713	common		validation_substitute	
+1	HGNC:16857	target	HGNC:1925		
+1	HGNC:16951	common		validation_substitute	
+1	HGNC:17008	substitute			
+1	HGNC:1722	common		validation_substitute	
+1	HGNC:1726	target	HGNC:11813		
+1	HGNC:17261	target	HGNC:21225		
+1	HGNC:17303	target	HGNC:3942		
+1	HGNC:17307	substitute			
+1	HGNC:17310	substitute			
+1	HGNC:17364	substitute			
+1	HGNC:17663	common			
+1	HGNC:1771	common		validation_substitute	
+1	HGNC:17796	target	HGNC:17364		
+1	HGNC:17808	target	HGNC:10452		
+1	HGNC:17928	target	HGNC:3585		
+1	HGNC:18184	target	HGNC:26274		
+1	HGNC:18278	substitute			
+1	HGNC:18291	target	HGNC:7732		
+1	HGNC:18435	common			
+1	HGNC:18646	substitute			
+1	HGNC:18752	target	HGNC:5048		
+1	HGNC:18782	common			
+1	HGNC:1925	substitute			
+1	HGNC:19874	substitute			
+1	HGNC:2000	common		validation	HGNC:9757
+1	HGNC:20063	target	HGNC:9972		
+1	HGNC:20134	substitute			
+1	HGNC:20157	substitute			
+1	HGNC:20327	target	HGNC:30750		
+1	HGNC:20368	substitute			
+1	HGNC:20505	common		validation_substitute	
+1	HGNC:20959	substitute			
+1	HGNC:20995	target	HGNC:26318		
+1	HGNC:21055	target	HGNC:9816		
+1	HGNC:21208	common			
+1	HGNC:21225	substitute			
+1	HGNC:21642	target	HGNC:3061		
+1	HGNC:21898	substitute			
+1	HGNC:2285	common		validation_substitute	
+1	HGNC:23041	substitute			
+1	HGNC:23170	substitute			
+1	HGNC:23194	target	HGNC:20959		
+1	HGNC:23207	common		validation	HGNC:20505
+1	HGNC:23357	common			
+1	HGNC:24025	common		validation	HGNC:16713
+1	HGNC:24304	target	HGNC:30764		
+1	HGNC:24415	common		validation	HGNC:26144
+1	HGNC:24449	target	HGNC:14340		
+1	HGNC:24543	common			
+1	HGNC:24644	common		validation_substitute	
+1	HGNC:24727	common			
+1	HGNC:25160	substitute			
+1	HGNC:25189	substitute			
+1	HGNC:2551	common			
+1	HGNC:25522	target	HGNC:4741		
+1	HGNC:25525	target	HGNC:17008		
+1	HGNC:26074	substitute			
+1	HGNC:26075	target	HGNC:15925		
+1	HGNC:26144	common		validation_substitute	
+1	HGNC:26166	common		validation	HGNC:1722
+1	HGNC:26274	substitute			
+1	HGNC:26318	substitute			
+1	HGNC:2673	target	HGNC:21898		
+1	HGNC:2683	substitute			
+1	HGNC:26979	target	HGNC:9904		
+1	HGNC:28005	substitute			
+1	HGNC:28218	common		validation_substitute	
+1	HGNC:28773	substitute			
+1	HGNC:28866	common		validation_substitute	
+1	HGNC:29622	common		validation	HGNC:2285
+1	HGNC:29650	common		validation_substitute	
+1	HGNC:29813	common		validation_substitute	
+1	HGNC:29877	common		validation	HGNC:28866
+1	HGNC:29991	common			
+1	HGNC:3003	substitute			
+1	HGNC:3004	target	HGNC:25189		
+1	HGNC:30064	common		validation_substitute	
+1	HGNC:30563	target	HGNC:3583		
+1	HGNC:3061	substitute			
+1	HGNC:30750	substitute			
+1	HGNC:30764	substitute			
+1	HGNC:31412	common		validation	HGNC:9806
+1	HGNC:3164	substitute			
+1	HGNC:31792	target	HGNC:3003		
+1	HGNC:32068	common		validation	HGNC:30064
+1	HGNC:3312	common		validation	HGNC:16951
+1	HGNC:33499	target	HGNC:20368		
+1	HGNC:3350	substitute			
+1	HGNC:33702	target	HGNC:17310		
+1	HGNC:3424	common			
+1	HGNC:3581	common			
+1	HGNC:3583	substitute			
+1	HGNC:3585	substitute			
+1	HGNC:3942	substitute			
+1	HGNC:395	common		validation	HGNC:1771
+1	HGNC:40045	substitute			
+1	HGNC:4610	substitute			
+1	HGNC:4647	substitute			
+1	HGNC:4739	target	HGNC:18278		
+1	HGNC:4741	substitute			
+1	HGNC:4837	target	HGNC:40045		
+1	HGNC:4923	substitute			
+1	HGNC:5048	substitute			
+1	HGNC:5359	common		validation_substitute	
+1	HGNC:6053	target	HGNC:15630		
+1	HGNC:6400	target	HGNC:2683		
+1	HGNC:6402	common		validation	HGNC:29650
+1	HGNC:6913	common			
+1	HGNC:7109	target	HGNC:25160		
+1	HGNC:7692	target	HGNC:3350		
+1	HGNC:7732	substitute			
+1	HGNC:7871	target	HGNC:20134		
+1	HGNC:795	common		validation_substitute	
+1	HGNC:7996	substitute			
+1	HGNC:8052	common			
+1	HGNC:8140	target	HGNC:14957		
+1	HGNC:846	common		validation	HGNC:28218
+1	HGNC:8806	target	HGNC:9716		
+1	HGNC:9173	target	HGNC:13056		
+1	HGNC:9283	substitute			
+1	HGNC:9302	target	HGNC:7996		
+1	HGNC:9330	substitute			
+1	HGNC:9344	target	HGNC:28005		
+1	HGNC:952	target	HGNC:9330		
+1	HGNC:9530	common		validation	HGNC:11465
+1	HGNC:9642	target	HGNC:9811		
+1	HGNC:9716	substitute			
+1	HGNC:9757	common		validation_substitute	
+1	HGNC:9806	common		validation_substitute	
+1	HGNC:9807	target	HGNC:9283		
+1	HGNC:9811	substitute			
+1	HGNC:9816	substitute			
+1	HGNC:9823	target	HGNC:3164		
+1	HGNC:9827	common			
+1	HGNC:9850	common		validation	HGNC:5359
+1	HGNC:9887	target	HGNC:26074		
+1	HGNC:9898	target	HGNC:9973		
+1	HGNC:9904	substitute			
+1	HGNC:9968	target	HGNC:4923		
+1	HGNC:9970	target	HGNC:19874		
+1	HGNC:9972	substitute			
+1	HGNC:9973	substitute			
+2	HGNC:10071	common		validation_substitute	
+2	HGNC:10289	target	HGNC:6400		
+2	HGNC:10452	common		validation_substitute	
+2	HGNC:1058	common		validation	HGNC:32068
+2	HGNC:10700	common			
+2	HGNC:10788	substitute			
+2	HGNC:10840	substitute			
+2	HGNC:10894	substitute			
+2	HGNC:1100	substitute			
+2	HGNC:1101	target	HGNC:8806		
+2	HGNC:11101	target	HGNC:9898		
+2	HGNC:11355	target	HGNC:10894		
+2	HGNC:11465	substitute			
+2	HGNC:11544	substitute			
+2	HGNC:11813	target	HGNC:17663		
+2	HGNC:11999	target	HGNC:31792		
+2	HGNC:12347	substitute			
+2	HGNC:12470	common		validation_substitute	
+2	HGNC:12613	target	HGNC:28866		
+2	HGNC:12829	common		validation	HGNC:1579
+2	HGNC:13056	target	HGNC:17808		
+2	HGNC:13780	common			
+2	HGNC:13918	substitute			
+2	HGNC:14340	substitute			
+2	HGNC:14410	common			
+2	HGNC:14458	target	HGNC:16672		
+2	HGNC:14662	target	HGNC:1925		
+2	HGNC:14957	target	HGNC:846		
+2	HGNC:15630	target	HGNC:4837		
+2	HGNC:1579	common		validation_substitute	
+2	HGNC:1581	substitute			
+2	HGNC:15925	target	HGNC:23207		
+2	HGNC:16085	substitute			
+2	HGNC:16185	substitute			
+2	HGNC:16672	substitute			
+2	HGNC:16713	common			
+2	HGNC:16857	substitute			
+2	HGNC:16951	target	HGNC:1100		
+2	HGNC:17008	target	HGNC:20063		
+2	HGNC:1722	common			
+2	HGNC:1726	common			
+2	HGNC:17261	common		validation_substitute	
+2	HGNC:17303	substitute			
+2	HGNC:17307	common		validation_substitute	
+2	HGNC:17310	target	HGNC:9850		
+2	HGNC:17364	target	HGNC:9807		
+2	HGNC:17663	substitute			
+2	HGNC:1771	common		validation	HGNC:21055
+2	HGNC:17796	substitute			
+2	HGNC:17808	substitute			
+2	HGNC:17928	common		validation_substitute	
+2	HGNC:18184	substitute			
+2	HGNC:18278	target	HGNC:23170		
+2	HGNC:18291	substitute			
+2	HGNC:18435	target	HGNC:4923		
+2	HGNC:18646	target	HGNC:19874		
+2	HGNC:18752	common			
+2	HGNC:18782	common		validation_substitute	
+2	HGNC:1925	substitute			
+2	HGNC:19874	substitute			
+2	HGNC:2000	target	HGNC:25522		
+2	HGNC:20063	substitute			
+2	HGNC:20134	target	HGNC:7871		
+2	HGNC:20157	substitute			
+2	HGNC:20327	common		validation_substitute	
+2	HGNC:20368	target	HGNC:16185		
+2	HGNC:20505	substitute			
+2	HGNC:20959	common		validation	HGNC:17307
+2	HGNC:20995	common			
+2	HGNC:21055	common		validation_substitute	
+2	HGNC:21208	target	HGNC:10840		
+2	HGNC:21225	target	HGNC:21642		
+2	HGNC:21642	substitute			
+2	HGNC:21898	target	HGNC:9816		
+2	HGNC:2285	target	HGNC:13918		
+2	HGNC:23041	target	HGNC:1581		
+2	HGNC:23170	substitute			
+2	HGNC:23194	substitute			
+2	HGNC:23207	substitute			
+2	HGNC:23357	target	HGNC:18184		
+2	HGNC:24025	target	HGNC:24449		
+2	HGNC:24304	common		validation	HGNC:26074
+2	HGNC:24415	common			
+2	HGNC:24449	substitute			
+2	HGNC:24543	target	HGNC:4739		
+2	HGNC:24644	common		validation	HGNC:12470
+2	HGNC:24727	target	HGNC:9887		
+2	HGNC:25160	common			
+2	HGNC:25189	common			
+2	HGNC:2551	target	HGNC:10788		
+2	HGNC:25522	substitute			
+2	HGNC:25525	substitute			
+2	HGNC:26074	common		validation_substitute	
+2	HGNC:26075	common		validation	HGNC:20327
+2	HGNC:26144	target	HGNC:17796		
+2	HGNC:26166	substitute			
+2	HGNC:26274	substitute			
+2	HGNC:26318	target	HGNC:20505		
+2	HGNC:2673	common		validation	HGNC:4647
+2	HGNC:2683	substitute			
+2	HGNC:26979	common			
+2	HGNC:28005	common		validation	HGNC:17261
+2	HGNC:28218	target	HGNC:9806		
+2	HGNC:28773	substitute			
+2	HGNC:28866	substitute			
+2	HGNC:29622	target	HGNC:3312		
+2	HGNC:29650	target	HGNC:8052		
+2	HGNC:29813	common			
+2	HGNC:29877	target	HGNC:9972		
+2	HGNC:29991	target	HGNC:9968		
+2	HGNC:3003	target	HGNC:26166		
+2	HGNC:3004	common			
+2	HGNC:30064	substitute			
+2	HGNC:30563	substitute			
+2	HGNC:3061	target	HGNC:26274		
+2	HGNC:30750	target	HGNC:3424		
+2	HGNC:30764	target	HGNC:2683		
+2	HGNC:31412	common			
+2	HGNC:3164	common		validation	HGNC:395
+2	HGNC:31792	substitute			
+2	HGNC:32068	common		validation_substitute	
+2	HGNC:3312	substitute			
+2	HGNC:33499	substitute			
+2	HGNC:3350	target	HGNC:33499		
+2	HGNC:33702	common		validation	HGNC:9904
+2	HGNC:3424	substitute			
+2	HGNC:3581	target	HGNC:28773		
+2	HGNC:3583	target	HGNC:16085		
+2	HGNC:3585	common		validation	HGNC:17928
+2	HGNC:3942	target	HGNC:11465		
+2	HGNC:395	common		validation_substitute	
+2	HGNC:40045	target	HGNC:14340		
+2	HGNC:4610	common		validation	HGNC:18782
+2	HGNC:4647	common		validation_substitute	
+2	HGNC:4739	substitute			
+2	HGNC:4741	common			
+2	HGNC:4837	substitute			
+2	HGNC:4923	substitute			
+2	HGNC:5048	common		validation	HGNC:9173
+2	HGNC:5359	target	HGNC:23194		
+2	HGNC:6053	common		validation	HGNC:9970
+2	HGNC:6400	substitute			
+2	HGNC:6402	target	HGNC:30563		
+2	HGNC:6913	target	HGNC:17303		
+2	HGNC:7109	common			
+2	HGNC:7692	common		validation	HGNC:8140
+2	HGNC:7732	target	HGNC:18291		
+2	HGNC:7871	substitute			
+2	HGNC:795	target	HGNC:30064		
+2	HGNC:7996	target	HGNC:12347		
+2	HGNC:8052	substitute			
+2	HGNC:8140	common		validation_substitute	
+2	HGNC:846	substitute			
+2	HGNC:8806	substitute			
+2	HGNC:9173	common		validation_substitute	
+2	HGNC:9283	common		validation_substitute	
+2	HGNC:9302	common			
+2	HGNC:9330	target	HGNC:952		
+2	HGNC:9344	common		validation	HGNC:10071
+2	HGNC:952	substitute			
+2	HGNC:9530	target	HGNC:16857		
+2	HGNC:9642	common			
+2	HGNC:9716	common			
+2	HGNC:9757	target	HGNC:20157		
+2	HGNC:9806	substitute			
+2	HGNC:9807	substitute			
+2	HGNC:9811	common		validation	HGNC:10452
+2	HGNC:9816	substitute			
+2	HGNC:9823	common		validation	HGNC:9283
+2	HGNC:9827	target	HGNC:25525		
+2	HGNC:9850	substitute			
+2	HGNC:9887	substitute			
+2	HGNC:9898	substitute			
+2	HGNC:9904	common		validation_substitute	
+2	HGNC:9968	substitute			
+2	HGNC:9970	common		validation_substitute	
+2	HGNC:9972	substitute			
+2	HGNC:9973	target	HGNC:11544		

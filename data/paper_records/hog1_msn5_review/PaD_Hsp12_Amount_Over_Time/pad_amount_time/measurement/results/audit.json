@@ -1,0 +1,43 @@
+{
+  "raw_entire_workbook_diagnostic_only": {
+    "rows": 1680,
+    "negative_net": 0,
+    "nonpositive_duration_among_measured": 0,
+    "missing_by_input": {
+      "total_gfp": 147,
+      "basal_gfp": 159,
+      "ton": 159,
+      "toff": 159,
+      "rate_true": 159
+    },
+    "valid_for_scoring": 1521,
+    "rate_estimable": 1521,
+    "negative_net_with_eligible_ratio": 0,
+    "missing_ratio": 159
+  },
+  "in_cohort_layouts": {
+    "rows": 327,
+    "negative_net": 0,
+    "nonpositive_duration_among_measured": 0,
+    "missing_by_input": {
+      "total_gfp": 1,
+      "basal_gfp": 1,
+      "ton": 1,
+      "toff": 1,
+      "rate_true": 1
+    },
+    "valid_for_scoring": 326,
+    "rate_estimable": 326,
+    "negative_net_with_eligible_ratio": 0,
+    "missing_ratio": 1
+  },
+  "historical_rate_max_rebuild_abs_diff": 1.4210854715202004e-14,
+  "historical_duration_max_rebuild_abs_diff": 1.4210854715202004e-14,
+  "matched_rate_vs_historical_max_abs_diff": 1.4210854715202004e-14,
+  "matched_duration_vs_historical_max_abs_diff": 1.4210854715202004e-14,
+  "included_workbooks": {
+    "Gutin2019_EV1.xlsx": "424f4446bdd999ae45aa343c756d4fc06bceb750369b0c71c2cf0f1dd9ba15c7",
+    "cohort320.csv": "523996f5893d20683cb25033e8aa52bcc445e4e03d8b8fd2c4715cb11bd89a29"
+  },
+  "source": "https://doi.org/10.15252/msb.20198939"
+}

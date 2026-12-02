@@ -1,0 +1,13 @@
+{
+  "data/eligible_features.csv": "8591439d1776cce5327532448fc02af67e5a09182a68ae9d78a462f56a96a984",
+  "data/gene_expression.npz": "c671f056e62602f81981293367e527ac96c224e2a9847aa67dfe6c9764017a27",
+  "data/gene_quality.csv": "21bf845be75cc74ac25addf450a54b245782319cd536089f03f78f7d131cbe82",
+  "data/all_targets_FOR_SCORING.csv": "4b5e255db61ea45a99e5c28502a454ef4e26dbc450d52d50baac7c959526f050",
+  "protocol/splits/r0_f0.json": "a91819f788f3aa6945ebe513992a1bce92cb1625b8d9cdac8de2d1f7c711be37",
+  "code/atr_core.py": "e73a979dc1b976fc63ee1aa6d85ef0ea941b70ecdbae2bd1dc1afbccaea59422",
+  "protocol/training_labels/r0_f0.csv": "c8b6dadf62c44b057dd19733ecbda7e2e905ec95ae27839cf85a8606a8596e74",
+  "protocol/training_labels/r0_f1.csv": "98a7a86cc335d748faa991d6bd116f409cf4d007a0fdb5700b88001b0eeb17fb",
+  "protocol/training_labels/r0_f2.csv": "a92fe581f1570dbeedb1d68294a6711f54b6f6b68592bcbfdbad26145ce22603",
+  "protocol/training_labels/r0_f3.csv": "5206ca501562bace15444e6822419489421fa95722f1cda469f94ef475afdb85",
+  "protocol/training_labels/r0_f4.csv": "af5a9eace44d86ecdf02d7e830f8450ca8be4e46453abde4388380c40a006e39"
+}

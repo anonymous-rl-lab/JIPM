@@ -1,0 +1,3 @@
+source_batch,target_batch,common_pairs,all_anchors,eligible_anchors,same_partner,repairs,losses,mean_rho_gain,sr_hit_count,sr_best_count,sr_mean_selected_rho,sr_negative_count,kpmf_hit_count,kpmf_best_count,kpmf_mean_selected_rho,kpmf_negative_count
+2022,2023,6257,291,291,275,4,1,0.004316979903276427,280,240,-0.5407550567038193,289,277,235,-0.5364380768005429,288
+2023,2022,6257,291,291,273,3,0,0.001717786860474786,280,238,-0.5936492110090372,285,277,234,-0.5919314241485625,284

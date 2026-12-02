@@ -1,0 +1,15 @@
+{
+  "source_archive": "JIPM_PARPi_Top3_Reproduction.zip",
+  "source_archive_sha256": "bc26a0036a45ab3c7c0c11b7dd7ffe9bfe67d407049c7af104143ec42fd6f352",
+  "members_sha256": {
+    "jipm_top3/inputs/truth_2022.csv.gz": "16748b37f4bb7e848a9ac471b58e97d08b37f3de8fda494f7c50a1d1ce10eb33",
+    "jipm_top3/inputs/truth_2023.csv.gz": "b63742ecf7e16c3555dcabb2a75a0d111cd25bceb1e339b00aac9dd5b924fdde",
+    "jipm_top3/inputs/features_2022.csv.gz": "e45510aa3320a1f009f1ea1873bf465e279b06a48f00597c90ee243b613623f1",
+    "jipm_top3/inputs/features_2023.csv.gz": "6cbf2682f20e430a35abc693d19dd999192283d4bfbd999b490463119994cea1",
+    "jipm_top3/results/scored_nominations.csv.gz": "a20b944006f5090bc21b8c6ed3f8ed0af7d8753b4b4689832d9016258990eb8e",
+    "jipm_top3/history/original_27.csv": "978acd0b02612b1caa5b62ec99bd75bf27c87bc4d72a85eafc0d5d22ebb0f1c4",
+    "jipm_top3/inputs/provenance.md": "f7ffb1028271f2a696a11642ea4b29a8ca7d24cd84527890ab44d15155eada78",
+    "jipm_top3/inputs/receipt.json": "532b5799205e353a18a920cec307916f253e2020b007cb08fc1cc49e240f0589",
+    "jipm_top3/PROTOCOL.md": "11657d11e585f49d2591093839d4e6a14ded2eb0daaba80f7113e798d64f36ce"
+  }
+}

@@ -1,0 +1,5 @@
+batch,direction,n_total,n_with_anchor_single,sr_selected_below_anchor_and_zero,kpmf_selected_below_anchor_and_zero,sr_primary_and_below_anchor,kpmf_primary_and_below_anchor
+2023,D1_Y2,291,289,287,284,281,277
+2023,D2_Y1,291,289,282,281,278,277
+2022,D1_Y2,296,295,288,280,279,268
+2022,D2_Y1,296,295,276,279,269,267

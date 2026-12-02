@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "conditions": 6,
+  "blocks": 30,
+  "formal_fits": 120,
+  "formal_test_rows": 122880,
+  "formal_training_rows": 15360,
+  "family_size": 30,
+  "alpha": 0.05,
+  "B1_rows": 36864,
+  "B1_all_decompressed_original_csv_bytes_exact": true,
+  "B1_max_abs_score_difference": 0.0,
+  "B1_worst_risk_upper_bound": 0.09533714438413697,
+  "B1_additive_floor": 0.16361201644815632,
+  "B1_min_certification_gap_pp": 6.827487206401934,
+  "all_120_original_cell_metrics_exact": true,
+  "all_30_train_test_streams_and_fit_selections_match_reference": true,
+  "B1_to_B6_reference_mode": "B1 original predictions available; B2-B6 original per-block metrics and selections.",
+  "Dplus_source": "Published implementation reconstructing original generator and inputs. Original historical per-instance comparator unavailable.",
+  "Dplus_aggregate_additive_D": 3762,
+  "Dplus_aggregate_additive_expanded": 0,
+  "Dplus_test_rows": 12288,
+  "calibration_levels": [
+    {
+      "id": "noise1",
+      "relative_scale": 0.003,
+      "omega_P": 0.006499787802483789,
+      "omega_D": 0.013064891303191559,
+      "classification_budget_confirmed": true,
+      "auc_budget_confirmed": false
+    },
+    {
+      "id": "noise2",
+      "relative_scale": 0.01,
+      "omega_P": 0.021665959341612633,
+      "omega_D": 0.0435496376773052,
+      "classification_budget_confirmed": true,
+      "auc_budget_confirmed": false
+    }
+  ],
+  "noise_calibration_recomputed": true
+}

@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-11-26T07:30:32.178125+00:00",
+  "no_new_RNA_outcomes_read": true,
+  "primary_reference": "GSM8454314 Control",
+  "original_fold_nodes": 567,
+  "coverage_and_roster_qualified_nodes": 75,
+  "all_same_fold_pairs": 548,
+  "known_history_excluded_same_fold": 19,
+  "new_candidate_pairs": 529,
+  "nominee_pairs": 386,
+  "candidate_eligibility": {
+    "eligible": 386,
+    "no_DMA30_measurement": 125,
+    "no_exact_plain_deletion_measurement": 18
+  },
+  "actual_input_records": 660,
+  "fold_counts": {
+    "0": 34,
+    "1": 87,
+    "2": 120,
+    "3": 87,
+    "4": 58
+  },
+  "endpoint_exclusion_passed": true,
+  "exchange_error": 0.0,
+  "query_batch_error": 6.661338147750939e-16,
+  "source_group_counts": {
+    "agreement": 218,
+    "conflict": 168
+  },
+  "fixed_condition_counts": {
+    "PaD_C_D": 4,
+    "PaD_C_P": 2,
+    "A_match_C_D": 0,
+    "A_match_C_P": 0,
+    "A_rbf_C_D": 0,
+    "A_rbf_C_P": 0,
+    "J_C_D": 6,
+    "J_C_P": 4,
+    "P_only_C_D": 0,
+    "P_only_C_P": 0,
+    "D_only_C_D": 0,
+    "D_only_C_P": 0,
+    "AJ_C_D": 5,
+    "AJ_C_P": 0
+  },
+  "method_disagreement_counts": {
+    "PaD": 5,
+    "A_match": 3,
+    "A_rbf": 16,
+    "J": 18,
+    "P_only": 64,
+    "D_only": 104
+  },
+  "primary_scope": "New relationships with exact historical encoders and original endpoint-excluded fold predictors; no globally new-gene or direct regulatory-edge claim.",
+  "normalization_scope": "D feature constants and model choices retain archived development values; no new input-batch or reference-dependent fitting."
+}

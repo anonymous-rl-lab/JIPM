@@ -1,0 +1,89 @@
+{
+  "repository": "https://github.com/mims-harvard/ngmc",
+  "commit": "0ac02cdac02ee66a763f67d66159cbcba0254dab",
+  "paper_doi": "10.1089/cmb.2014.0158",
+  "upstream_license": "GPL-3.0-or-later",
+  "retrieved_utc": "2026-11-28",
+  "selection": "All model code and selected configuration/readme files; upstream example data not downloaded",
+  "files": [
+    {
+      "repository": "https://github.com/mims-harvard/ngmc",
+      "commit": "0ac02cdac02ee66a763f67d66159cbcba0254dab",
+      "path": ".gitignore",
+      "git_blob_sha": "ba9d2cbe7f3b984baa5be374357275854c950091",
+      "size_bytes": 149,
+      "sha256": "e4b1b5292dca38ef607ee009bd2b963b374f4ac3369d1a3f955b5b5eda17d1aa"
+    },
+    {
+      "repository": "https://github.com/mims-harvard/ngmc",
+      "commit": "0ac02cdac02ee66a763f67d66159cbcba0254dab",
+      "path": "LICENSE.txt",
+      "git_blob_sha": "94a9ed024d3859793618152ea559a168bbcbb5e2",
+      "size_bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "repository": "https://github.com/mims-harvard/ngmc",
+      "commit": "0ac02cdac02ee66a763f67d66159cbcba0254dab",
+      "path": "README.md",
+      "git_blob_sha": "7cf2a6c7902c298758baf10db0fb4c18e74781ba",
+      "size_bytes": 1936,
+      "sha256": "00c290718b64982a6a47ab3e36ab76ee1d608d8ae191a0cc53e6cae496e7c62a"
+    },
+    {
+      "repository": "https://github.com/mims-harvard/ngmc",
+      "commit": "0ac02cdac02ee66a763f67d66159cbcba0254dab",
+      "path": "data/__init__.py",
+      "git_blob_sha": "f51028051f8dd66cf6f5a3a1d32bf50d676c8d3b",
+      "size_bytes": 694,
+      "sha256": "b34551b246f8ca9b1e42889a581aacec20b1b91c1d53630d1ab8c3d1f94967d0"
+    },
+    {
+      "repository": "https://github.com/mims-harvard/ngmc",
+      "commit": "0ac02cdac02ee66a763f67d66159cbcba0254dab",
+      "path": "data/loader.py",
+      "git_blob_sha": "c5083c718f744f6b2ef789c71fc926c62110748c",
+      "size_bytes": 1336,
+      "sha256": "f5e05826698c2fcf157fdc577575614c7478403d3c4943529ea0c313b798e6f6"
+    },
+    {
+      "repository": "https://github.com/mims-harvard/ngmc",
+      "commit": "0ac02cdac02ee66a763f67d66159cbcba0254dab",
+      "path": "data/surma-mmc7/README.txt",
+      "git_blob_sha": "c6cae4bffa274ca3fda0ec81213a7ec813251d89",
+      "size_bytes": 312,
+      "sha256": "f9d6a0ab76741f89e50d95fcda588ee39985d80e721bc2f769aa8a6a6140bad3"
+    },
+    {
+      "repository": "https://github.com/mims-harvard/ngmc",
+      "commit": "0ac02cdac02ee66a763f67d66159cbcba0254dab",
+      "path": "example.py",
+      "git_blob_sha": "f096d82e8a7c6c7f86213a08d5ffc22f4469491a",
+      "size_bytes": 2019,
+      "sha256": "317113656096970776171aaa897f027e725c5ac98aba1a4a5f204be42158bb24"
+    },
+    {
+      "repository": "https://github.com/mims-harvard/ngmc",
+      "commit": "0ac02cdac02ee66a763f67d66159cbcba0254dab",
+      "path": "ngmc/__init__.py",
+      "git_blob_sha": "21f9e3cd37f3105ab6a7124c0b0194de58b8427b",
+      "size_bytes": 718,
+      "sha256": "d3771e389bac7b7fd263a4bc1de98311e3b118830b00f81952282ea73e025521"
+    },
+    {
+      "repository": "https://github.com/mims-harvard/ngmc",
+      "commit": "0ac02cdac02ee66a763f67d66159cbcba0254dab",
+      "path": "ngmc/ngmc.py",
+      "git_blob_sha": "03100b5e3cabe9dd7c7b0de940d5b8df39c07004",
+      "size_bytes": 5169,
+      "sha256": "aea9f6a1b03a5d0d2d3b4ee1cadb8745c1cdba9a8814533de92c55d97edd905a"
+    }
+  ],
+  "primary_paper_copy": {
+    "path": "paper_author_copy.pdf",
+    "source_url": "https://zitniklab.hms.harvard.edu/publications/papers/impute-jcb15.pdf",
+    "sha256": "c7335f9020ef1a4fc8f7f278bccfc9fe9ffbde262937fc7714d27ff0798f8d4b",
+    "size_bytes": 1127676,
+    "bundling": "research source copy; omit from compact code package if unnecessary"
+  }
+}

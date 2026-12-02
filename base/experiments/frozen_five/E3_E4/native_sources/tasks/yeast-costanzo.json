@@ -1,0 +1,1 @@
+{"task":"yeast-expression-asymmetry-v42","handler":"yeast.adapter:asymmetry","evidence":["relation_index","retained_features","fold_choices"],"model":"v42 PaD with frozen fold-specific hyperparameters; development panel replay"}

@@ -1,0 +1,24 @@
+{
+  "split": "b1_unseen",
+  "mapping": "perm01",
+  "input_rep": 2,
+  "target_rep": 1,
+  "query_ids": [
+    2,
+    1278,
+    3362,
+    5967,
+    9155,
+    11746,
+    12659,
+    15179,
+    17481,
+    20155,
+    23508
+  ],
+  "query_target_values_read": false,
+  "max_abs": {
+    "sync": 1.6964207816272392e-13,
+    "independent": 2.779998453661392e-13
+  }
+}

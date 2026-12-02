@@ -1,0 +1,154 @@
+{
+  "protocol_id": "jonikas_J_fixed_model_train_RMS_neutral_P_reference_v1",
+  "status": "Completed fixed-function RMS-reference sensitivity on development data.",
+  "n_folds": 84,
+  "n_scale_available_folds": 84,
+  "n_known_directions": 21,
+  "n_available_known_directions": 21,
+  "sign_tolerance": 1e-08,
+  "rms_floor": 1e-15,
+  "known_direction_counts": {
+    "original_correct": 21,
+    "neutral_correct": 13,
+    "scaled_correct": 15,
+    "recovered_by_positive_RMS_scale": 3,
+    "lost_by_positive_RMS_scale": 1
+  },
+  "remaining_wrong_or_unresolved": [
+    {
+      "a": "ROT2",
+      "b": "CWH41",
+      "d_original": 0.03773516943742211,
+      "d_neutral": -0.1736404641313074,
+      "d_scaled": -0.1016670567901505
+    },
+    {
+      "a": "MNS1",
+      "b": "MNN2",
+      "d_original": 0.47335193964800326,
+      "d_neutral": -0.15203968112525357,
+      "d_scaled": -0.23791254779104254
+    },
+    {
+      "a": "ANP1",
+      "b": "MNN2",
+      "d_original": 0.01571020963762383,
+      "d_neutral": -0.009412305318279773,
+      "d_scaled": -0.012994013051770198
+    },
+    {
+      "a": "ALG8",
+      "b": "ALG9",
+      "d_original": 0.09871044063259504,
+      "d_neutral": -0.07629277815896149,
+      "d_scaled": -0.005777816121469881
+    },
+    {
+      "a": "ALG12",
+      "b": "ALG9",
+      "d_original": 0.08024503456666891,
+      "d_neutral": 0.013550594008013568,
+      "d_scaled": -0.01901257088975874
+    },
+    {
+      "a": "MNS1",
+      "b": "ANP1",
+      "d_original": 0.2945177478278842,
+      "d_neutral": -0.34465921178331493,
+      "d_scaled": -0.4313858330469207
+    }
+  ],
+  "specified_ALG6_examples": [
+    {
+      "a": "ALG6",
+      "b": "ALG5",
+      "pair": "ALG5|ALG6",
+      "fold": 9.0,
+      "scale": 2.339841180560376,
+      "P_path": 0.46616295929580326,
+      "D_path": -0.1936593746705113,
+      "neutral_P_path": 0.16463726715277494,
+      "scaled_neutral_P_path": 0.3852250575389829,
+      "d_original": 0.27250358462529195,
+      "d_neutral": -0.029022107517736373,
+      "d_scaled": 0.1915656828684716,
+      "reference_status": "known_direction",
+      "scale_available": true,
+      "original_direction_sign": 1,
+      "original_correct": true,
+      "neutral_direction_sign": -1,
+      "neutral_correct": false,
+      "scaled_direction_sign": 1,
+      "scaled_correct": true,
+      "recovered_by_positive_RMS_scale": true,
+      "lost_by_positive_RMS_scale": false
+    },
+    {
+      "a": "ALG6",
+      "b": "ALG9",
+      "pair": "ALG6|ALG9",
+      "fold": 14.0,
+      "scale": 3.0029916381278996,
+      "P_path": 0.4189330896820451,
+      "D_path": -0.23013375327328695,
+      "neutral_P_path": 0.09567048235639913,
+      "scaled_neutral_P_path": 0.28729765853192935,
+      "d_original": 0.18879933640875818,
+      "d_neutral": -0.1344632709168878,
+      "d_scaled": 0.0571639052586424,
+      "reference_status": "known_direction",
+      "scale_available": true,
+      "original_direction_sign": 1,
+      "original_correct": true,
+      "neutral_direction_sign": -1,
+      "neutral_correct": false,
+      "scaled_direction_sign": 1,
+      "scaled_correct": true,
+      "recovered_by_positive_RMS_scale": true,
+      "lost_by_positive_RMS_scale": false
+    }
+  ],
+  "scale_range": {
+    "minimum": 1.121593329104834,
+    "median": 1.696485661630168,
+    "maximum": 6.080082934194063
+  },
+  "max_abs_reproduction_errors": {
+    "P_path": 2.220446049250313e-16,
+    "D_path": 2.220446049250313e-16,
+    "neutral_P_path": 9.540979117872439e-17,
+    "d_original": 1.2256862191861728e-13,
+    "d_neutral": 9.80118763926896e-17
+  },
+  "max_train_RMS_matching_error": 5.551115123125783e-17,
+  "input_sha256": {
+    "protocol": {
+      "path": "/workspace/scratch/1dcfe37bd3c0/pad_core_portable_check/jonikas_J_rms_reference_protocol.json",
+      "sha256": "078e8b42e1e9971bac07b98c041404a225271d41967e3775d82392fa89e04fbe"
+    },
+    "features": {
+      "path": "/workspace/scratch/1dcfe37bd3c0/pad_core_mechanism_v1/inputs/v36_snapshot/experiments/data/jonikas/KEGG.npz",
+      "sha256": "3c30baec5ec0c2f3d036a8cf564fc06afb1634ffcd26ca502307189c7e43e5f5"
+    },
+    "rows": {
+      "path": "/workspace/scratch/1dcfe37bd3c0/pad_core_mechanism_v1/inputs/v36_snapshot/experiments/data/jonikas/KEGG.csv",
+      "sha256": "36963b87f86cab91d3b7a3a52c5dfa7a137f3c4d6ed81d9f06e168f6bbfa735f"
+    },
+    "fixed_fits": {
+      "path": "/workspace/scratch/1dcfe37bd3c0/pad_core_portable_check/jonikas_J_fixed_outer_fits.npz",
+      "sha256": "7765467a10683603e5a804345d86ea6a98c8b1553615d2f15718ee0e33d61dfd"
+    },
+    "original_paths": {
+      "path": "/workspace/scratch/1dcfe37bd3c0/pad_core_portable_check/jonikas_J_fixed_model_paths.csv",
+      "sha256": "b363fa611884bc4040818c877684bb450fe488cb806e2da9d16d2e7c4aded8a9"
+    }
+  },
+  "script_sha256": "4b74163d8783c4f6951e205d5e5a2f6a2504ba9c8c3247ddd85753f02c72a1fc",
+  "interpretation_limits": [
+    "Training means and RMS include self-similar training inputs evaluated by their own fitted coefficients. Scale is a fixed-function amplitude reference, not an unbiased generalization or out-of-fold estimate.",
+    "RMS uses no labels beyond those already represented in the fixed fitted alpha. No test input or test label sets its scale.",
+    "The neutral context is an empirical function reference and is not guaranteed to be a realizable on-support biological state.",
+    "Residual differences would establish only that this one positive scalar calibration does not remove all functional context dependence.",
+    "Shared endpoints and prior analysis prevent treating the known directions as independent new biological replications."
+  ]
+}

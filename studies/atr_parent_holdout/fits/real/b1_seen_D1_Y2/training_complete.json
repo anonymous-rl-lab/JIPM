@@ -1,0 +1,51 @@
+{
+  "protocol_sha256": "62621c6973e0e0cd03111236c9337dce91904cbc933cde7c18fea1bae7a72ca0",
+  "inner_fit": {
+    "n_rows": 7020,
+    "n_fit": 2950,
+    "n_training_genes": 99,
+    "rep_input": 1,
+    "max_landmarks": 1536,
+    "fit_pair_hash": "5aea892b02f61c10a89537402d45dc7be8415ec811056c8930c5386e82be03a2",
+    "PCA_variance_32": 0.6790538529603232,
+    "PCA_variance_64": 0.8835583128522826,
+    "missing_RNA": 965162
+  },
+  "training_labels_sha256": "a12b2b496e52448a87bf0f08e733630c37b84621044fb58085b6e17c2c819a71",
+  "source_sha256": "9e00e69e63009d2bd0c97c96b6d9a1fc2fb69df250a4daa0cb0a75020088833b",
+  "atr_core_sha256": "e73a979dc1b976fc63ee1aa6d85ef0ea941b70ecdbae2bd1dc1afbccaea59422",
+  "split_sha256": "d505ef94753809b108d31fb4c1c22e2e6c7707a8b6637fb65cf69ebc833b35b2",
+  "outer_labels_loaded": false,
+  "inner_landmark_sha256": "03493c560e7be1bfae4edbce8be88e409c88ed43fb5cb78854d63295652e5831",
+  "outer_fit": {
+    "n_rows": 7020,
+    "n_fit": 5310,
+    "n_training_genes": 119,
+    "rep_input": 1,
+    "max_landmarks": 1536,
+    "fit_pair_hash": "fbecf12e2eecbaa3a9e4a693095a915550e31ceec2bc01008eb32c3a7618bae8",
+    "PCA_variance_32": 0.684035398012742,
+    "PCA_variance_64": 0.8480365030454422,
+    "missing_RNA": 965162
+  },
+  "outer_landmark_sha256": "67ee7b4127722d54b25150423f62d2eb1b94ee5c68978a0d46e6bd71394a7d46",
+  "outer_numerics": {
+    "sync": {
+      "norm": 0.7370262145996094,
+      "replay_error": 9.15267861500979e-13,
+      "solver_residual": 5.1847068492533135e-17,
+      "rank": 1536,
+      "kernel_min_eigenvalue": 1.0626318846862258e-05
+    },
+    "independent": {
+      "norm": 0.7223096489906311,
+      "replay_error": 1.0369483049998962e-12,
+      "solver_residual": 1.126131672808588e-16,
+      "rank": 1535,
+      "kernel_min_eigenvalue": 8.153489062899177e-06
+    }
+  },
+  "runtime_seconds": 25.638638603006257,
+  "predictions_sha256": "1a8db40c68d5db96dccef35b0227fd99e0f33a034f286b36366b90294bc20aad",
+  "inner_grid_sha256": "6577390f9dea5a974a10d6ebb06e7804fdf699d162d6ae60ae28866d35c00379"
+}

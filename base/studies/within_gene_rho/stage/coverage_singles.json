@@ -1,0 +1,14 @@
+{
+  "2023": {
+    "eligible": 366,
+    "two_guides": 361,
+    "missing": 5,
+    "min_positive_constructs_per_guide": 43
+  },
+  "2022": {
+    "eligible": 371,
+    "two_guides": 370,
+    "missing": 1,
+    "min_positive_constructs_per_guide": 15
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "native": {
+    "hsp36": {
+      "exit": 0,
+      "seconds": 11.6
+    },
+    "hsp56": {
+      "exit": 0,
+      "seconds": 13.15
+    },
+    "hsp144": {
+      "exit": 0,
+      "seconds": 7.04
+    },
+    "decoder": {
+      "exit": 0,
+      "seconds": 157.62
+    }
+  },
+  "proxy_verified_stored_paired_tables": 12,
+  "summary_files": 15,
+  "blind_panel_original_99_refit": true,
+  "neural_arm_provenance": "stored scores only; new Hsp12 transfer fits the statistical A/pair_count model"
+}

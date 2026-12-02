@@ -1,0 +1,13 @@
+{
+  "Methods_English.txt": "0eec189d00440cfd67f1e673a716a621c46cf3f8d2c0292ad17f6ce3323caaab",
+  "Results_English.txt": "c1f96041d7ac65ed432b753c933a2c3d4b23e2369ee1ef90ee558acd5e243929",
+  "all_ordered_reference_scores.csv": "0bdf1e0d2f19a6713c6d65e7c2b05d4348531bbeb6f85b4d8b670480c74090cf",
+  "all_sign_change_events.csv": "275e29ff25945ebf07d88a8692c98bb915f1ede41220e75061108b1937df6e24",
+  "donor_selections.csv": "0705911d203fbe5ae3b1bf97347e7a09b5f0134c5140d8a3795c085f16cb8e10",
+  "execution_started.json": "fae3195427d92362b183f1df82035ad7f9ec8560c55fbb8829b69203e907b5ce",
+  "frozen_fold_scales.csv": "adf5589ca203480ada3b5d5a9f933d96d5e411650323f135b197eeca5d0441cc",
+  "known21_reference_scores.csv": "ba1853da91da7370966bf332a39816bf8b1ed866d412e07ea2afb2078385ec51",
+  "observed15_reference_scores.csv": "56c9ca82fb3d0e6e635409e339724fe5292ab1df17b1c03f47a6a4798af2ad98",
+  "summary.json": "81ec3d6a877ab5645f04d6268b61b3411f8605a2ab0a822d3edf1291f264a851",
+  "summary_counts.csv": "f360c5121f0bb141ec09f703dc2e53e9ee71a077cbab03d7d56dc24417079b07"
+}

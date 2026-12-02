@@ -1,0 +1,17 @@
+scope,task,metric,n,equal,single,base,two_offer_cover,shortlist_ceiling,whole_pool_ceiling,equal_misses_reachable,equal_correct_unreachable_if_restricted,max_net_vs_equal_with_shortlist,remaining_beyond_EB
+cross,2022_R0,hit,291,279,276,276,281,285,288,6,0,6,4
+cross,2022_R0,exact,291,214,211,212,218,234,236,20,0,20,16
+cross,2023_R0,hit,291,264,262,263,265,280,283,16,0,16,15
+cross,2023_R0,exact,291,191,192,192,194,202,203,11,0,11,8
+cross,all_slots,hit,582,543,538,539,546,565,571,22,0,22,19
+cross,all_slots,exact,582,405,403,404,412,436,439,31,0,31,24
+within,2022_R1,hit,296,281,276,281,284,294,296,13,0,13,10
+within,2022_R1,exact,296,209,222,223,229,276,296,67,0,67,47
+within,2022_R2,hit,296,268,268,270,272,286,292,18,0,18,14
+within,2022_R2,exact,296,208,208,212,218,264,292,56,0,56,46
+within,2023_R1,hit,291,283,282,282,285,290,290,7,0,7,5
+within,2023_R1,exact,291,235,227,236,249,279,290,44,0,44,30
+within,2023_R2,hit,291,283,279,281,283,287,290,4,0,4,4
+within,2023_R2,exact,291,232,230,237,247,277,290,45,0,45,30
+within,all_slots,hit,1174,1115,1105,1114,1124,1157,1168,42,0,42,33
+within,all_slots,exact,1174,884,887,908,943,1096,1168,212,0,212,153

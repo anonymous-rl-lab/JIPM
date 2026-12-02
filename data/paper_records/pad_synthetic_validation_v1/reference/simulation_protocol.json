@@ -1,0 +1,143 @@
+{
+  "version": "PaD_reference_simulation_v1",
+  "created_utc": "2026-11-26T08:38:47.171608+00:00",
+  "scope": "Measurement/reference performance only; does not test PaD/AJ prediction accuracy.",
+  "n_pairs": 386,
+  "n_readouts": 67,
+  "n_claims_per_family": 1544,
+  "seeds": [
+    731001,
+    731002,
+    731003,
+    731004,
+    731005,
+    731006,
+    731007,
+    731008,
+    731009,
+    731010
+  ],
+  "scenarios": [
+    {
+      "id": "ideal_dense",
+      "depth_multiplier": 1,
+      "cell_multiplier": 1,
+      "ideal": true,
+      "null_only": false,
+      "extra_missing_fraction": 0.0
+    },
+    {
+      "id": "current_sparse",
+      "depth_multiplier": 1,
+      "cell_multiplier": 1,
+      "ideal": false,
+      "null_only": false,
+      "extra_missing_fraction": 0.0
+    },
+    {
+      "id": "depth_x10",
+      "depth_multiplier": 10,
+      "cell_multiplier": 1,
+      "ideal": false,
+      "null_only": false,
+      "extra_missing_fraction": 0.0
+    },
+    {
+      "id": "cells_x10",
+      "depth_multiplier": 1,
+      "cell_multiplier": 10,
+      "ideal": false,
+      "null_only": false,
+      "extra_missing_fraction": 0.0
+    },
+    {
+      "id": "depth_x10_cells_x10",
+      "depth_multiplier": 10,
+      "cell_multiplier": 10,
+      "ideal": false,
+      "null_only": false,
+      "extra_missing_fraction": 0.0
+    },
+    {
+      "id": "depth_x10_cells_x10_missing10pct",
+      "depth_multiplier": 10,
+      "cell_multiplier": 10,
+      "ideal": false,
+      "null_only": false,
+      "extra_missing_fraction": 0.1
+    },
+    {
+      "id": "current_sparse_all_null",
+      "depth_multiplier": 1,
+      "cell_multiplier": 1,
+      "ideal": false,
+      "null_only": true,
+      "extra_missing_fraction": 0.0
+    }
+  ],
+  "fixed_reference": {
+    "delta_log2": 0.5,
+    "alpha": 0.05,
+    "source_script": "/workspace/scratch/1dcfe37bd3c0/pad_new_relation_v1/gse274661/reference_control.py",
+    "source_script_sha256": "9a2124e883f7913e7a9b1a90b379bfc2c4fc1dd26a435bf15069dead0893838e",
+    "source_protocol_sha256": "d91e48564f9381588c67d328e7aff97d9e0460fe21e960b145b9f96af62e981f",
+    "rules": {
+      "min_focal_cells": 20,
+      "min_WT_cells": 100,
+      "min_focal_detected_cells": 5,
+      "min_WT_detected_cells": 10,
+      "means": "Both positive and finite",
+      "sample_variances": "Both strictly positive and finite; ddof=1",
+      "missing_or_degenerate": "Set p_effect=p_equivalence=1, retain both claims in family; no non-significance-as-equivalence shortcut. Nonpositive library makes affected group unresolved; never silently drop its cells."
+    }
+  },
+  "truth": {
+    "classes": {
+      "A_to_B": 97,
+      "B_to_A": 97,
+      "bidirectional_effect": 96,
+      "both_within_margin": 96
+    },
+    "assignment": "Uniform seeded permutation, independent of gene identity, all model scores, and generated outcomes. Shared across non-null scenarios for each seed.",
+    "effect_log2_magnitudes": [
+      -1.0,
+      1.0
+    ],
+    "equivalent_log2_ratio": 0.0,
+    "semantics": "Known expected normalized RNA fraction, 10000*q. For every eligible modelled gene q_mut/q_WT is exactly 2, .5 or 1 before sampling.",
+    "single_deletion": "Own deleted gene probability is set to zero; reciprocal queried genes are distinct.",
+    "biological_model": "Synthetic assay response matrix with assigned reciprocal effects, not a global causal network or proof of PaD mechanism."
+  },
+  "count_generator": {
+    "name": "Beta expression fractions + complete multinomial RNA library",
+    "library": "Sample actual full-endogenous UMI depths independently of latent fractions, then multiply by fixed depth factor. ideal_dense uses 20000 UMI/cell.",
+    "expression": "For each gene and cell Q=c*Beta with c=1/(2*67), E(Q)=q and Var(Q)=phi*q^2 exactly; phi is WT moment estimate after subtracting Binomial sampling variance. Nonpositive estimates set to zero. Bounded support makes the full joint expression vector valid without clipping or rejection.",
+    "background": "All 67 target genes plus one aggregate other-endogenous-RNA category sum to each actual generated cell library. Generate exact multinomial by sequential binomials; never divide by only target counts.",
+    "feasibility": "Every gene Q<=1/(2*67), so total target Q<=.5 and background>=.5 by construction. Abort if a requested mean/variance is outside this support; no clipping or renormalization that changes expected q or effect labels.",
+    "ideal": "Every readout q=.002 (20 CP10K), latent CV^2=.02; each WT and deletion group 400 cells; all measured.",
+    "unknown_WT": "Four zero-WT readouts borrow independent detectable WT q/phi solely as latent simulated genes, then are masked as unobservable in every empirical scenario; no claim to recover their real expression.",
+    "missing": "Additional ceil(.1*n_observable) complete readouts masked independently in missing scenario; all corresponding claims stay in the 1544-claim family.",
+    "dependence": "One shared WT per gene within each family, and one common full-library vector per simulated genotype; multiple pair tests share these data."
+  },
+  "prior_real_data_access": "Only already-revealed Control WT raw counts, full-library depths and genotype cell counts. No cross-gene deletion expression effects or model predictions used.",
+  "metrics": [
+    "one_way_reference_coverage",
+    "conditional_reference_accuracy",
+    "wrong_direction_rate",
+    "false_direction_on_nondirectional_truth",
+    "false_effect_claim_rate",
+    "false_equivalence_claim_rate",
+    "effect_recall",
+    "equivalence_recall",
+    "family_any_false_claim",
+    "missing_claim_fail_safe",
+    "seed-level_Monte_Carlo_uncertainty"
+  ],
+  "acceptance": {
+    "ideal_mean_direction_coverage_min": 0.95,
+    "ideal_conditional_accuracy_min": 0.99,
+    "missing_readout_supported_claims_max": 0,
+    "note": "Other scenarios are descriptive. Ten family replicates cannot certify 5% familywise error; all-null family error gets exact binomial interval."
+  },
+  "old_real_trial_seal_sha256": "0d8c729ba35de958d1e0508813ff7228893673170c6edcf8fc99911a4ed2327b"
+}

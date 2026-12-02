@@ -1,0 +1,8 @@
+{
+  "purpose": "One supplementary protected-switch decision test in the 36/56 original held-out partitions.",
+  "base": "Original P_D_T from early static expression + KCl. The original independently fitted B2_readout uses only the original KCl measurements. The richer five-condition R_taskrank is outside the 36-input interface.",
+  "opportunity": "Only if base predicts the same parent twice, B2 predicts opposite parents with no tie, and each B2 endpoint is beyond threshold, use both B2 predictions. Confidence is minimum of the two absolute B2 native decision scores.",
+  "selection": "Each threshold is one of the eligible 52-pair development scores, or infinity for bypass. Maximize switch cases both correct under no loss of originally correct stable pairs, then prefer fewer interventions, then highest threshold. Shared rule on both original partitions, with the original label/order/tie conventions. No validation-based adjustments.",
+  "comparisons": "Against original base separately on each panel; score strict switch/stable gains, losses and retained. 144 decoder contrast uses fresh original J scores and published 29-slot decisions, compare absolute margin to nested logistic, and each to legacy ratio.",
+  "scope": "Supplementary decision calibration on already explored measurements; never used to alter the official frozen model."
+}

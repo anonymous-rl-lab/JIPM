@@ -1,0 +1,11 @@
+{
+  "development_double_pairs": 52,
+  "development_switch": 10,
+  "oof_opportunities": 1,
+  "threshold": "bypass",
+  "source_ridge": 0.3,
+  "selected_oof_switch_both": 2,
+  "selected_oof_stable_lost": 0,
+  "selected_oof_interventions": 0,
+  "prediction_sha256": "7fabe945e7309863c17e60c710c00565ee1e993bf42ceb645fb5dd86a27bc6ad"
+}

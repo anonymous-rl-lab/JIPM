@@ -1,0 +1,23 @@
+{
+  "README.md": "74eb51e24ac47e08723c3b907f2777ea6aedb0a57c954484fe1ea91d95f6fb53",
+  "code/analysis.py": "b37ab3b64e19997e75084256aa96e786cd3936da480021c77f1385b1b7255d32",
+  "code/check_mse.py": "d2918662bb73136ef18cf7422e622a064b094a860ccee366029ab403744ffac3",
+  "code/run_permutations.py": "4e62d8169ec1d111c368fc0d867e258d6ecaf0a2e6d2a28e52dee3c6762b6ccc",
+  "code/verify_budget.py": "0d23478b3171b82ae2f36ad140c8c8165b3e2bb3b8f73a2b48f1db31bd402366",
+  "code/verify_features.py": "7c83b3bc4453a0ae9231533aec6b2f19414a59e44058a49eb53b61676fd7a61c",
+  "protocol/ATR_PROTOCOL_SHA256SUMS.txt": "b757866bf96e33f6892cc924e64c98312910cc28c539a7c74ec0792aed3797cd",
+  "protocol/ATR_protocol.md": "6173a4e36f0e92c46eb43e01da177ad99ede06ba5a4c3f5f536c6cfa198ef692",
+  "protocol/atr_rna_map_audit.json": "3393a0f90dd52ee7b654971c6b9e61a98a7e0273f1472f86f74c5a75ee012188",
+  "protocol/atr_rna_maps.csv": "b85bf10e14d042a381ae47f44260613c80d4344d91fefc68943916679cd4a3cf",
+  "protocol/lock_maps.py": "051ec455cf540c3e9a2afcb81ac5783831ce568f08fb2c6a2d9c9a6d052aa029",
+  "reference/effect_contrasts.tsv": "670a8763759c95cb2b0cce928caa3a56028f691a547a6d05905fd92cf8b7b576",
+  "reference/mapping_mse.tsv": "b2edacc9f2439b57d025002668a52d802e556726322ed67cf4761c1eb84b76c4",
+  "reference/native_refit_sample.json": "c85f42ff3c204d37f473c01c44f3d7c8ed3d7b305c12c8a23cec6813de3fd8b1",
+  "reference/partition_mse.tsv": "6d0562d0b5dc748c2e8481a9c4f5645ae2a135131c3f74a2a435e191a580865c",
+  "reference/published_atr_components.csv": "fd042ebbc1abc1fabccc1de13a43da9c53c674e4814e0e5c97d328e5fdee6faf",
+  "reference/replay_validation.json": "ed808d8d3104a6f1d30eff570d6d5acb3361708b23904084be6e05c3f4bdb517",
+  "reference/scoring_receipt.json": "e8f829d19c63764052d0339090cd2c304963e0f3c21e44d158f0c54cdcabd0d1",
+  "reproduce.py": "75e373a74bedcc3fd62748aa02b10db9eeae50a4221634ac509f05f9663ccabc",
+  "sealed/fit_records.json.xz": "89b84b879f0046e9c6ce1da8a821ddbe54c77d1497c0a47a2373042ff9a03d4d",
+  "sealed/held_out_predictions.npz": "e5fbbddf135c2cfc151ad27ba9cc638b8e97f5d1ce38ad7b8ca4847410ba67f0"
+}

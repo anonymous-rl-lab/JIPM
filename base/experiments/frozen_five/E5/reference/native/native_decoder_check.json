@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "stage": "unchanged original source refit and inference",
+  "study": "decoder",
+  "elapsed_seconds": 155.74613084500015,
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0"
+  },
+  "note": "Source seals are retained. New timestamps/provenance hashes in regenerated runs differ by design; numeric verification uses all original parsed float64 columns and exact all-row decisions. A hash mismatch is reported as failure; numerical tolerances are not used to relabel it as exact."
+}

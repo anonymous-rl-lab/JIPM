@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checks_before_distribution_manifest": 574,
+  "evidence_ids": [
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E12",
+    "E14",
+    "E15",
+    "E16",
+    "E17"
+  ],
+  "historical_aggregate_only_ids": [
+    "E03",
+    "E11"
+  ],
+  "continuous_float64_columns_reproduced": 65,
+  "full_refit_seconds": 375.147266941,
+  "frozen_donor_csv_byte_hashes": 7,
+  "all_rows_preserved": true,
+  "checks_with_distribution_manifest": 594
+}

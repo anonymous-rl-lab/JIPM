@@ -1,0 +1,10 @@
+candidate,baseline,stratum,n,baseline_both,candidate_both,gains,losses,retained
+absolute_margin,legacy_ratio,all,144,107,113,6,0,107
+absolute_margin,legacy_ratio,switch,42,17,21,4,0,17
+absolute_margin,legacy_ratio,stable,102,90,92,2,0,90
+absolute_margin,nested_logistic,all,144,110,113,4,1,109
+absolute_margin,nested_logistic,switch,42,19,21,2,0,19
+absolute_margin,nested_logistic,stable,102,91,92,2,1,90
+nested_logistic,legacy_ratio,all,144,107,110,6,3,104
+nested_logistic,legacy_ratio,switch,42,17,19,3,1,16
+nested_logistic,legacy_ratio,stable,102,90,91,3,2,88

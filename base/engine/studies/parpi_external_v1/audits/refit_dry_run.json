@@ -1,0 +1,165 @@
+{
+  "status": "PREFLIGHT_PASS_COMMANDS_ONLY",
+  "root": "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs",
+  "independent_blind_evaluation": false,
+  "phases": [
+    {
+      "name": "kernel_equivalence",
+      "kind": "command",
+      "argv": [
+        "/workspace/scratch/af8492303559/pad_external_v1_work/venv/bin/python",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/code/validate_kernel_equivalence.py"
+      ]
+    },
+    {
+      "name": "kernel_2023_D1_Y2",
+      "kind": "command",
+      "argv": [
+        "/workspace/scratch/af8492303559/pad_external_v1_work/venv/bin/python",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/code/run_kernel.py",
+        "--batch",
+        "2023",
+        "--rep",
+        "1",
+        "--threads",
+        "2"
+      ]
+    },
+    {
+      "name": "kernel_2023_D2_Y1",
+      "kind": "command",
+      "argv": [
+        "/workspace/scratch/af8492303559/pad_external_v1_work/venv/bin/python",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/code/run_kernel.py",
+        "--batch",
+        "2023",
+        "--rep",
+        "2",
+        "--threads",
+        "2"
+      ]
+    },
+    {
+      "name": "kernel_2022_D1_Y2",
+      "kind": "command",
+      "argv": [
+        "/workspace/scratch/af8492303559/pad_external_v1_work/venv/bin/python",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/code/run_kernel.py",
+        "--batch",
+        "2022",
+        "--rep",
+        "1",
+        "--threads",
+        "2"
+      ]
+    },
+    {
+      "name": "kernel_2022_D2_Y1",
+      "kind": "command",
+      "argv": [
+        "/workspace/scratch/af8492303559/pad_external_v1_work/venv/bin/python",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/code/run_kernel.py",
+        "--batch",
+        "2022",
+        "--rep",
+        "2",
+        "--threads",
+        "2"
+      ]
+    },
+    {
+      "name": "external_original",
+      "kind": "command",
+      "argv": [
+        "/workspace/scratch/af8492303559/pad_external_v1_work/venv/bin/python",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/run_external.py",
+        "--root",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs",
+        "--years",
+        "2023",
+        "2022",
+        "--reps",
+        "1",
+        "2",
+        "--jobs",
+        "2"
+      ]
+    },
+    {
+      "name": "reproduction_amendment",
+      "kind": "amendment",
+      "description": "Preserve the inherited amendment and update only fresh original-completion digests, created_utc, and reproduction status"
+    },
+    {
+      "name": "external_converged",
+      "kind": "command",
+      "argv": [
+        "/workspace/scratch/af8492303559/pad_external_v1_work/venv/bin/python",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/run_external_converged.py",
+        "--root",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs",
+        "--years",
+        "2023",
+        "2022",
+        "--reps",
+        "1",
+        "2",
+        "--jobs",
+        "2",
+        "--amendment-sha256",
+        "<REPRODUCTION_AMENDMENT_SHA256>"
+      ]
+    },
+    {
+      "name": "seal_predictions",
+      "kind": "command",
+      "argv": [
+        "/workspace/scratch/af8492303559/pad_external_v1_work/venv/bin/python",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/code/seal_predictions.py",
+        "--root",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs"
+      ]
+    },
+    {
+      "name": "extract_test_targets_2023",
+      "kind": "command",
+      "argv": [
+        "/workspace/scratch/af8492303559/pad_external_v1_work/venv/bin/python",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/parp_data/extract_test_targets.py",
+        "--root",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs",
+        "--batch",
+        "2023",
+        "--output",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/parp_data/2023/scoring_targets"
+      ]
+    },
+    {
+      "name": "extract_test_targets_2022",
+      "kind": "command",
+      "argv": [
+        "/workspace/scratch/af8492303559/pad_external_v1_work/venv/bin/python",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/parp_data/extract_test_targets.py",
+        "--root",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs",
+        "--batch",
+        "2022",
+        "--output",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/parp_data/2022/scoring_targets"
+      ]
+    },
+    {
+      "name": "score_frozen",
+      "kind": "command",
+      "argv": [
+        "/workspace/scratch/af8492303559/pad_external_v1_work/venv/bin/python",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/code/score_frozen.py",
+        "--score",
+        "--root",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs",
+        "--output",
+        "/workspace/scratch/af8492303559/pad_external_v1_work/validation/fresh_inputs/results/frozen_scores"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "rows": 25488,
+  "seeds": [
+    20281128,
+    20281129,
+    20281130
+  ],
+  "memberships": [
+    {
+      "year": 2022,
+      "rep": 1,
+      "train": 36807,
+      "query": 6486,
+      "threshold": 0.000857398236512743,
+      "high": 3186,
+      "low": 3300
+    },
+    {
+      "year": 2022,
+      "rep": 2,
+      "train": 36807,
+      "query": 6486,
+      "threshold": 0.0008346429649046248,
+      "high": 3181,
+      "low": 3305
+    },
+    {
+      "year": 2023,
+      "rep": 1,
+      "train": 35408,
+      "query": 6258,
+      "threshold": 0.000823789018120124,
+      "high": 3082,
+      "low": 3176
+    },
+    {
+      "year": 2023,
+      "rep": 2,
+      "train": 35408,
+      "query": 6258,
+      "threshold": 0.000821709198717355,
+      "high": 3083,
+      "low": 3175
+    }
+  ],
+  "sha256": "14ca6fc9a19ca03ddea7ef379446435ac7b367ee2b4a032b82e6568a9f273998",
+  "seed_files_sha256": {
+    "seeds/2022_D1/20281128/seed.npz": "c25fd7b99559686ce4f1b29e51ff1b2502395d45f59d65cc1fcbb99e1a664cf6",
+    "seeds/2022_D1/20281129/seed.npz": "59065ed7bb48556301efd38924de0aad54eefd9601f17bd6b1139c4a423cc22e",
+    "seeds/2022_D1/20281130/seed.npz": "2c113a207c52c1095e44e9c0f77740dff9e651549d9e43fbd1f147f0ff703ee4",
+    "seeds/2022_D2/20281128/seed.npz": "7827430dc8e65426d268d7096213766d267d23a511c68e9ac53497ea6d9bde7b",
+    "seeds/2022_D2/20281129/seed.npz": "eb61fb20a9d31c9b04c363e52d0581bcd094293efa07d1bc5df0175873481e6a",
+    "seeds/2022_D2/20281130/seed.npz": "c05dd32db0f2ea954b2d3207c9a74b043667c616c35a2143d872fc707a1a5cd5",
+    "seeds/2023_D1/20281128/seed.npz": "eab24940533832fb6929a1e7d406bb611877592078e4b91eb191858538a1c02a",
+    "seeds/2023_D1/20281129/seed.npz": "dc9ae292ce71c3aa3e17f7f8846006b950582c67ff5558629b5e6403484cb741",
+    "seeds/2023_D1/20281130/seed.npz": "f81e1c59f4266f72ffd09d5eaaed1aa863004d94900c5d78083ef60e2da7f886",
+    "seeds/2023_D2/20281128/seed.npz": "1adbd0991cda40c09a40718b82ef21aac38edffe5b40d4d92c4de8ba9c6d9721",
+    "seeds/2023_D2/20281129/seed.npz": "80d835ea0649fd5b60452090afa1f5320a2bfb6a7aac2090feb25045b33aa97c",
+    "seeds/2023_D2/20281130/seed.npz": "7e6cb8a961a81c844394839f4a25459e8b15f23d4decf222e56d5c35de4409f5"
+  },
+  "gate_sha256": "a49ef902753aa13cf37a0f7b4fc853155de8526eac8a01adead160ae49dd567e",
+  "sealed_utc": "2026-11-30T09:05:31.372035+00:00",
+  "target_files_read_by_trainer_or_sealer": 0
+}

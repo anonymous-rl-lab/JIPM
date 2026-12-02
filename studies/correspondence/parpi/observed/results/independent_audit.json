@@ -1,0 +1,70 @@
+{
+  "input_receipt_sha256": "5b03b804d5295a2b609f7dea70edc9a0c11488f801611a851811faf363c7f158",
+  "bootstrap_genes": 296,
+  "cells": [
+    {
+      "year": 2022,
+      "rep": 1,
+      "cell_rows": 6486,
+      "max_row_disagreement": 0.0,
+      "max_any_MSE_gain_or_interval_disagreement": 3.1397107136399427e-13,
+      "top10_each_sign_verified": true,
+      "extremes": {
+        "improved": "TAF1D–RBBP8",
+        "worsened": "TP53BP1–BARD1"
+      },
+      "sync_mse": 0.017062232231626326,
+      "independent_mse": 0.017229790514377126,
+      "overall_pct": 0.972491700412681,
+      "high_minus_low": -5.924623784988757e-08
+    },
+    {
+      "year": 2022,
+      "rep": 2,
+      "cell_rows": 6486,
+      "max_row_disagreement": 0.0,
+      "max_any_MSE_gain_or_interval_disagreement": 2.8554936193359026e-13,
+      "top10_each_sign_verified": true,
+      "extremes": {
+        "improved": "WDHD1–MED19",
+        "worsened": "PARP1–BARD1"
+      },
+      "sync_mse": 0.018671354681816195,
+      "independent_mse": 0.019106598913252993,
+      "overall_pct": 2.2779785843249054,
+      "high_minus_low": 2.7388649110320767e-05
+    },
+    {
+      "year": 2023,
+      "rep": 1,
+      "cell_rows": 6258,
+      "max_row_disagreement": 0.0,
+      "max_any_MSE_gain_or_interval_disagreement": 3.1885605267234496e-13,
+      "top10_each_sign_verified": true,
+      "extremes": {
+        "improved": "LIN37–FANCD2",
+        "worsened": "TP53BP1–BARD1"
+      },
+      "sync_mse": 0.020400809104738394,
+      "independent_mse": 0.02080583345140028,
+      "overall_pct": 1.9466864790969298,
+      "high_minus_low": 7.044182091147126e-05
+    },
+    {
+      "year": 2023,
+      "rep": 2,
+      "cell_rows": 6258,
+      "max_row_disagreement": 0.0,
+      "max_any_MSE_gain_or_interval_disagreement": 2.944311461305915e-13,
+      "top10_each_sign_verified": true,
+      "extremes": {
+        "improved": "DENR–RBBP8",
+        "worsened": "SOS1–WDHD1"
+      },
+      "sync_mse": 0.021433526117605933,
+      "independent_mse": 0.02203435424211688,
+      "overall_pct": 2.726778910373134,
+      "high_minus_low": -2.942309432863127e-05
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "status": "FROZEN_AFTER_TARGET_SMOKE",
+  "version": "PaD_shared_v2_20261128",
+  "frozen_at": "2026-11-28T20:28:31.505781+08:00",
+  "user_goal": "At least 5% lower MSE than the previously development-selected K-PMF-b before freezing and expanding experiments.",
+  "smoke_gate": {
+    "passed": true,
+    "task_seed_runs": 12,
+    "passes_at_5_percent": 12,
+    "all_lowrank_increments_positive": true,
+    "summary_sha256": "ecc49544650c16e7c72781155387a107b6855771043f038e4a245e6810152399",
+    "summary": [
+      {
+        "job": "2023_D1_Y2",
+        "old_K_development_mse": 0.019620290092433147,
+        "n_train": 29183,
+        "n_development": 6225,
+        "BLJ_seed_mse_min": 0.018016124878992613,
+        "BLJ_seed_mse_max": 0.018079190317911473,
+        "BLJ_seed_mse_mean": 0.018044560061949447,
+        "BLJ_seed_mse_sd": 3.198588116125434e-05,
+        "BLJ_seed_gain_percent_min": 7.854622777040488,
+        "BLJ_seed_gain_percent_max": 8.176052473654316,
+        "L_increment_percent_min": 2.6578295116234996,
+        "L_increment_percent_max": 2.7622835828105874,
+        "matched_BJ_mean_prediction_mse": 0.018520055174819847,
+        "BLJ_mean_prediction_mse": 0.018019895921685694,
+        "BLJ_mean_prediction_gain_percent_vs_old_K": 8.156832356748222,
+        "L_mean_prediction_increment_percent_vs_matched_BJ": 2.700635869671586,
+        "all_three_seeds_above_five_percent": true,
+        "root_rank0_max_replay_error": 3.3306690738754696e-16
+      },
+      {
+        "job": "2023_D2_Y1",
+        "old_K_development_mse": 0.019983439856184688,
+        "n_train": 29183,
+        "n_development": 6225,
+        "BLJ_seed_mse_min": 0.018188115287323146,
+        "BLJ_seed_mse_max": 0.018213555800537566,
+        "BLJ_seed_mse_mean": 0.018197281265189092,
+        "BLJ_seed_mse_sd": 1.4131653132776938e-05,
+        "BLJ_seed_gain_percent_min": 8.85675373401421,
+        "BLJ_seed_gain_percent_max": 8.984061712007529,
+        "L_increment_percent_min": 3.1240816492255408,
+        "L_increment_percent_max": 3.135059425481712,
+        "matched_BJ_mean_prediction_mse": 0.018762994586290896,
+        "BLJ_mean_prediction_mse": 0.018177444438145344,
+        "BLJ_mean_prediction_gain_percent_vs_old_K": 9.03746017220557,
+        "L_mean_prediction_increment_percent_vs_matched_BJ": 3.1207712897459494,
+        "all_three_seeds_above_five_percent": true,
+        "root_rank0_max_replay_error": 3.0184188481996443e-16
+      },
+      {
+        "job": "2022_D1_Y2",
+        "old_K_development_mse": 0.01615950874168724,
+        "n_train": 30329,
+        "n_development": 6478,
+        "BLJ_seed_mse_min": 0.014794671627035395,
+        "BLJ_seed_mse_max": 0.014857592277578593,
+        "BLJ_seed_mse_mean": 0.014827142352724887,
+        "BLJ_seed_mse_sd": 3.1508963696197255e-05,
+        "BLJ_seed_gain_percent_min": 8.056658682637096,
+        "BLJ_seed_gain_percent_max": 8.446030980700092,
+        "L_increment_percent_min": 1.385197740186117,
+        "L_increment_percent_max": 1.4668808476372308,
+        "matched_BJ_mean_prediction_mse": 0.015018573470453548,
+        "BLJ_mean_prediction_mse": 0.01480607427503581,
+        "BLJ_mean_prediction_gain_percent_vs_old_K": 8.375467895010491,
+        "L_mean_prediction_increment_percent_vs_matched_BJ": 1.4149093176911376,
+        "all_three_seeds_above_five_percent": true,
+        "root_rank0_max_replay_error": 5.30825383648903e-16
+      },
+      {
+        "job": "2022_D2_Y1",
+        "old_K_development_mse": 0.016217420099226186,
+        "n_train": 30329,
+        "n_development": 6478,
+        "BLJ_seed_mse_min": 0.015171333284737567,
+        "BLJ_seed_mse_max": 0.015188033152415428,
+        "BLJ_seed_mse_mean": 0.015177657005581184,
+        "BLJ_seed_mse_sd": 9.057483779817238e-06,
+        "BLJ_seed_gain_percent_min": 6.347414943390872,
+        "BLJ_seed_gain_percent_max": 6.45038981593955,
+        "L_increment_percent_min": 2.492703011403008,
+        "L_increment_percent_max": 2.5577214527808256,
+        "matched_BJ_mean_prediction_mse": 0.015548123009835097,
+        "BLJ_mean_prediction_mse": 0.015159734101663718,
+        "BLJ_mean_prediction_gain_percent_vs_old_K": 6.52191280173432,
+        "L_mean_prediction_increment_percent_vs_matched_BJ": 2.497979389060012,
+        "all_three_seeds_above_five_percent": true,
+        "root_rank0_max_replay_error": 2.723515857283587e-16
+      }
+    ]
+  },
+  "scientific_code_sha256": {
+    "run_integrated.py": "16b0cf20405631f6bcae8c01378662a8b76ee9d4e748760aa28bb4632585038d",
+    "pad_shared.py": "e6b038c44c699eb04369eb66803fe3f8408b2b4fa9fadd89cd940ab9e0ccb2e3",
+    "common.py": "d76f4cb16a628b3b2b9e1a637fdbc09558dddda1555dec4000ca55b09ac428fa",
+    "vendor/atr_core.py": "e73a979dc1b976fc63ee1aa6d85ef0ea941b70ecdbae2bd1dc1afbccaea59422",
+    "vendor/lowrank_model.py": "4ba35b7116fea06c5e46d317f71ecbbeefe43d80a2d362d497d89cb2b375a006",
+    "vendor/run_kernel.py": "2bcd8e0d9d7912939aabe12f36790146b875910de9a761e20ba0a042dfb0e030"
+  },
+  "execution_controller_sha256": "e3e02811624c9819eabf1c2ac96288e1453ee5f00c1671db5255d4ed63d7ee0c",
+  "input_hashes": {
+    "2023_D1": {
+      "eligible_features.csv": "aba128bb845062a0fc7273ffcd0675abf95732a20ffa9ac06ab76c349054f4c6",
+      "development_targets.csv": "46a2f8b3958b3cc42e40c31ce2f53fe8f14c531185aefdaaee8fea1a356a770e",
+      "gene_expression.npz": "2498187fe37d6eda47cdfa8d7a7ab659768a2c9a28f4f431bec164d599092d36",
+      "gene_quality.csv": "8702fe6ac90791aeb89d3f8e3b940a6d20469cffdd85b5946ffc26d34d1c12f1",
+      "matched_features.npz": "520505ab7432837db19fbfb9e1e942a36d2d50986a5ccb955a9351094bf6a45d"
+    },
+    "2023_D2": {
+      "eligible_features.csv": "aba128bb845062a0fc7273ffcd0675abf95732a20ffa9ac06ab76c349054f4c6",
+      "development_targets.csv": "46a2f8b3958b3cc42e40c31ce2f53fe8f14c531185aefdaaee8fea1a356a770e",
+      "gene_expression.npz": "2498187fe37d6eda47cdfa8d7a7ab659768a2c9a28f4f431bec164d599092d36",
+      "gene_quality.csv": "8702fe6ac90791aeb89d3f8e3b940a6d20469cffdd85b5946ffc26d34d1c12f1",
+      "matched_features.npz": "f5ebf99d8947fe3dde76aec99431229234385bcbedfaca3efdf0178e62303ef8"
+    },
+    "2022_D1": {
+      "eligible_features.csv": "41a22e71b65dff8d351232285ad990fb2f6e3b0cc2916b42f1442d6c95ffe6f8",
+      "development_targets.csv": "04e4a43110b57d38766e7224e7e4b81c385e4b496023b24ce7a382c1ce73f32e",
+      "gene_expression.npz": "2498187fe37d6eda47cdfa8d7a7ab659768a2c9a28f4f431bec164d599092d36",
+      "gene_quality.csv": "8702fe6ac90791aeb89d3f8e3b940a6d20469cffdd85b5946ffc26d34d1c12f1",
+      "matched_features.npz": "217a43ddf34ae92cfb594ca61fb048cf7b476017b2b6a014040870d0238d0f5f"
+    },
+    "2022_D2": {
+      "eligible_features.csv": "41a22e71b65dff8d351232285ad990fb2f6e3b0cc2916b42f1442d6c95ffe6f8",
+      "development_targets.csv": "04e4a43110b57d38766e7224e7e4b81c385e4b496023b24ce7a382c1ce73f32e",
+      "gene_expression.npz": "2498187fe37d6eda47cdfa8d7a7ab659768a2c9a28f4f431bec164d599092d36",
+      "gene_quality.csv": "8702fe6ac90791aeb89d3f8e3b940a6d20469cffdd85b5946ffc26d34d1c12f1",
+      "matched_features.npz": "68560bf5bd92b640477c7c4afe52f1856f8096a62c1a3fd0df170467881c2ccd"
+    }
+  },
+  "landmark_seeds": [
+    20281128,
+    20281129,
+    20281130
+  ],
+  "prediction_aggregation": "Arithmetic mean of three landmark-seed predictions, not a selected seed.",
+  "matched_input": "Exact opposite-repeat guide-matched single measurements; original untreated double measurements. No target repeat input.",
+  "model": "Shared gene intercepts + D10 + gene-specific untreated interaction slope + gene-specific partner-drug slope + signed rank-2 interaction + ordinary joint kernel J.",
+  "kernel": {
+    "family": "J",
+    "m": 1536,
+    "pca": 64,
+    "we": 0.1,
+    "wd": 1.0,
+    "ridge_alpha": 0.1
+  },
+  "background": {
+    "gene_penalty_by_job": {
+      "2023_D1": 3.0,
+      "2023_D2": 3.0,
+      "2022_D1": 3.0,
+      "2022_D2": 1.0
+    },
+    "intercept_penalty": 0.0,
+    "D10_penalty_ratio": 0.0001,
+    "context_penalty_ratio": 10.0
+  },
+  "lowrank": {
+    "rank": 2,
+    "factor_penalty": 1.0,
+    "penalty_units": "Training-target standardized units",
+    "loss_mode": "directed",
+    "initialization": "spectral",
+    "initializer_seed": 20261128,
+    "actual_manifold": "V_k=+/-U_k from signed spectral initialization; signed rank 2, not an antisymmetric gain.",
+    "optimizer": "L-BFGS-B",
+    "maxiter": 800,
+    "ftol": 1e-12,
+    "gtol": 1e-06,
+    "acceptance": "success, finite objective/predictions, grad_inf<1e-3, background_stationarity_inf<1e-5",
+    "stopping_note": "Observed success is function-tolerance convergence; not a claim that every gradient reaches gtol."
+  },
+  "preprocessing": "All target normalization, D means/scales, PCA, distance medians, landmarks and fitted gene coefficients use current training rows only.",
+  "cold_prediction": "Unknown gene-ID coefficients and free latent pair corrections are zero; D10 and continuous kernel remain active. Cold results are secondary.",
+  "repeated_split_seeds": [
+    271828,
+    314159,
+    161803,
+    141421,
+    173205
+  ],
+  "approved_split_sha256": {
+    "2023": {
+      "271828": "9968a22e1929daae69edf8a8543108ee5d0d86b95f395e171f39980c447c8d8d",
+      "314159": "292a18530c9533fc1067495cfa9b947b7a8a3e7bcae89f1a955b19bb9d9638ab",
+      "161803": "f3b8a95945fea8f1a6b4c76333888448bc38bdebe154f60b00fb39638312e445",
+      "141421": "5bb515aec72bcc0ef43d65f2442c98ff2f2e28f8797348da19c06cbec4de9563",
+      "173205": "6e338ab613f727a9866c1b99e3e15fbc1bfa5ea60f9a56b6c5a6a436adc9446f"
+    },
+    "2022": {
+      "271828": "1962a1f7e199a3dac0f8ac9faf79965780a0230c96bf87a89910c2ebf50dad93",
+      "314159": "ea207842aee58235f12265b21806b5827cec1736043ec282d318ac002f7dee67",
+      "161803": "2b8df0b0c1ba89afac8435c1ae475ae32833282324de751dd86fc83db09f9641",
+      "141421": "947183361876f48cc2be098bf413b78655cdb4fa76f8b3f6e6f6c042338cc2c4",
+      "173205": "fefced7f02bcdafba59764ca18526fe93c5e8c4a51ee87367d4b59bab6990ec2"
+    }
+  },
+  "resplit_protocol": "Five fixed warm-pair splits of original train/development pool. Same row_id/role bytes for both directions and every model; no hyperparameter reselection.",
+  "external_baselines": {
+    "runner_sha256": "2016aae3197d95b9a6111372e7e4bd66b01f6c6c9ccdd716a5f4766ace25eaaf",
+    "specification_sha256": "c75131b5e03db059945cd9b9c676494747421b7817c20cdc3f6cda3482d2fb82",
+    "models": [
+      "MF-b",
+      "K-PMF-b"
+    ],
+    "fixed_config": "Original selected raw endpoint rank8, factor/bias lambda1, RNA row kernel for K-PMF-b; original numerically converged runner; refit on each identical repeat split."
+  },
+  "full_protocol": {
+    "fit": "Original train+development",
+    "evaluate": "All original warm, strict-gene, bridge holdouts",
+    "batches": [
+      2023,
+      2022
+    ],
+    "directions": [
+      "D1_Y2",
+      "D2_Y1"
+    ],
+    "primary_group": "primary_pair_test",
+    "secondary_groups": [
+      "strict_gene_test",
+      "bridge_secondary_only"
+    ],
+    "models": [
+      "PaD_shared",
+      "matched_no_L",
+      "no_gene_context",
+      "no_joint_residual",
+      "matched_D",
+      "matched_additive",
+      "matched_PaD_mix"
+    ],
+    "ablations": "Same frozen numerical configuration; mechanistic ablations, not individually tuned algorithms.",
+    "prediction_seal": "All full jobs must complete and all prediction hashes must be sealed before new holdout scoring.",
+    "comparison": "Original selected K-PMF-b, MF-b, ordinary J, old PaD; all on exactly matched identities.",
+    "uncertainty": "2000 paired gene-node bootstrap draws, conditional on fixed fitted predictors; average directions per pair before averaging losses.",
+    "scope": "Historical holdout after this freeze; not a new independent biological or cross-laboratory replication."
+  },
+  "negative_probes_preserved": [
+    "Oversized free low rank",
+    "Explicit PC polynomial blocks",
+    "RNA-smoothed gene coefficient prior",
+    "Larger landmark budget without gain",
+    "Guide-position and context-ratio refinements without enough gain"
+  ],
+  "validation_artifacts": {
+    "validation/integrated_2023_D1/completion.json": "194c43804cb31e734d032f679081819a11d9a8b498b71f8d821c0b028001913d",
+    "validation/integrated_2022_D2/completion.json": "7f541f731ca4599b38316abbae7f03d33f8ae091a99a8599c546d6fdd45c17b1"
+  },
+  "source_experiment_mutated": false
+}

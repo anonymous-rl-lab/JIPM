@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "protocol_file": "experiment_protocol.json",
+  "protocol_sha256": "33410b29e2e5734a9c628279ff56eddb352bba81f50d061819ac16f9fc743a05",
+  "pair_split_sha256": "99072cdd9c1a77942d22297a9d8da0c8522721f3042dd963a51a3313e81e9b79",
+  "source_file": "GSE284018_read_counts2023.txt.gz",
+  "source_sha256": "8570b6678b6f04199e788addad6cd6a77de54d414bda4830c242b9cea39ceb28",
+  "T0_audit_sha256": "f08f6ff45e33832d079d3451d7b0886e56043be8b56842ad9601b0dde0787bfa",
+  "code_sha256": "b2d60910e182d8dca11d498e7956075cf463b195192aebc6883fefc5fc2a36c1",
+  "input_pair_count": 65399,
+  "input_gene_count": 366,
+  "group_counts": {
+    "train": 29183,
+    "bridge_secondary_only": 21102,
+    "primary_pair_test": 6258,
+    "development": 6225,
+    "strict_gene_test": 2631
+  },
+  "permitted_training_target_rows": 35408,
+  "numeric_fields_parsed": {
+    "T0_values": 1167864,
+    "DMSO_values": 1167864,
+    "NIRAP_double_values": 547680,
+    "NIRAP_single_values": 155166,
+    "NIRAP_control_values": 5926
+  },
+  "drug_double_numeric_fields_by_group": {
+    "train": 451278,
+    "development": 96402
+  },
+  "heldout_drug_double_numeric_fields_parsed": 0,
+  "heldout_target_file_created": false,
+  "target_supervision": "Both training-replicate labels are supplied only for frozen train/development pairs; each direction must choose target=3-input_rep, matching v3.",
+  "cohort": "Input-only RNA>=100 and original ATR T0/guide QC; original split retained without replacement.",
+  "RNA_PCA_or_model_fitted": false,
+  "author_endpoint_or_median35_guide_filter_applied": false,
+  "elapsed_seconds": 9.795476907000193,
+  "output_sha256": {
+    "development_targets.csv": "46a2f8b3958b3cc42e40c31ce2f53fe8f14c531185aefdaaee8fea1a356a770e",
+    "eligible_double_constructs.csv": "521cad365de175a70562949a79a1b2d2e0b26af7c980d59b0b70a8838bb3c524",
+    "eligible_features.csv": "aba128bb845062a0fc7273ffcd0675abf95732a20ffa9ac06ab76c349054f4c6",
+    "full_split_with_QC.csv": "996f1c600d27267a3a3b3c1a5ffd1fc9e26c84bb16b5592303123034e4fc25a3",
+    "gene_expression.npz": "2498187fe37d6eda47cdfa8d7a7ab659768a2c9a28f4f431bec164d599092d36",
+    "gene_mapping_coverage.csv": "e88c5bb60a3b756aeb67edbbc10ab58e3e262a6f35c7d6325d7a7d82c02c1eb6",
+    "gene_quality.csv": "8702fe6ac90791aeb89d3f8e3b940a6d20469cffdd85b5946ffc26d34d1c12f1",
+    "normalization.json": "eb372610936eb1f488a2d0d999aae5f99934e568c07cd274ff9cb3fa1a3c93d0"
+  }
+}

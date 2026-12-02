@@ -1,0 +1,11 @@
+{
+  "study": "https://doi.org/10.15252/msb.20198939",
+  "EV3_sha256": "fa59a240e145c10079a24146061a28ee4c1e52f0feb2d8711dc6fd608a1a078e",
+  "previous_archive": "PaD_Hsp12_Clock_Readout.zip",
+  "previous_archive_sha256": "6fcda97f17d5282c0bfb298532b19c0e7538068d22bc039339dae7b19e7c4a9b",
+  "previous_member": "PaD_Hsp12_Clock_Readout/gfp/results/replicate_fits.csv",
+  "previous_member_sha256": "8baccb8dba627d469cb00ef228809f51148c58f196a7ecbac30d512a696b1b92",
+  "parent_archive": "PaD_Hsp12_Amount_Over_Time.zip",
+  "parent_member": "pad_amount_time/model/results/folds.csv",
+  "parent_member_sha256": "99790cce0532e78ea030cdc31de58f139f8aeb167dfe5c05cc1ad6ae6134cb19"
+}

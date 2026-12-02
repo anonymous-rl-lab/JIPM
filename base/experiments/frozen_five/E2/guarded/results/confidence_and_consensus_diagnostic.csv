@@ -1,0 +1,3 @@
+split,original_switches,original_repairs,original_harms,J_agrees_on_original_repairs,J_agrees_on_original_harms,min_abs_AJ_on_original_repairs,max_old_harms_preventable_by_any_single_AJ_threshold_without_repair_loss_within_this_split,status
+development,257,242,15,242,15,0.05909388198884935,0,"descriptive, scan-free identity; no fitting or selection using this diagnostic"
+known_confirmation,1849,1803,46,1803,46,0.05136227019670625,0,"descriptive, scan-free identity; no fitting or selection using this diagnostic"

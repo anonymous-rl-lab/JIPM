@@ -1,0 +1,31 @@
+{
+  "year": 2023,
+  "GEO_ACCESSION": "GSE284018",
+  "geo_raw_file": "GSE284018_read_counts2023.txt.gz",
+  "geo_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE284nnn/GSE284018/suppl/GSE284018_read_counts2023.txt.gz",
+  "geo_raw_sha256": "8570b6678b6f04199e788addad6cd6a77de54d414bda4830c242b9cea39ceb28",
+  "mapping_sha256": "e88c5bb60a3b756aeb67edbbc10ab58e3e262a6f35c7d6325d7a7d82c02c1eb6",
+  "raw_columns": [
+    "FirstPosition",
+    "SecondPosition",
+    "T0.R1",
+    "T0.R2",
+    "DMSO.R1",
+    "DMSO.R2"
+  ],
+  "number_raw_rows": 1301881,
+  "qualified_NTC": 2963,
+  "output_sha256": "f0e1e6b351c423cf0aa454f0654703cbb48a815e8381ef6b59d1b7ceaf28a2f1",
+  "n_train_pairs": 35408,
+  "n_unique_query_pairs": 6258,
+  "n_requested": 41666,
+  "n_extracted": 41666,
+  "n_guide_constructs": 322216,
+  "n_original_construct_counts_matched": 41666,
+  "n_source_year_target_columns_parsed": 0,
+  "n_target_year_files_read": 0,
+  "normalization_medians": [
+    0.6347155359182557,
+    0.5316642745611072
+  ]
+}

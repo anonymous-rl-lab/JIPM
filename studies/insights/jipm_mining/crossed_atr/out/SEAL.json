@@ -1,0 +1,10 @@
+{
+  "jobs": 20,
+  "n": 63000,
+  "pairs": 15750,
+  "max_normal_difference": 0.0,
+  "max_RNA_swap_kernel_error": 0.0,
+  "target_reads": 0,
+  "prediction_sha256": "a91fe2f67d03cc48d0e84b4157fe97649017ef53f6a66b842a348481bf2131a4",
+  "fit_plan_sha256": "7fd92deda4723317feb98c0aebe7805d3c469b780051e0a6b7c94418c3a5b26d"
+}

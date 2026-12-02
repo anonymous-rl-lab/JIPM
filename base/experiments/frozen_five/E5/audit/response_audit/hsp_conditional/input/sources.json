@@ -1,0 +1,21 @@
+{
+  "source_sha256": {
+    "practice_labels.csv": "286547f00dd0456832baa8507b83d21386a3d99a2149069eaf535d7e553ea371",
+    "phenotypes.csv": "7852dfcc81d16dd6ff46a6be758c88f77f6edb06f49014ae69dfaaeb26234a29",
+    "expression.npz": "b49163f05beebd0a1b96ce447442e31b66b9a95b636d45d67272dcfb6d8d02fb",
+    "pairs.csv": "b78cb14bfdf9dfed7705cbcb11d512caab46d364de4a07b835427b56b9fd24f8",
+    "paired_objective_pairs.csv": "ebea11e08c55d60c3b13357acdb5bc9d5c1ed8f2fc6fe2d9dca593b759ac4101",
+    "calibration.csv.gz": "3a88dcc6c8b4f5b6e96a0deab4a6e77734b8847130221c9c3c034cb26f729936"
+  },
+  "allowed_static_columns": [
+    "s_a_kcl",
+    "s_b_kcl",
+    "d_kcl",
+    "P_odd"
+  ],
+  "compact_sha256": {
+    "blind_predictors.csv": "6d82629b54e7ddec43804f9c6b9993b7c8e390f16c3e5c87920ada872a50494b",
+    "labels.csv": "286547f00dd0456832baa8507b83d21386a3d99a2149069eaf535d7e553ea371",
+    "nested_blind_base.csv.gz": "7ca5919cfe919dfdd03edcce1d60b790d70e0d826fdc69957d2749cf66904b39"
+  }
+}

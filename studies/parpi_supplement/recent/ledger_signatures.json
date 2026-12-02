@@ -1,0 +1,18 @@
+{
+  "all_scored_slots.csv.gz": {
+    "payload": "recent/full/expected/all_scored_slots.csv.xz",
+    "header": "1f8b08080000000000ff616c6c5f73636f7265645f736c6f74732e63737600",
+    "trailer": "2b488dc6b46aa100",
+    "level": 5,
+    "sync": true,
+    "sha256": "c166506451513a20e3f5b1cbc27029a126dafcaad2acc44b44fc3ca90de72b36"
+  },
+  "scored_nominations.csv.gz": {
+    "payload": "recent/partner/expected/scored_nominations.csv.xz",
+    "header": "1f8b08080000000002ff73636f7265645f6e6f6d696e6174696f6e732e63737600",
+    "trailer": "5286d1e395612600",
+    "level": 8,
+    "sync": true,
+    "sha256": "5bc6c7f6989a811d7c44fc891c8af005d0fc6a25dcbcbe2b790c2c72a57760dd"
+  }
+}

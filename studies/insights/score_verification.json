@@ -1,0 +1,25 @@
+{
+  "checks": 19,
+  "files": [
+    "correspondence/results.csv",
+    "fong/results/measurements_and_signs.csv.gz",
+    "fong/results/pair_ledger.csv.gz",
+    "fong/results/parent_estimate_audit.json",
+    "fong/results/published_switch_changes_by_factor.csv",
+    "fong/results/summary.csv",
+    "benefit/results/arm_selection.csv",
+    "benefit/results/cross_batch_pairs.csv.gz",
+    "benefit/results/historical_controls.csv",
+    "benefit/results/rank_correlations.csv",
+    "benefit/results/secondary_residual_pair_ledger.csv.gz",
+    "benefit/results/secondary_residual_policy.csv",
+    "benefit/results/sign_agreement.csv",
+    "response/results/components.csv",
+    "response/results/gene_reweight.csv",
+    "response/results/leave_one_gene.csv",
+    "jonikas/disjoint_gene_pairs.csv",
+    "jonikas/layout_concordance.csv",
+    "jonikas/one_gene_removed.csv"
+  ],
+  "status": "pass"
+}

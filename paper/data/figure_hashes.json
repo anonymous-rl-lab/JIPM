@@ -1,0 +1,184 @@
+{
+  "Fig1.pdf": {
+    "figure": "Fig. 1",
+    "paper_path": "Manuscript/figures/Fig1.pdf",
+    "method": "redraw",
+    "sha256": "1babc6a4314b13ce2867c1a9ea09a37bf18dcf15939dc6aee3d239b99737f71e",
+    "pixel_sha256_72dpi": "c194445525e47ffcf35aaa04340dc773d5012b98e7a23a9e7d1040e8d3e3c2e9",
+    "page_size_pt": [
+      518.4000244140625,
+      417.6000061035156
+    ],
+    "word_multiset_sha256": "207eb51265745faf636a16140e7d72d3a7fe9dc36fee70048ddd59a89cc5db39",
+    "pixel_sha256_144dpi": "a3396af6747facd957ea9f58bebb3e75141283dd2ee0c06af1db12f242d39055",
+    "pixel_sha256_288dpi": "4e85d26614ca5cb4d18034f8322e2ff4bd9f9e8cef85acd28a644690e755d1ca"
+  },
+  "Fig2.pdf": {
+    "figure": "Fig. 2",
+    "paper_path": "Manuscript/figures/Fig2.pdf",
+    "method": "redraw",
+    "sha256": "4f49aa0fe1273641bbe7becdaa7e24cd6c6b362ea0aea7108e5345a6dedad51a",
+    "pixel_sha256_72dpi": "ba16408d51026c8fdf2690ae8ff6ca32dc4ae824d014e39b18d80d3ad4a63921",
+    "page_size_pt": [
+      518.4000244140625,
+      417.6000061035156
+    ],
+    "word_multiset_sha256": "f450c7d7402034b4ec6e0f85ca8d1a9ddc103465ac83a657651c7c0e6f5a4a00",
+    "pixel_sha256_144dpi": "7b29258f1c4ce66e39ca186df2f6020cbea9d7b270beb464fbb9cf4fac845215",
+    "pixel_sha256_288dpi": "b30dc79040c63940364f7e8113c29dcec78baf77911a1510f9dde8018ba7e8e3"
+  },
+  "Fig3.pdf": {
+    "figure": "Fig. 3",
+    "paper_path": "Manuscript/figures/Fig3.pdf",
+    "method": "redraw",
+    "sha256": "85ff465fb8e6ff810073b2211c7e6cd241d378000ea61f0d751b92036c5f8b28",
+    "pixel_sha256_72dpi": "a79278288441651bc48a4e2e77ad91cca9de6ff822d3c25397fee9c28c28e1f6",
+    "page_size_pt": [
+      518.4000244140625,
+      428.3999938964844
+    ],
+    "word_multiset_sha256": "f78087e1cb7b2bd6953261a4495dcde418c0e1f97f7448d70369efd075a422d3",
+    "pixel_sha256_144dpi": "422235a08b33e113500d82d4485148a1d8fbaa7f42d891d92b4d285c3f7839e3",
+    "pixel_sha256_288dpi": "0fdbbcd50968c8d591bb1274c3bc448af153aa848b77f729d89396dfe36ae3b7"
+  },
+  "Fig4.pdf": {
+    "figure": "Fig. 4",
+    "paper_path": "Manuscript/figures/Fig4.pdf",
+    "method": "redraw",
+    "sha256": "265de3adf9933e103927facc13a977ee3db128770c293a07080d3c5542f24bda",
+    "pixel_sha256_72dpi": "f7a91409fa1ff86f8a47c409db8755f974f0aee17eef45a940001a97331c064e",
+    "page_size_pt": [
+      518.4000244140625,
+      439.20001220703125
+    ],
+    "word_multiset_sha256": "d43118c5e687276389b1710e3b28ed329e7f09651829f1d9b2fa6e68dd6de1ed",
+    "pixel_sha256_144dpi": "2b41a5ebcfcc649bc74b0db925211daec1f7375d875464c3d5f2eaf3cf797f34",
+    "pixel_sha256_288dpi": "77ae461fb95273abaa5e00378f64198fd36a10868ec19c4fd783444a22318b23"
+  },
+  "Fig5.pdf": {
+    "figure": "Fig. 5",
+    "paper_path": "Manuscript/figures/Fig5.pdf",
+    "method": "redraw",
+    "sha256": "0d605fe8e2fa276b85c6e26142ad494b1fbe4f21bed0ad2b5d69322c44ce9c10",
+    "pixel_sha256_72dpi": "4d7f5394659d9073eb2314e623a342e7b8fbcc89b0f78c88425ba73062a549af",
+    "page_size_pt": [
+      518.4000244140625,
+      442.79998779296875
+    ],
+    "word_multiset_sha256": "ba0ea3eb423ced9785153b7f071d4d391f0926e91e6621bc0be9710ec5b67419",
+    "pixel_sha256_144dpi": "5e43c5797d0f29ae59ecf39689788b40709a7dd756b6db4c49157ee2fad0f8c2",
+    "pixel_sha256_288dpi": "19b6adf1e4ba0e9997b317cdcfffebb6d52757e43cf08abeb647753dbcf81d82"
+  },
+  "Fig6.pdf": {
+    "figure": "Fig. 6",
+    "paper_path": "Manuscript/figures/Fig6.pdf",
+    "method": "redraw",
+    "sha256": "d801af600d81fd5b1eae90f83ca6a5f8eedf60eba0e363e2d1ee4376bad42024",
+    "pixel_sha256_72dpi": "76f45fd0b295906e5b498a8883614c407e22d272127c993367439b4430399528",
+    "page_size_pt": [
+      518.4000244140625,
+      446.3999938964844
+    ],
+    "word_multiset_sha256": "3d780879255f68e6d16f08fa2791dfef1514db272e7137375d5a2cdffb3d4304",
+    "pixel_sha256_144dpi": "80e4c20b48f602160c502823bc357e851f50e28315955122a01fdeeca388f0c6",
+    "pixel_sha256_288dpi": "a24ac997200fc8bf4f3ad2ac79bd666baf4647feed07bc44aca0c6af1218a11f"
+  },
+  "figureS1_conditional.pdf": {
+    "figure": "Fig. S1",
+    "paper_path": "Supplement/assets/figureS1_conditional.pdf",
+    "method": "redraw",
+    "sha256": "8b98cd5fbe4eab25c0ec45925432283e2973ccee6f87112d90a1d3454136c9f5",
+    "pixel_sha256_72dpi": "1c1c016c1850cb9662eede8f0287c815cee7868d2389af2fa577a0f053b216e7",
+    "page_size_pt": [
+      550.9068603515625,
+      173.7584991455078
+    ],
+    "word_multiset_sha256": "b43e40b39353f81c7f5e57d1e9372d1797eaf458970e0b96b57db24ce56fab1a",
+    "pixel_sha256_144dpi": "939c9b079e3b3e21a6e1173a56fc0811f25c5923ea9f910eb7129c0e611598ad",
+    "pixel_sha256_288dpi": "9602c05c7ad817d7ba039a9bfa47de5beb8a28d45f2f26ae7b7387097163b900"
+  },
+  "figure1_mechanism.pdf": {
+    "figure": "Fig. S2",
+    "paper_path": "Supplement/assets/figure1_mechanism.pdf",
+    "method": "redraw",
+    "sha256": "689a6858d5c00170badb87585f39f0d74dfc8e6fdcda844a0178396b72282b85",
+    "pixel_sha256_72dpi": "f70a143c0588d3b84e82fe20a647097813bb81f18f0554dab2d91595ff0f4088",
+    "page_size_pt": [
+      602.1799926757812,
+      168.19175720214844
+    ],
+    "word_multiset_sha256": "1c44e29bf60fd68b2f20d6a07a5e9776e577b92802e773da618311d0abb8be82",
+    "pixel_sha256_144dpi": "f0573ed6655bcaa2b8e762236d6302481e13b0d98447c1731de96bc4799d5925",
+    "pixel_sha256_288dpi": "0b5b5b2ac75c28e3053b4cca9ef154b828bb329722716f17d3068f4949a0da87"
+  },
+  "figure2_evidence.pdf": {
+    "figure": "Fig. S3",
+    "paper_path": "Supplement/assets/figure2_evidence.pdf",
+    "method": "redraw",
+    "sha256": "5ccdcaa6fbcf085888490bfc1cbaa033567f09db6740d7e2f9690c5ffbab4929",
+    "pixel_sha256_72dpi": "6ab019d4bf60e2609134b90429c3b9e569a10d97eccf81fb8b6769185b7b98ff",
+    "page_size_pt": [
+      556.901123046875,
+      165.68374633789062
+    ],
+    "word_multiset_sha256": "fbab0fd2e29b8656bedacc2b81d821a3cd27766b83baf0c611aa50cfe8434b5e",
+    "pixel_sha256_144dpi": "6461cbcb425ae69ffabf1a99050447b859e0a174e456a100e338407357bfdcc7",
+    "pixel_sha256_288dpi": "11d9562622ce5fdf8bd92a3c485ec1aa537ed3ce64cc61618a15a995897d7979"
+  },
+  "figure3_external.pdf": {
+    "figure": "Fig. S4",
+    "paper_path": "Supplement/assets/figure3_external.pdf",
+    "method": "redraw",
+    "sha256": "9310cc5a12c8b8a2dcf092f86cf6bbf68657eed63abcc64b3acad4efcb59e247",
+    "pixel_sha256_72dpi": "af789926e82df0b189e26f96a0dd16bcf83e5ec37c45c19cd665cea48ee3e7db",
+    "page_size_pt": [
+      567.3954467773438,
+      143.99850463867188
+    ],
+    "word_multiset_sha256": "c17e71fe94bae2dec68736a37a18beb775a3d61689f712eea8f98a5b734c79e4",
+    "pixel_sha256_144dpi": "ec2ae8aa748045d0732fbe7a478fe933f60c0e8fb27ab2129da2b819551d9617",
+    "pixel_sha256_288dpi": "0ff264ffc5b2f8882f4f8769c453648f2d7679e2317301c7152c3890170e757f"
+  },
+  "figureS3_availability.pdf": {
+    "figure": "Fig. S5",
+    "paper_path": "Supplement/assets/figureS3_availability.pdf",
+    "method": "redraw",
+    "sha256": "b55c7fe24934dae6517ab28e2a67f2812b89da60b5a35b473c16ad6d443cab5e",
+    "pixel_sha256_72dpi": "85863b1f3fae966532c9e2d6e09bd584759c46dcc79667afdfc501e43421785f",
+    "page_size_pt": [
+      396.682861328125,
+      169.9425048828125
+    ],
+    "word_multiset_sha256": "f6ac0d4564ff98e201238c0a6be00184837ea1a7235e4255d57a76258f952b07",
+    "pixel_sha256_144dpi": "857176fb1d7b97365b0471edc065b517eb4203889aeab52e63f18092e13856e1",
+    "pixel_sha256_288dpi": "c0c9fad9e8ce794a5e7b2926cca5abdd0def4a30f9cc9a8574ac3cda7bd82ccc"
+  },
+  "ATR_parent_coverage.pdf": {
+    "figure": "Fig. S6",
+    "paper_path": "Supplement/assets/ATR_parent_coverage.pdf",
+    "method": "redraw",
+    "sha256": "bbbdb1e10d5912a08257454ba7c38a2deae7a7890b1498ae75963d34f8ea0e89",
+    "pixel_sha256_72dpi": "111df2bb4a428c5a2918c9e66e819bc61bf2cde2f00b601b692ffef52da080c3",
+    "page_size_pt": [
+      511.20001220703125,
+      514.7999877929688
+    ],
+    "word_multiset_sha256": "698f0e47547f9bf4a304d15e9ae4d996b0be5e5e0d66cfccd9ac5c0dd2a4fa83",
+    "pixel_sha256_144dpi": "417656edb5f859d9aaeda6344d84605c0bffc235c773818c2d5a6b121337b809",
+    "pixel_sha256_288dpi": "eaef10e3e2ffd1c54d85e8ee7ab911eefdb5fe24a1fc5fab20afaf57e79aa053"
+  },
+  "parpi_component_attribution_v50.pdf": {
+    "figure": "Fig. S7",
+    "paper_path": "Supplement/assets/parpi_component_attribution_v50.pdf",
+    "method": "redraw",
+    "sha256": "65fdd4d0f0aa3dc74174efe1636cf6374aa480e01b9e49e11777e59c8c9d9b28",
+    "pixel_sha256_72dpi": "ba43d291452e7cf6547a4a762b3903f72b3819139d33a230d97b6237e062bf1d",
+    "page_size_pt": [
+      468.0,
+      201.60000610351562
+    ],
+    "word_multiset_sha256": "aa3f464041b6817e7be758c1a6cda80374a2a901826c19d52f7656ea5237f329",
+    "pixel_sha256_144dpi": "4929031435b095ed89700119e716c1cb3c0b22af5814146df4f26912dcd81b77",
+    "pixel_sha256_288dpi": "03bdd90f866cb9824b8885da9ecfbe4700bf0bbf3201b7a45c41e38c937bdb11"
+  }
+}

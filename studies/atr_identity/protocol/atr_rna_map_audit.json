@@ -1,0 +1,76 @@
+{
+  "genes_in_file": 295,
+  "genes_in_panel": 178,
+  "transcript_coordinates": 8248,
+  "profiles_with_any_finite_input": 178,
+  "genes_with_self_transcript": 173,
+  "nonfinite_expression_entries": 146,
+  "quality_columns_nonfinite": {
+    "num_cells_filtered": 0,
+    "response_rms_z_vs_core_control": 0,
+    "source_fold_expr_weighted": 0,
+    "expression_missing_fraction": 0
+  },
+  "split_count": 10,
+  "mappings": {
+    "real": {
+      "seed": null,
+      "draws": 0,
+      "fixed_points": 178,
+      "n_recipients": 178,
+      "n_distinct_donors": 178
+    },
+    "perm01": {
+      "seed": 2026113001,
+      "draws": 2,
+      "fixed_points": 0,
+      "n_recipients": 178,
+      "n_distinct_donors": 178
+    },
+    "perm02": {
+      "seed": 2026113002,
+      "draws": 3,
+      "fixed_points": 0,
+      "n_recipients": 178,
+      "n_distinct_donors": 178
+    },
+    "perm03": {
+      "seed": 2026113003,
+      "draws": 1,
+      "fixed_points": 0,
+      "n_recipients": 178,
+      "n_distinct_donors": 178
+    },
+    "perm04": {
+      "seed": 2026113004,
+      "draws": 3,
+      "fixed_points": 0,
+      "n_recipients": 178,
+      "n_distinct_donors": 178
+    },
+    "perm05": {
+      "seed": 2026113005,
+      "draws": 2,
+      "fixed_points": 0,
+      "n_recipients": 178,
+      "n_distinct_donors": 178
+    }
+  },
+  "all_train_genes_present_each_inner_and_outer_fit": true,
+  "sha256": {
+    "data/eligible_features.csv": "8591439d1776cce5327532448fc02af67e5a09182a68ae9d78a462f56a96a984",
+    "data/gene_expression.npz": "c671f056e62602f81981293367e527ac96c224e2a9847aa67dfe6c9764017a27",
+    "data/gene_quality.csv": "21bf845be75cc74ac25addf450a54b245782319cd536089f03f78f7d131cbe82",
+    "protocol/splits/r0_f0.json": "a91819f788f3aa6945ebe513992a1bce92cb1625b8d9cdac8de2d1f7c711be37",
+    "protocol/splits/r0_f1.json": "70abfc4316b589e0354b98fd2faa4744ee4895b8413a168e8400e663718bc1df",
+    "protocol/splits/r0_f2.json": "cb15efa701fb15d70de74c91fabbbb1a5c07fb33a9cb8ae25f53c46824ada80c",
+    "protocol/splits/r0_f3.json": "1de43620b085692905c1c3d6a0b5d9d48bf4d4cc72decb7c9fae5d77cacfaf75",
+    "protocol/splits/r0_f4.json": "a95dbf0eeb78f8de3be049a346560cb76ba6e4135176d6a7a89be245a804606c",
+    "protocol/splits/r1_f0.json": "9def2a13c36277eca26b3ef656197ba12324f09cbe6a38a62fe963b0a419a5c1",
+    "protocol/splits/r1_f1.json": "4559bffc7b369fbbe7cd403ef2b11e6185a40800d477efad4cb0176ad7de840d",
+    "protocol/splits/r1_f2.json": "45b84af683ae72b42dccca05f8148631903f5277b97c9829b4a1988012a58914",
+    "protocol/splits/r1_f3.json": "d41b7fe4932a56997a7f6d97304745dc0c4f2d4fb94fc1ae9c558ce73d97ecec",
+    "protocol/splits/r1_f4.json": "48398b3df563c36442834d97fe92e6a06452ce4311c894734dec7a1729a1815b"
+  },
+  "map_sha256": "b85bf10e14d042a381ae47f44260613c80d4344d91fefc68943916679cd4a3cf"
+}

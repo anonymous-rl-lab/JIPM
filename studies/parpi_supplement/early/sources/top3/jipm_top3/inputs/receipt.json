@@ -1,0 +1,26 @@
+{
+  "source_sha256": {
+    "early": "b3b872c9ccfc63ffef6229d7931a77a2580fbdb634b8a305b8cf95b8d11b5df4",
+    "model": "23713929187dcb671ee518a84925c443f97ea76ab83414754c5cc185fb87f775",
+    "singles": "59075ceff0cced8197536395ab75c75743405bc13158086c067e3f779ad4352d",
+    "outcomes": "a18cd6cd53e1548df8e9146f576e31d8ce434b19af0905d2ae05f834c8002731"
+  },
+  "derived_sha256": {
+    "features_2022.csv.gz": "e45510aa3320a1f009f1ea1873bf465e279b06a48f00597c90ee243b613623f1",
+    "features_2023.csv.gz": "6cbf2682f20e430a35abc693d19dd999192283d4bfbd999b490463119994cea1",
+    "truth_2022.csv.gz": "16748b37f4bb7e848a9ac471b58e97d08b37f3de8fda494f7c50a1d1ce10eb33",
+    "truth_2023.csv.gz": "b63742ecf7e16c3555dcabb2a75a0d111cd25bceb1e339b00aac9dd5b924fdde"
+  },
+  "candidate_rows": {
+    "2022": 25846,
+    "2023": 24920
+  },
+  "shared_oriented_candidates": 12458,
+  "within_eligible_anchor_slots": 1174,
+  "within_eligible_anchors_by_task": {
+    "2022/R1": 296,
+    "2022/R2": 296,
+    "2023/R1": 291,
+    "2023/R2": 291
+  }
+}

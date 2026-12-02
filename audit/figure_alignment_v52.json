@@ -1,0 +1,158 @@
+{
+  "comparison": "JIPM v52 manuscript versus the v17 code release",
+  "command": "python reproduce.py paper all --out ../paper_all",
+  "result": "passed",
+  "environment": {
+    "python": "3.12.16",
+    "matplotlib": "3.10.8",
+    "PyMuPDF": "1.26.6"
+  },
+  "corrections_from_v16": {
+    "previous_figures_with_pdf_byte_references": 8,
+    "previous_figures_with_reference_matching_v52": 1,
+    "previous_supplementary_figures_missing_from_rendering": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "v52_source_path_added_to_crosswalk": "SourceData/Audit/PARPi_v48/v15_hashes.json",
+    "supplementary_sections_reindexed": 18
+  },
+  "paper_numeric_input_members_checked_by_sha256": 47,
+  "source_modules_identical_to_v52": {
+    "draw_figures.py": "7ce892154d3d11301b2504df37443eecb18a83a4020852997ab03b81a5671c86",
+    "figure_style.py": "07648848503f1a7a71af8ebac54359e22d923bfea6eb36dd2679876b275fb1d9",
+    "figures_1_2.py": "53d138ef7d286f2aae65c2fca75e4ff9ad92f7a9cbe64a2d190ad1d431364f02",
+    "figures_3_4.py": "6bd37ef946847fcff5ac748402b8bf7d3bd17a96eb82e5a1dbbdedfe2fddd5f2",
+    "figures_5_6.py": "2cc36187434ba450b9cd524aee7fc2a363230d51ed0b4787b0e4cc356554591c"
+  },
+  "main_figures": 6,
+  "supplementary_figures": 7,
+  "included_supplementary_tables_indexed": 99,
+  "regeneration": {
+    "figures_with_all_visible_words_matching": 13,
+    "figures_with_exact_page_dimensions": 13,
+    "resolution_dpi": [
+      72,
+      144,
+      288
+    ],
+    "rendered_pixel_hash_matches": 39,
+    "rendered_pixel_hash_comparisons": 39,
+    "pdf_bytes_match": [
+      "Fig. 1",
+      "Fig. 2",
+      "Fig. 3",
+      "Fig. 4",
+      "Fig. 5",
+      "Fig. 6",
+      "Fig. S6",
+      "Fig. S7"
+    ],
+    "other_pdf_bytes_differ_despite_equivalent_rendering": [
+      "Fig. S1",
+      "Fig. S2",
+      "Fig. S3",
+      "Fig. S4",
+      "Fig. S5"
+    ],
+    "reference_manifest": "paper/data/figure_hashes.json",
+    "comparison": "Each drawing script reads source data. Reference hashes were computed separately from the official paper PDFs. PNG/SVG exports have no manuscript comparison files."
+  },
+  "numeric_reconstruction": {
+    "programs_run": [
+      "paper/scripts/check_theory_yeast.py",
+      "paper/scripts/verify_sources.py",
+      "paper/scripts/verify_holdout.py",
+      "paper/scripts/verify_atr_and_opportunities.py",
+      "paper/scripts/verify_nominations.py",
+      "paper/scripts/verify_paper_contrasts.py",
+      "paper/scripts/extract_fig6.py",
+      "paper/scripts/rebuild_fixed_choices.py",
+      "Diagnostics/reproduce.py"
+    ],
+    "source_key_quantities": 152,
+    "ATR": {
+      "pooled_mse_qr": {
+        "scalars": 168,
+        "max_abs_error": 9.298117831235686e-16
+      },
+      "block_mse_qr": {
+        "scalars": 504,
+        "max_abs_error": 4.996003610813204e-16
+      },
+      "effect_points_qr": {
+        "scalars": 90,
+        "max_abs_error": 5.221517662690189e-16
+      },
+      "node_reweighting_replay": {
+        "rows": 90,
+        "range_endpoints": 180,
+        "node_draws": 2000,
+        "seed": 20261130,
+        "max_abs_range_difference": 0.0
+      }
+    },
+    "PARPi_nomination": {
+      "anchor_reweightings": 10000,
+      "anchor_weight_sensitivity_rows_checked": 576,
+      "paired_summary_rows_checked": 192,
+      "sealed_scored_slot_rows": 14048,
+      "shortlisted_candidate_rows": 6287
+    },
+    "contrast_records": {
+      "full_context_metadata": {
+        "source_variants": [
+          "SHVB",
+          "FULL"
+        ],
+        "d_AUROC_gain": 0.017492711370262426,
+        "correct_before": 20,
+        "correct_after": 21,
+        "annotated_pairs": 21
+      },
+      "Fong_midpoint": {
+        "confirmed_switches": 155,
+        "JIPM": 76,
+        "single_repeat_simple": 54,
+        "separate_endpoint_control": 76
+      },
+      "PARPi_widening_reranking_permission": {
+        "slots": 1174,
+        "gains": 31,
+        "losses": 12,
+        "net": 19,
+        "diagnostic": true
+      }
+    },
+    "fixed_batch_scoring": {
+      "contrasts_checked": 84,
+      "score_series_checked": 64,
+      "tables_rebuilt": 3
+    }
+  },
+  "scope": "The paper command regenerates published displays and recalculates checks from manuscript records and saved scores. Model and coefficient refits have separate study entry points. The SI table inventory includes methods, proofs, source summaries and numerical results; consult its per-table evidence and computation fields.",
+  "identical_paper_table_copies_removed": {
+    "files": {
+      "paper/data/applications/fong_scorecard.csv": "base/trio/fong/reference/scorecard.csv",
+      "paper/data/applications/atr_summary.csv": "base/trio/atr/data/reference_summary.csv",
+      "paper/data/theory_yeast/population_risks.csv": "base/experiments/frozen_five/E1/deliver/population_risks.csv",
+      "paper/data/theory_yeast/formal_models.csv": "base/experiments/frozen_five/E1/deliver/formal_models.csv",
+      "paper/data/theory_yeast/Dplus_error_counts.csv": "base/experiments/frozen_five/E1/deliver/Dplus_error_counts.csv",
+      "paper/data/applications/alignment.tsv": "studies/correspondence/figure/JIPM_parent_alignment_data.tsv",
+      "paper/data/applications/mismatch.csv": "studies/insights/jipm_mining/correspondence/results.csv",
+      "paper/data/theory_yeast/layout_concordance.csv": "studies/insights/jipm_mining/jonikas/layout_concordance.csv",
+      "paper/data/applications/fong_changes.csv": "studies/insights/jipm_mining/fong/results/published_switch_changes_by_factor.csv",
+      "paper/data/applications/fong_switches.csv": "studies/insights/jipm_mining/fong/results/summary.csv",
+      "paper/data/applications/components.csv": "studies/insights/jipm_mining/response/results/components.csv",
+      "paper/data/applications/component_ranges.csv": "studies/insights/jipm_mining/response/results/gene_reweight.csv"
+    },
+    "copies_removed": 12,
+    "uncompressed_bytes_removed": 21937,
+    "manuscript_paths_resolving_to_these_native_files": 14,
+    "release_restore_targets_added": 0,
+    "checks": "Each native base or study source is byte-identical to the original v16 source and to the corresponding v52 manuscript member. All numerical and drawing checks above ran after deleting each paper copy."
+  }
+}

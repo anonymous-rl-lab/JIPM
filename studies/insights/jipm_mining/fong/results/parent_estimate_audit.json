@@ -1,0 +1,12 @@
+{
+  "heldout_pair_repeats": 5426,
+  "single_estimates_across_parents_endpoints_repeats": 21704,
+  "max_absolute_single_error": 0.0,
+  "identical_single_values_to_1e-12": 21704,
+  "source_counts_parent_by_pair_by_repeat": {
+    "early_signature": 10852
+  },
+  "correct_heldout_rank_signs": 10852,
+  "all_heldout_rank_signs": 10852,
+  "tied_estimated_parent_ranks": 1
+}

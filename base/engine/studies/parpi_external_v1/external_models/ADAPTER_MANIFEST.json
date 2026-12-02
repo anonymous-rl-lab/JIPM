@@ -1,0 +1,61 @@
+{
+  "scope": "CPU objective port and unchanged upstream NG-MC wrapper; real runner separately sealed; validation synthetic only",
+  "seed": 20261128,
+  "files": [
+    {
+      "path": "LICENSES/EMF_MIT.txt",
+      "size_bytes": 1081,
+      "sha256": "dd011d701233408855c99c167d30da3da04e381f4a3060b4a32e74518b38c42d"
+    },
+    {
+      "path": "LICENSES/NGMC_GPL-3.0.txt",
+      "size_bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 10656,
+      "sha256": "66f45bacff766d2fd6e469797a2c892056ec5b594cd4888a1969053c54287920"
+    },
+    {
+      "path": "__init__.py",
+      "size_bytes": 446,
+      "sha256": "9ef88aa7a93147fb977ff39e6bdeca9e81bd04f4c1d8e82e04f731b712be70df"
+    },
+    {
+      "path": "_ngmc_upstream.py",
+      "size_bytes": 5711,
+      "sha256": "82688c892de3b82620ce601d33a5f9eb3db9276251011c9ddd59e01259420b7d"
+    },
+    {
+      "path": "emf_numpy.py",
+      "size_bytes": 8063,
+      "sha256": "4d8f122107591881afc6c112cd1c69d67bba660cabeb77ed0598d6afcbb5ab89"
+    },
+    {
+      "path": "ngmc_adapter.py",
+      "size_bytes": 6569,
+      "sha256": "bacc90e8bfad315f214744b6944c2d754d8c77c0892b9f24d89396a59192b171"
+    },
+    {
+      "path": "result.py",
+      "size_bytes": 4236,
+      "sha256": "63615dd5a6a79b1d2a4d6a1fc1ea8d4aa5bfc637f4b5bb321ebb9232a4cdcd85"
+    },
+    {
+      "path": "validate_cpu.py",
+      "size_bytes": 7567,
+      "sha256": "c002cc58c84f1947390e3c30606d77f9c6b2f0bd84e6c7addce64d98c74b8a31"
+    },
+    {
+      "path": "validation_report.json",
+      "size_bytes": 1916,
+      "sha256": "932e00bb5a740156ac8670bd80e2a9cd950446207cc8d12401a04ab4cac70ecd"
+    },
+    {
+      "path": "validation_report_pre_real.json",
+      "size_bytes": 754,
+      "sha256": "e28d4ff232b9d77e526ea3fe1878781d52ff72d281e5099b733ca8f7df0595af"
+    }
+  ]
+}

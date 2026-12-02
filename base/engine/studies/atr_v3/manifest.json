@@ -1,0 +1,28 @@
+{
+  "format": "JIPM retained ATR source and reference ledger",
+  "files": {
+    "data/metadata.json.xz": {
+      "bytes": 178824,
+      "sha256": "f23a23a025a719655bb68c685c8ae16d7473c1902c0051df1b97ddb7ab08d51d"
+    },
+    "data/targets.xz": {
+      "bytes": 356948,
+      "sha256": "6d56faf9a7bee50582f039d650a6a7d1f860ffe1d246666c81337e2de280f60d"
+    },
+    "data/cv_selected/metadata.json": {
+      "bytes": 3463,
+      "sha256": "71f9fdc464be8f1bb867d586af6fb2c2f438d252978838bdda4f1077c6516109"
+    },
+    "data/cv_selected/values.xz": {
+      "bytes": 1159860,
+      "sha256": "f5237c4a4c987dc21480d724ce5b70d8077c31bb6b84cca24bad97fee0e4e7d9"
+    }
+  },
+  "models": [
+    "additive",
+    "joint",
+    "PaD"
+  ],
+  "repeated_cv_jobs": 20,
+  "v15_complete_ledger_sha256": "a714b145215cadd2cebe3e9ab875083e7f2f675056c3379936e3a266b4c2c7b3"
+}

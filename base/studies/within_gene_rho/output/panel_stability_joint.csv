@@ -1,0 +1,7 @@
+scenario,unit,draws,all_strict_sr_win,all_sr_noninferior,at_least_one_strict_sr_win,all_strict_kpmf_win
+thinned80,both_batches,1000,0.92,0.972,1.0,0.0
+thinned80,four_tasks,1000,0.38,0.705,1.0,0.0
+full,both_batches,1,1.0,1.0,1.0,0.0
+full,four_tasks,1,1.0,1.0,1.0,0.0
+full_removed_BARD1_BRCA2,both_batches,1,1.0,1.0,1.0,0.0
+full_removed_BARD1_BRCA2,four_tasks,1,1.0,1.0,1.0,0.0

@@ -1,0 +1,79 @@
+{
+  "batch": {
+    "2022": {
+      "groups": {
+        "bridge_secondary_only": 21996,
+        "development": 6478,
+        "primary_pair_test": 6486,
+        "strict_gene_test": 2748,
+        "train": 30329
+      },
+      "matched_predictors": {
+        "D1": [
+          68037,
+          27
+        ],
+        "D2": [
+          68037,
+          27
+        ]
+      },
+      "n_primary_pairs_in_training": 0,
+      "n_primary_with_seen_parents": 6486,
+      "n_train_and_development": 36807,
+      "rna_dimensions": [
+        503,
+        8248
+      ],
+      "rna_transcript_order_sha256": "e281895dffa814c66ccd3d103460fe63ae53f3ab2cdecd888fc8fe9785469ab8",
+      "rows": 68037
+    },
+    "2023": {
+      "groups": {
+        "bridge_secondary_only": 21102,
+        "development": 6225,
+        "primary_pair_test": 6258,
+        "strict_gene_test": 2631,
+        "train": 29183
+      },
+      "matched_predictors": {
+        "D1": [
+          65399,
+          27
+        ],
+        "D2": [
+          65399,
+          27
+        ]
+      },
+      "n_primary_pairs_in_training": 0,
+      "n_primary_with_seen_parents": 6258,
+      "n_train_and_development": 35408,
+      "rna_dimensions": [
+        503,
+        8248
+      ],
+      "rna_transcript_order_sha256": "e281895dffa814c66ccd3d103460fe63ae53f3ab2cdecd888fc8fe9785469ab8",
+      "rows": 65399
+    }
+  },
+  "sha256": {
+    "2022/eligible_features.csv": "41a22e71b65dff8d351232285ad990fb2f6e3b0cc2916b42f1442d6c95ffe6f8",
+    "2022/full_split_with_QC.csv": "b5153112bc851515f5e0a57f1eafa46aac82442984d644b0d1d89f39e760c033",
+    "2022/gene_expression.npz": "2498187fe37d6eda47cdfa8d7a7ab659768a2c9a28f4f431bec164d599092d36",
+    "2022/gene_quality.csv": "8702fe6ac90791aeb89d3f8e3b940a6d20469cffdd85b5946ffc26d34d1c12f1",
+    "2022/matched_features_2022_D1.npz": "217a43ddf34ae92cfb594ca61fb048cf7b476017b2b6a014040870d0238d0f5f",
+    "2022/matched_features_2022_D2.npz": "68560bf5bd92b640477c7c4afe52f1856f8096a62c1a3fd0df170467881c2ccd",
+    "2023/eligible_features.csv": "aba128bb845062a0fc7273ffcd0675abf95732a20ffa9ac06ab76c349054f4c6",
+    "2023/full_split_with_QC.csv": "996f1c600d27267a3a3b3c1a5ffd1fc9e26c84bb16b5592303123034e4fc25a3",
+    "2023/gene_expression.npz": "2498187fe37d6eda47cdfa8d7a7ab659768a2c9a28f4f431bec164d599092d36",
+    "2023/gene_quality.csv": "8702fe6ac90791aeb89d3f8e3b940a6d20469cffdd85b5946ffc26d34d1c12f1",
+    "2023/matched_features_2023_D1.npz": "520505ab7432837db19fbfb9e1e942a36d2d50986a5ccb955a9351094bf6a45d",
+    "2023/matched_features_2023_D2.npz": "f5ebf99d8947fe3dde76aec99431229234385bcbedfaca3efdf0178e62303ef8",
+    "v12/pad_shared.py": "e6b038c44c699eb04369eb66803fe3f8408b2b4fa9fadd89cd940ab9e0ccb2e3",
+    "v12/run_integrated.py": "16b0cf20405631f6bcae8c01378662a8b76ee9d4e748760aa28bb4632585038d",
+    "v12/vendor/atr_core.py": "e73a979dc1b976fc63ee1aa6d85ef0ea941b70ecdbae2bd1dc1afbccaea59422",
+    "v12/vendor/run_kernel.py": "2bcd8e0d9d7912939aabe12f36790146b875910de9a761e20ba0a042dfb0e030"
+  },
+  "type": "predictor-only preflight"
+}

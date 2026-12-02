@@ -1,0 +1,5 @@
+panel,orders,condition,without_metadata_auc,without_metadata_correct,with_metadata_auc,with_metadata_correct
+All orders,168,With expression,0.6750890832523485,18,0.8551992225461613,21
+All orders,168,Without expression,0.6550048590864918,16,0.6456106252024619,15
+Annotated orders,42,With expression,0.8888888888888888,18,1.0,21
+Annotated orders,42,Without expression,0.8208616780045351,16,0.782312925170068,15

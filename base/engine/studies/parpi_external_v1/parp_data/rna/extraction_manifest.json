@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "raw_screen_counts_opened": false,
+  "drug_target_values_read": 0,
+  "no_PCA_or_model_fit": true,
+  "source_sha256": "37e48c474d8b5dead4151f96ea8f5fe7bbe6beb10eeea48685b740c3f74490a2",
+  "source_md5": "a3dfaa94ea8724217f5ecb1e14a5f0c8",
+  "source_size": 374587922,
+  "hgnc_sha256": "46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651",
+  "guide_fasta_sha256": "fd121321ab2c2e5642d61e00c893cd9dcee8ccac1d8e4aa189bf30d7dd279f18",
+  "source_X_shape": [
+    11258,
+    8248
+  ],
+  "gene_expression_shape": [
+    503,
+    8248
+  ],
+  "target_constructs": 531,
+  "control_constructs": 514,
+  "control_cells_filtered": 75328.0,
+  "library_target_genes": 543,
+  "mapped_HGNC_genes": 542,
+  "RNA_available_genes": 503,
+  "primary_RNA_ge100_genes": 374,
+  "sensitivity_RNA_ge50_genes": 459,
+  "mapping_failures": [
+    {
+      "screen_symbol": "STRA13",
+      "mapping_type": "ambiguous_previous_symbol"
+    }
+  ],
+  "source_nonfinite_counts": {
+    "positive_inf": 358,
+    "negative_inf": 0,
+    "nan": 0,
+    "affected_rows": 105,
+    "affected_columns": 72
+  },
+  "aggregated_missing_entries": 358,
+  "exact_overlap_with_original_ATR": {
+    "genes": 103,
+    "X_all_values_identical_including_missingness": true,
+    "control_mean_identical": true,
+    "target_transcript_columns_identical": true,
+    "cell_counts_identical": true
+  },
+  "selection_rule": "Approved HGNC symbols or unique previous symbols; no ambiguous/alias-only substitution. RNA cells >=100 primary, >=50 optional input-quality sensitivity. Screen eligibility still requires separate T0 QC.",
+  "RNA_aggregation": "Original source normalized scale, all 8248 columns. Filtered-cell-weighted arithmetic mean in float64, store float32. Source nonfinite -> NaN, propagates to aggregate; no imputation or capping. Core-control mean supplied separately.",
+  "scope": "Full PARPi guide-library mapping; the former 103/78 ATR-overlap cohorts are secondary subsets only.",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "h5py": "3.16.0"
+  },
+  "outputs_sha256": {
+    "candidate_primary_genes.csv": "e8df465fc4d2d7467074a2d1d1bbee549b34e515b5e0428292572f5546b4af65",
+    "construct_quality.csv": "8451524487e1883578e9db9fdcd1161e6c387325e13170f9799066bd0784575e",
+    "control_quality.csv": "cacf8688921bc39294817c8458bfdf323382fd6df1c74932804521a9ad9b4127",
+    "gene_expression.npz": "2498187fe37d6eda47cdfa8d7a7ab659768a2c9a28f4f431bec164d599092d36",
+    "gene_mapping_coverage.csv": "e88c5bb60a3b756aeb67edbbc10ab58e3e262a6f35c7d6325d7a7d82c02c1eb6",
+    "gene_quality.csv": "8702fe6ac90791aeb89d3f8e3b940a6d20469cffdd85b5946ffc26d34d1c12f1",
+    "source_nonfinite_entries.csv": "cb0d8304e1abb1887fa753e89cac23d597e05a9760f09eb51117169915d01c55",
+    "transcript_metadata.csv": "a0c5416721a7ca833563212119eeae3f8159f1d3d70c19550767f0257391513e"
+  },
+  "code_sha256": "e7460946ba0dc05b7526e59a2d36f7d04deee777e5f9a38c01a154f9e3b34cf5"
+}

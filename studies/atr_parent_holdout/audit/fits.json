@@ -1,0 +1,14 @@
+{
+  "jobs": 72,
+  "grids": 5184,
+  "total_predictions": 249168,
+  "stages": 144,
+  "cold_genes_excluded_stages": 72,
+  "largest_kernel_to_basis_diff": 5.409894754393463e-12,
+  "largest_ridge_residual": 5.848087691124873e-16,
+  "hashes": {
+    "trainer": "9e00e69e63009d2bd0c97c96b6d9a1fc2fb69df250a4daa0cb0a75020088833b",
+    "core": "e73a979dc1b976fc63ee1aa6d85ef0ea941b70ecdbae2bd1dc1afbccaea59422",
+    "mapping": "b85bf10e14d042a381ae47f44260613c80d4344d91fefc68943916679cd4a3cf"
+  }
+}

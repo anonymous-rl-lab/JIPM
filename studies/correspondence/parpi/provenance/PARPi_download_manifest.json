@@ -1,0 +1,72 @@
+{
+  "study": "Simpson/Ling/Adamson PARPi",
+  "accession": "GSE284018",
+  "scope": "Original official counts and guide metadata; header inspection only; no model results calculated.",
+  "primary_batch": "2023",
+  "secondary_batch": "2022",
+  "sources": [
+    {
+      "file": "GSE284018_read_counts2023.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE284nnn/GSE284018/suppl/GSE284018_read_counts2023.txt.gz",
+      "bytes": 19979257,
+      "sha256": "8570b6678b6f04199e788addad6cd6a77de54d414bda4830c242b9cea39ceb28",
+      "http_content_length": "19979257",
+      "reused_local": false,
+      "columns": [
+        "FirstPosition",
+        "SecondPosition",
+        "T0.R1",
+        "T0.R2",
+        "DMSO.R1",
+        "DMSO.R2",
+        "NIRAP.R1",
+        "NIRAP.R2"
+      ]
+    },
+    {
+      "file": "GSE284018_read_counts2022.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE284nnn/GSE284018/suppl/GSE284018_read_counts2022.txt.gz",
+      "bytes": 21253755,
+      "sha256": "2b2b14f757adfb6f9a1fffe9850bbaf98696693922bd78f2fb37b9d3ed634842",
+      "http_content_length": "21253755",
+      "reused_local": false,
+      "columns": [
+        "FirstPosition",
+        "SecondPosition",
+        "T0.R1",
+        "T0.R2",
+        "DMSO.R1",
+        "DMSO.R2",
+        "NIRAP.R1",
+        "NIRAP.R2"
+      ]
+    },
+    {
+      "file": "GSE284018_sgRNA_reference_library.fasta.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE284nnn/GSE284018/suppl/GSE284018_sgRNA_reference_library.fasta.gz",
+      "bytes": 17165,
+      "sha256": "fd121321ab2c2e5642d61e00c893cd9dcee8ccac1d8e4aa189bf30d7dd279f18",
+      "http_content_length": "17165",
+      "reused_local": false,
+      "guide_entries": 1141,
+      "non_targeting_guide_examples": [
+        "non-targeting_00017",
+        "non-targeting_00056",
+        "non-targeting_00093",
+        "non-targeting_00100",
+        "non-targeting_00151",
+        "non-targeting_00252",
+        "non-targeting_00276",
+        "non-targeting_00329"
+      ]
+    },
+    {
+      "file": "GSE284018_family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE284nnn/GSE284018/soft/GSE284018_family.soft.gz",
+      "bytes": 6614,
+      "sha256": "68dc96288877cb28473c8fb2ee5e73ff3953bbc1ba6d2e13e71d27ed69ae8481",
+      "http_content_length": "6614",
+      "reused_local": false
+    }
+  ]
+}

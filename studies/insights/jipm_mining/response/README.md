@@ -1,0 +1,19 @@
+# Does parent alignment help beyond average errors shared across a gene's partners?
+
+For each held-out unordered-pair graph put one indicator at each of the two genes in every pair's row. The orthogonal projection P onto the columns of this incidence matrix captures every error pattern expressible as u(A)+u(B), including a constant intercept. Q=I−P retains deviations specific to which partners are combined on this graph. Every held-out model's squared error splits exactly into the squared norm of P(y−prediction) plus that of Q(y−prediction). The difference of sums of squares between the independently and synchronously symmetrized kernels therefore has the same decomposition. These are components of errors on measured combinations. The procedure does not fit study outcomes as inputs for a future prediction or assign biological causation.
+
+From the repository root:
+
+```bash
+python studies/correspondence/materialize.py all
+python studies/insights/jipm_mining/response/project_errors.py --atr-root studies/correspondence/atr --parpi-root studies/correspondence/parpi --out results
+python studies/insights/jipm_mining/response/reweight.py --atr-root studies/correspondence/atr --parpi-root studies/correspondence/parpi --out results
+```
+
+For ATR the projection and losses are computed separately on the complete set of 15,750 held-out predictions from each fivefold partition, and losses are averaged across the two partitions for each replicate direction. PARPi uses the sealed mean across the same three landmark fits used in the main experiment. The procedure uses exactly the same target and pair sets as the previous experiment.
+
+- `components.csv`: aggregate, gene-additive and residual MSE for both arms. Positive gain is independent minus synchronous squared error. The residual share is a fraction of the **overall MSE difference**. It is not a fraction of the total biological variation. The combination-null column is the squared residual of the observed outcome after projecting out all gene offsets. Any predictor that sums constant gene offsets has zero projection in the residual subspace; this gives a diagnostic reference there.
+- `leave_one_gene.csv`: excludes all pairs incident to each gene in turn, rebuilds the projector on the remaining graph, and rescores the unchanged models.
+- `gene_reweight.csv`: 2,000 paired multinomial gene-node reweightings with seed 20261130. Each edge receives the product of the multiplicities of its two parental genes. P is recalculated in the corresponding weighted inner product after each draw, exactly preserving the decomposition. Each positive central range is descriptive of these refitted evaluation geometries; it is not an independent-sample confidence interval. Removing vertices changes the balance of the two components and some relative component ranges need not include the initial unweighted point. Primary interpretation uses absolute component differences.
+
+Unweighted overall improvements and both ends of all six earlier relative gain sensitivity ranges were recovered to within 8.4e−13 percentage points. All decompositions pass symmetry/orthogonality and Pythagorean checks. Both components remain positive after every single-gene deletion in every panel/direction. The residual accounts for 39.34% and 40.51% of total improvement in ATR, 23.35% and 31.85% in PARPi 2022, and 35.82% and 37.63% in PARPi 2023. Of these six residual gains, both ATR gene-node ranges lie entirely above zero; all four PARPi ranges include zero. Gene-additive improvement ranges lie above zero in all six. The models are both nonlinear cross-modal product kernels; the *gene-additive* subspace here describes patterns common across partners, not the historical *source-additive* statistical learner. Biochemical epistasis and unseen-gene behavior are outside this score.

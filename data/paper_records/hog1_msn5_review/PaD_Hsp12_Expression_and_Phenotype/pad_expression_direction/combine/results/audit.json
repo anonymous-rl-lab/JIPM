@@ -1,0 +1,14 @@
+{
+  "protocol_sha256": "cfd4b6b5309ba1ec22532752014fab6029879d00c9dc0aae6566501835d5b810",
+  "n_pairs": 144,
+  "n_repeat_calls": 288,
+  "clear_by_task": {
+    "duration": 120,
+    "rate": 114
+  },
+  "input_sha256": {
+    "scores.csv": "04ad183312c8e79292934d8116094a601e6878f50b237ac673955a974d695534",
+    "readout_support.csv": "0844bf9a3fd72d8c67c42d4f42cd8053ac057c454865d65319d06b742e0134ea",
+    "truth.csv": "82a3b47a747a76295f4ca2318c146691efa9d03de1b480517e8a3f19b772b8ec"
+  }
+}

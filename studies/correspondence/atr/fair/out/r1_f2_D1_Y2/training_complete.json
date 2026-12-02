@@ -1,0 +1,51 @@
+{
+  "protocol_sha256": "62621c6973e0e0cd03111236c9337dce91904cbc933cde7c18fea1bae7a72ca0",
+  "inner_fit": {
+    "n_rows": 15750,
+    "n_fit": 10080,
+    "n_training_genes": 178,
+    "rep_input": 1,
+    "max_landmarks": 1536,
+    "fit_pair_hash": "e16b7be08d37e0c374d3e286c04beed06e8cc649770a6b357b3524a13b425bc6",
+    "PCA_variance_32": 0.6120274632348096,
+    "PCA_variance_64": 0.748862760742212,
+    "missing_RNA": 965162
+  },
+  "training_labels_sha256": "9d43c986f5f9310774f5b45682ae0f74c8883299a14f169c1083773fb9ef3fa5",
+  "source_sha256": "9e18cf18b02675f145fc51fdcbbd9e9f337219685a99216644d1228806aa9e07",
+  "atr_core_sha256": "e73a979dc1b976fc63ee1aa6d85ef0ea941b70ecdbae2bd1dc1afbccaea59422",
+  "split_sha256": "45b84af683ae72b42dccca05f8148631903f5277b97c9829b4a1988012a58914",
+  "outer_labels_loaded": false,
+  "inner_landmark_sha256": "7a97063ec2ea4a08d7724404c37a46296e7bb4374cb965e97fd6e9bf59e4affd",
+  "outer_fit": {
+    "n_rows": 15750,
+    "n_fit": 12600,
+    "n_training_genes": 178,
+    "rep_input": 1,
+    "max_landmarks": 1536,
+    "fit_pair_hash": "0e40ba318c391111c5718b302bdbd418e92115f49b402313dc9e58d7959693f7",
+    "PCA_variance_32": 0.6120274632348096,
+    "PCA_variance_64": 0.748862760742212,
+    "missing_RNA": 965162
+  },
+  "outer_landmark_sha256": "98294d2bdf67cdc45b2aaf2c666e7c7b0e0950f6952ad151c455ec097a14cb3b",
+  "outer_numerics": {
+    "sync": {
+      "norm": 0.7351272106170654,
+      "replay_error": 7.528200285378261e-12,
+      "solver_residual": 1.1880809430815291e-16,
+      "rank": 1536,
+      "kernel_min_eigenvalue": 2.0374535262467265e-05
+    },
+    "independent": {
+      "norm": 0.7212758660316467,
+      "replay_error": 7.2595263134189736e-12,
+      "solver_residual": 2.9594596755625933e-17,
+      "rank": 1536,
+      "kernel_min_eigenvalue": 1.388740967716088e-05
+    }
+  },
+  "runtime_seconds": 45.42997925400414,
+  "predictions_sha256": "76a36dc875a93e7113bab9bdc5309499bea28706e204b09af80c8eba67afcc0a",
+  "inner_grid_sha256": "76169ce4ee36d7105e64f5252c257d68de5de6558b95a047e6e8b394e35b4cc2"
+}

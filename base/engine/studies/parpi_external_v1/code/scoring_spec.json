@@ -1,0 +1,321 @@
+{
+  "status": "frozen_before_target_unblinding",
+  "created_at_utc": "2026-11-28T09:40:18.612734+00:00",
+  "test_target_files_absent_at_freeze": true,
+  "test_target_values_read": 0,
+  "protocol_sha256": "33410b29e2e5734a9c628279ff56eddb352bba81f50d061819ac16f9fc743a05",
+  "score_code_sha256": "f227d49ad50f1cbc7d36d11a8c5881e3ca17bd55722ef1822471b7864628720b",
+  "models": [
+    "PaD",
+    "strong_additive",
+    "ordinary_joint",
+    "PaD_ATR_locked",
+    "D_HGB",
+    "natural",
+    "calibrated_natural",
+    "EMF_b_raw_endpoint",
+    "EMF_b_natural_transport_residual",
+    "KEMF_b_raw_endpoint",
+    "KEMF_b_natural_transport_residual",
+    "NGMC_raw_endpoint",
+    "NGMC_natural_transport_residual",
+    "best_external"
+  ],
+  "batches": [
+    "2023",
+    "2022"
+  ],
+  "directions": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "groups": [
+    "primary_pair_test",
+    "strict_gene_test",
+    "bridge_secondary_only"
+  ],
+  "cohorts": [
+    "full_RNA100",
+    "matched_ATR78_secondary"
+  ],
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261130,
+  "matched_ATR78": {
+    "hgnc_ids": [
+      "HGNC:795",
+      "HGNC:952",
+      "HGNC:1058",
+      "HGNC:1100",
+      "HGNC:1101",
+      "HGNC:1579",
+      "HGNC:1722",
+      "HGNC:1725",
+      "HGNC:1771",
+      "HGNC:1925",
+      "HGNC:2000",
+      "HGNC:2769",
+      "HGNC:3583",
+      "HGNC:3585",
+      "HGNC:3942",
+      "HGNC:4610",
+      "HGNC:4647",
+      "HGNC:4739",
+      "HGNC:5309",
+      "HGNC:6400",
+      "HGNC:7230",
+      "HGNC:7329",
+      "HGNC:7652",
+      "HGNC:7692",
+      "HGNC:7693",
+      "HGNC:8140",
+      "HGNC:9173",
+      "HGNC:9302",
+      "HGNC:9642",
+      "HGNC:9806",
+      "HGNC:9807",
+      "HGNC:9816",
+      "HGNC:9823",
+      "HGNC:9827",
+      "HGNC:9850",
+      "HGNC:9887",
+      "HGNC:9970",
+      "HGNC:9972",
+      "HGNC:9973",
+      "HGNC:10071",
+      "HGNC:10289",
+      "HGNC:10894",
+      "HGNC:11999",
+      "HGNC:12470",
+      "HGNC:12613",
+      "HGNC:12829",
+      "HGNC:14410",
+      "HGNC:14458",
+      "HGNC:14957",
+      "HGNC:16085",
+      "HGNC:17008",
+      "HGNC:17364",
+      "HGNC:17854",
+      "HGNC:17928",
+      "HGNC:18278",
+      "HGNC:18435",
+      "HGNC:18646",
+      "HGNC:18752",
+      "HGNC:21055",
+      "HGNC:21225",
+      "HGNC:21484",
+      "HGNC:23170",
+      "HGNC:23207",
+      "HGNC:23357",
+      "HGNC:24644",
+      "HGNC:24648",
+      "HGNC:25223",
+      "HGNC:25522",
+      "HGNC:26144",
+      "HGNC:26166",
+      "HGNC:26318",
+      "HGNC:28773",
+      "HGNC:29650",
+      "HGNC:30563",
+      "HGNC:30764",
+      "HGNC:31412",
+      "HGNC:32068",
+      "HGNC:33499"
+    ],
+    "n_genes": 78,
+    "selection": "Intersection of original ATR gene_quality.csv RNA num_cells_filtered>=100 (primary_224) and full PARPi RNA num_cells_filtered>=100, before current T0 exclusions. Both pair endpoints must be members. No re-splitting or refitting.",
+    "role": "Prespecified secondary overlap subset only; full_RNA100 remains the primary cohort.",
+    "old_ATR_quality_source": "/workspace/scratch/af8492303559/pad_v40_work/PaD_Paper_v40/Reproducibility/ATR_v3/data/gene_quality.csv",
+    "old_ATR_quality_sha256": "21bf845be75cc74ac25addf450a54b245782319cd536089f03f78f7d131cbe82",
+    "old_ATR_RNA_available_genes": 295,
+    "old_ATR_RNA_ge100_genes": 224,
+    "PARPi_RNA_ge100_genes": 374,
+    "symbols": {
+      "HGNC:795": "ATM",
+      "HGNC:952": "BARD1",
+      "HGNC:1058": "BLM",
+      "HGNC:1100": "BRCA1",
+      "HGNC:1101": "BRCA2",
+      "HGNC:1579": "CCNB1",
+      "HGNC:1722": "CDK1",
+      "HGNC:1725": "CDC25A",
+      "HGNC:1771": "CDK2",
+      "HGNC:1925": "CHEK1",
+      "HGNC:2000": "CKS2",
+      "HGNC:2769": "DENR",
+      "HGNC:3583": "FANCB",
+      "HGNC:3585": "FANCD2",
+      "HGNC:3942": "MTOR",
+      "HGNC:4610": "GRSF1",
+      "HGNC:4647": "GTF2A2",
+      "HGNC:4739": "H2AX",
+      "HGNC:5309": "HUS1",
+      "HGNC:6400": "KPNB1",
+      "HGNC:7230": "MRE11",
+      "HGNC:7329": "MSH6",
+      "HGNC:7652": "NBN",
+      "HGNC:7692": "NDUFA8",
+      "HGNC:7693": "NDUFA9",
+      "HGNC:8140": "OPA1",
+      "HGNC:9173": "POLA1",
+      "HGNC:9302": "PPP2R1A",
+      "HGNC:9642": "PTPN1",
+      "HGNC:9806": "RAD1",
+      "HGNC:9807": "RAD17",
+      "HGNC:9816": "RAD50",
+      "HGNC:9823": "RAD51D",
+      "HGNC:9827": "RAD9A",
+      "HGNC:9850": "RANBP3",
+      "HGNC:9887": "RBBP4",
+      "HGNC:9970": "RFC2",
+      "HGNC:9972": "RFC4",
+      "HGNC:9973": "RFC5",
+      "HGNC:10071": "RNF8",
+      "HGNC:10289": "RPA1",
+      "HGNC:10894": "PRMT5",
+      "HGNC:11999": "TP53BP1",
+      "HGNC:12470": "UBA3",
+      "HGNC:12613": "USP15",
+      "HGNC:12829": "XRCC2",
+      "HGNC:14410": "DHX36",
+      "HGNC:14458": "GAB2",
+      "HGNC:14957": "PUM1",
+      "HGNC:16085": "SFXN1",
+      "HGNC:17008": "TOPBP1",
+      "HGNC:17364": "DBF4",
+      "HGNC:17854": "UPF2",
+      "HGNC:17928": "PSMC3IP",
+      "HGNC:18278": "RAD18",
+      "HGNC:18435": "CHTF18",
+      "HGNC:18646": "HSD17B12",
+      "HGNC:18752": "MAPKAP1",
+      "HGNC:21055": "MTHFD1L",
+      "HGNC:21225": "CBLL1",
+      "HGNC:21484": "MCM9",
+      "HGNC:23170": "WDHD1",
+      "HGNC:23207": "RIF1",
+      "HGNC:23357": "MCTS1",
+      "HGNC:24644": "SMG5",
+      "HGNC:24648": "ETAA1",
+      "HGNC:25223": "COQ2",
+      "HGNC:25522": "WRAP53",
+      "HGNC:26144": "PALB2",
+      "HGNC:26166": "ZNF574",
+      "HGNC:26318": "SHLD1",
+      "HGNC:28773": "SHLD2",
+      "HGNC:29650": "PKMYT1",
+      "HGNC:30563": "PARS2",
+      "HGNC:30764": "TRAIP",
+      "HGNC:31412": "SWI5",
+      "HGNC:32068": "MICOS10",
+      "HGNC:33499": "ATRIP"
+    }
+  },
+  "expected_input_only_coverage": {
+    "2023": {
+      "full_RNA100": {
+        "primary_pair_test": {
+          "n_pairs": 6258,
+          "n_gene_nodes": 291
+        },
+        "strict_gene_test": {
+          "n_pairs": 2631,
+          "n_gene_nodes": 75
+        },
+        "bridge_secondary_only": {
+          "n_pairs": 21102,
+          "n_gene_nodes": 366
+        }
+      },
+      "matched_ATR78_secondary": {
+        "primary_pair_test": {
+          "n_pairs": 248,
+          "n_gene_nodes": 59
+        },
+        "strict_gene_test": {
+          "n_pairs": 136,
+          "n_gene_nodes": 17
+        },
+        "bridge_secondary_only": {
+          "n_pairs": 989,
+          "n_gene_nodes": 76
+        }
+      }
+    },
+    "2022": {
+      "full_RNA100": {
+        "primary_pair_test": {
+          "n_pairs": 6486,
+          "n_gene_nodes": 296
+        },
+        "strict_gene_test": {
+          "n_pairs": 2748,
+          "n_gene_nodes": 75
+        },
+        "bridge_secondary_only": {
+          "n_pairs": 21996,
+          "n_gene_nodes": 371
+        }
+      },
+      "matched_ATR78_secondary": {
+        "primary_pair_test": {
+          "n_pairs": 262,
+          "n_gene_nodes": 60
+        },
+        "strict_gene_test": {
+          "n_pairs": 136,
+          "n_gene_nodes": 17
+        },
+        "bridge_secondary_only": {
+          "n_pairs": 1019,
+          "n_gene_nodes": 77
+        }
+      }
+    }
+  },
+  "current_input_sha256": {
+    "parp_data/rna/gene_quality.csv": "8702fe6ac90791aeb89d3f8e3b940a6d20469cffdd85b5946ffc26d34d1c12f1",
+    "parp_data/rna/extraction_manifest.json": "f2396b8a69ca1b7daafdf9f03e4e3a7d560ab90aa6eaa8bbf8c59717c5c33d9e",
+    "parp_data/rna/candidate_primary_genes.csv": "e8df465fc4d2d7467074a2d1d1bbee549b34e515b5e0428292572f5546b4af65",
+    "parp_data/2023/data/eligible_features.csv": "aba128bb845062a0fc7273ffcd0675abf95732a20ffa9ac06ab76c349054f4c6",
+    "parp_data/2022/data/eligible_features.csv": "41a22e71b65dff8d351232285ad990fb2f6e3b0cc2916b42f1442d6c95ffe6f8"
+  },
+  "prediction_file_discovery": "Only long-schema prediction CSVs listed by the final predictions_frozen.json; directory prefixes are not model selectors.",
+  "primary_analysis": "2023/full_RNA100/primary_pair_test; report each direction plus within-pair mean of both squared losses.",
+  "metrics": {
+    "per_direction": [
+      "MSE",
+      "MAE",
+      "Pearson",
+      "Spearman"
+    ],
+    "mean_directions": [
+      "per-pair average MSE",
+      "per-pair average MAE"
+    ],
+    "correlations": "Per direction only; Spearman uses average ranks for ties. Nonfinite/constant/fewer-than-two correlation inputs produce NA with a reason, never invented values."
+  },
+  "comparisons": "PaD versus each of all 13 other frozen model names for each direction and the within-pair average; best_external remains selected on development only.",
+  "improvement_definition": {
+    "absolute": "comparator_MSE - PaD_MSE",
+    "relative_percent": "100 * (comparator_MSE - PaD_MSE) / comparator_MSE",
+    "positive_means": "PaD has lower MSE"
+  },
+  "bootstrap": {
+    "nodes": "Actual observed endpoint gene set within each batch/group/cohort; N nodes resampled N times with replacement.",
+    "edge_weight": "multiplicity_i * multiplicity_j; divide by sum of weights on observed pairs.",
+    "pairing": "All 14 models and both directions share exactly the same weights within a scope. Average direction losses per pair first for the combined endpoint.",
+    "seed_policy": "Reset fixed seed 20261130 for each batch/group/cohort; no cross-group or cross-batch comparison interval.",
+    "valid_draws": 2000,
+    "zero_weight_draws": "Discard and regenerate to obtain 2000 valid draws, and explicitly report attempts/discards.",
+    "interval": "Unadjusted 95% percentile interval, numpy quantile method=linear; all predetermined contrasts reported.",
+    "zero_relative_denominator": "Relative point estimate NA when comparator MSE is zero. Relative CI NA if any retained bootstrap draw has zero comparator MSE; no undefined relative draws silently removed.",
+    "scope": "Conditional on the frozen fitted predictors and observed cohort; paired gene-node percentile interval. It excludes model-selection, refitting, source-study, and cross-laboratory uncertainty."
+  },
+  "offline_rescore": "Separate release-integrity path with original seal, exact prediction/target bytes and unblinding provenance; does not claim to rerun or pass the original full-data gate."
+}

@@ -1,0 +1,275 @@
+{
+  "NGMC_policy": "Reuse all original NGMC grid records, selected inner development predictions and final coefficient/diagnostic files unchanged; no new NGMC fitting",
+  "configurations_per_job": {
+    "EMF_or_KEMF_reoptimized": 48,
+    "NGMC_reused": 16,
+    "total_original_candidates": 64
+  },
+  "continuation": {
+    "ftol": 1e-13,
+    "gtol": 1e-07,
+    "maxcor": 10,
+    "maxiter": 5000,
+    "maxls": 50,
+    "optimizer": "scipy L-BFGS-B",
+    "preconditioner": "equivalent Cholesky whitening; no objective change"
+  },
+  "created_utc": "2026-11-28T09:39:28.236792+00:00",
+  "diagnostics": [
+    "same-mask warm-start provenance",
+    "initial/final objective and decrease",
+    "last signed and relative objective delta",
+    "last 20 objective/whitened-gradient observations",
+    "full numerical-trace SHA256",
+    "canonical gradient infinity norm",
+    "whitened gradient infinity norm",
+    "solver stop message and iterations"
+  ],
+  "grid_per_rerun_model_form": {
+    "effective_lambda": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "forms": [
+      "raw_endpoint",
+      "natural_transport_residual"
+    ],
+    "rank": [
+      8,
+      32,
+      64
+    ],
+    "small_N_policy": "clip ranks to N-1 and deduplicate"
+  },
+  "implementation_sha256": {
+    "code/atr_core.py": "e73a979dc1b976fc63ee1aa6d85ef0ea941b70ecdbae2bd1dc1afbccaea59422",
+    "external_convergence/__init__.py": "1116b2f915ae0e420df211b815ad2a07557ea0112b03ddce532b42e643e1780d",
+    "external_convergence/emf_whitened.py": "5fcd3bcd95563c0bc93eadbe1bd0dcabd0d0fe5a78ce9c1aad358d438e041f71",
+    "external_convergence/validate.py": "d1fa0e6ccec2f5555a47498b01267e03e93e7013336446f2568c9185201552ab",
+    "external_models/__init__.py": "9ef88aa7a93147fb977ff39e6bdeca9e81bd04f4c1d8e82e04f731b712be70df",
+    "external_models/_ngmc_upstream.py": "82688c892de3b82620ce601d33a5f9eb3db9276251011c9ddd59e01259420b7d",
+    "external_models/emf_numpy.py": "4d8f122107591881afc6c112cd1c69d67bba660cabeb77ed0598d6afcbb5ab89",
+    "external_models/ngmc_adapter.py": "bacc90e8bfad315f214744b6944c2d754d8c77c0892b9f24d89396a59192b171",
+    "external_models/result.py": "63615dd5a6a79b1d2a4d6a1fc1ea8d4aa5bfc637f4b5bb321ebb9232a4cdcd85",
+    "external_models/validate_cpu.py": "c002cc58c84f1947390e3c30606d77f9c6b2f0bd84e6c7addce64d98c74b8a31",
+    "run_external.py": "1ce0f300745932fcd1a5a21762ab5134134345c2e82009bc1089584981f6c23d",
+    "run_external_converged.py": "3df770e97149e5f4cce7859f362a5208ce6af5aec69fc71b82d98ef1948f7996"
+  },
+  "models_rerun": [
+    "EMF_b",
+    "KEMF_b"
+  ],
+  "name": "PaD PARPi numerical optimization amendment 01",
+  "new_results": "results/external_converged_{year}_D{rep}_Y{target}; these four complete jobs are used by the prediction-freeze gate",
+  "no_test_access_assertion": true,
+  "numerical_eligibility": {
+    "canonical_and_whitened_gradients_separately_recorded": true,
+    "either_whitened_gradient_inf_le": 1e-07,
+    "final_objective_not_worse_than_warm_start": true,
+    "finite": true,
+    "ftol_not_called_gtol": true,
+    "optimizer_success_required": true,
+    "or_last_relative_objective_delta_le": 1.01e-13
+  },
+  "observed_training_diagnostics": [
+    {
+      "final_objective": 14993.993498563554,
+      "gradient_inf_norm_canonical": 0.030943174453007316,
+      "initial_objective": 39867.66063693314,
+      "iterations": 156,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "model": "EMF_b_natural_transport_residual",
+      "run": "external_2022_D1_Y2",
+      "success": true
+    },
+    {
+      "final_objective": 1085.0125084000235,
+      "gradient_inf_norm_canonical": 0.005425711155446378,
+      "initial_objective": 38166.009651377826,
+      "iterations": 289,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "model": "EMF_b_raw_endpoint",
+      "run": "external_2022_D1_Y2",
+      "success": true
+    },
+    {
+      "final_objective": 15261.192459148238,
+      "gradient_inf_norm_canonical": 4.077047022099126,
+      "initial_objective": 124336.81483453774,
+      "iterations": 600,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "model": "KEMF_b_natural_transport_residual",
+      "run": "external_2022_D1_Y2",
+      "success": false
+    },
+    {
+      "final_objective": 1108.671507409233,
+      "gradient_inf_norm_canonical": 0.25065922771355564,
+      "initial_objective": 46612.925071138285,
+      "iterations": 600,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "model": "KEMF_b_raw_endpoint",
+      "run": "external_2022_D1_Y2",
+      "success": false
+    },
+    {
+      "final_objective": 14583.605067557715,
+      "gradient_inf_norm_canonical": 0.00802074796172203,
+      "initial_objective": 39866.819989180985,
+      "iterations": 174,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "model": "EMF_b_natural_transport_residual",
+      "run": "external_2022_D2_Y1",
+      "success": true
+    },
+    {
+      "final_objective": 1080.9134800662775,
+      "gradient_inf_norm_canonical": 0.0016195271579821091,
+      "initial_objective": 38170.67588974825,
+      "iterations": 218,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "model": "EMF_b_raw_endpoint",
+      "run": "external_2022_D2_Y1",
+      "success": true
+    },
+    {
+      "final_objective": 14821.832444489737,
+      "gradient_inf_norm_canonical": 0.5913246838573178,
+      "initial_objective": 124998.7587682732,
+      "iterations": 600,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "model": "KEMF_b_natural_transport_residual",
+      "run": "external_2022_D2_Y1",
+      "success": false
+    },
+    {
+      "final_objective": 1100.6994862973972,
+      "gradient_inf_norm_canonical": 0.011347031894968128,
+      "initial_objective": 46683.86976765747,
+      "iterations": 519,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "model": "KEMF_b_raw_endpoint",
+      "run": "external_2022_D2_Y1",
+      "success": true
+    },
+    {
+      "final_objective": 13934.79797626566,
+      "gradient_inf_norm_canonical": 0.02916147278519632,
+      "initial_objective": 38405.08487914466,
+      "iterations": 175,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "model": "EMF_b_natural_transport_residual",
+      "run": "external_2023_D1_Y2",
+      "success": true
+    },
+    {
+      "final_objective": 1136.2565516316401,
+      "gradient_inf_norm_canonical": 0.0010844843248344685,
+      "initial_objective": 36711.75620650031,
+      "iterations": 224,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "model": "EMF_b_raw_endpoint",
+      "run": "external_2023_D1_Y2",
+      "success": true
+    },
+    {
+      "final_objective": 14086.005529441903,
+      "gradient_inf_norm_canonical": 2.408546208391949,
+      "initial_objective": 123921.85766052178,
+      "iterations": 600,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "model": "KEMF_b_natural_transport_residual",
+      "run": "external_2023_D1_Y2",
+      "success": false
+    },
+    {
+      "final_objective": 1159.3377401823097,
+      "gradient_inf_norm_canonical": 0.010646993469897783,
+      "initial_objective": 45263.43348463802,
+      "iterations": 600,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "model": "KEMF_b_raw_endpoint",
+      "run": "external_2023_D1_Y2",
+      "success": false
+    },
+    {
+      "final_objective": 13999.62125091393,
+      "gradient_inf_norm_canonical": 0.0038107622176877243,
+      "initial_objective": 38452.50198675361,
+      "iterations": 146,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "model": "EMF_b_natural_transport_residual",
+      "run": "external_2023_D2_Y1",
+      "success": true
+    },
+    {
+      "final_objective": 1116.8702960066928,
+      "gradient_inf_norm_canonical": 0.004926258264798089,
+      "initial_objective": 36718.345066099035,
+      "iterations": 226,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "model": "EMF_b_raw_endpoint",
+      "run": "external_2023_D2_Y1",
+      "success": true
+    },
+    {
+      "final_objective": 14097.084598271158,
+      "gradient_inf_norm_canonical": 0.9310394657735712,
+      "initial_objective": 123927.64438916593,
+      "iterations": 600,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "model": "KEMF_b_natural_transport_residual",
+      "run": "external_2023_D2_Y1",
+      "success": false
+    },
+    {
+      "final_objective": 1136.9347799508896,
+      "gradient_inf_norm_canonical": 0.00748152587694245,
+      "initial_objective": 45265.859306340266,
+      "iterations": 600,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "model": "KEMF_b_raw_endpoint",
+      "run": "external_2023_D2_Y1",
+      "success": false
+    }
+  ],
+  "old_results": "Preserve results/external_{2023,2022}_D{1,2}_Y{2,1} as numerical history; never choose old versus new by test scores",
+  "original_run_completion_sha256": {
+    "results/external_2022_D1_Y2/completion.json": "792b18ff52dbb968f9ed5321ed18ed29d3dc12195ed1a48a1116d2b44fc9238e",
+    "results/external_2022_D2_Y1/completion.json": "844e53b428e904ae99670318b03e049d220fdf7f8694ec53c3dd4e8e2460e9fe",
+    "results/external_2023_D1_Y2/completion.json": "f3345890f1178877d0309342123fefc1db9edc9c01cb82cfb825931a82cbc632",
+    "results/external_2023_D2_Y1/completion.json": "cf757e855cec8b243e40835a6f2263e576f359d6206d7f53a16b1bdb010f7025"
+  },
+  "parent_protocol_sha256": "33410b29e2e5734a9c628279ff56eddb352bba81f50d061819ac16f9fc743a05",
+  "reason": "Selected KEMF models reached the fixed 600-iteration refit cap with remaining canonical gradients; strengthen numerical optimization before external baseline comparison",
+  "refit": "Rebuild preprocessing on train+development; run the same numerical scheme on train+development; freeze predictions before any held-out target extraction",
+  "reuse_integrity_gate": "Verify every original output against its completion outputs_sha256; bind each original completion digest in this amendment before any NGMC artifact reuse",
+  "scope": "Numerical solver only; original model classes, objective coefficients, source inputs, masks, groups, normalization, original grids and seed remain fixed",
+  "seed": 20261128,
+  "selection": "Original per-family/per-form development MSE selection and canonical JSON tie rule; all original trial configurations and failures retained; best_external only development-selected",
+  "status": "Prepared for parent seal before any amended real-data fitting; no held-out targets extracted or scored",
+  "validation_report": {
+    "all_checks_passed": true,
+    "path": "external_convergence/validation_report.json",
+    "sha256": "bbe1d6baca3bab8c170b5d2bb32846c2e551a1cd676248f9aa3ba1799f69c802"
+  },
+  "warm_start": {
+    "final_maxiter": 600,
+    "ftol": 1e-09,
+    "gtol": 1e-06,
+    "inner_maxiter": 300,
+    "method": "Recompute the original solver freshly on the exact current fitting mask; initialize whitened continuation from those F/H/bias coefficients",
+    "no_inner_warmstart_from_old_final_model": true
+  },
+  "whitening": {
+    "chain_gradient": "gradient_U=gradient_F L",
+    "column_factor": "same if a column kernel exists; actual experiment uses identity column kernel",
+    "factorization": "K=L L.T",
+    "forward": "F=U L.T",
+    "initial_prediction_and_objective": "must equal same-mask warm start before continuation",
+    "inverse": "U=solve(L,F.T).T",
+    "penalty": "trace(F K^-1 F.T)=||U||_F^2"
+  }
+}

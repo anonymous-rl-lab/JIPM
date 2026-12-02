@@ -1,0 +1,36 @@
+[
+  {
+    "historical_path": "verification/verification_results.json",
+    "repository_path": "paper/data/si_plot_inputs/verification_results.json",
+    "sha256": "3809afe043acac3e83b2e709ac38477d3de06f40b18a7dfa8731cb6d83257b37"
+  },
+  {
+    "historical_path": "evidence/observed_P_sign_background_cells.csv",
+    "repository_path": "paper/data/si_plot_inputs/observed_P_sign_background_cells.csv",
+    "sha256": "83f177eca1a783972465cb9fb050805076a5129f19dd99c4e91cdfe2293bc1e1"
+  },
+  {
+    "historical_path": "evidence/executed/formal_summary.csv",
+    "repository_path": "base/engine/assets/base_source_data.tar.xz",
+    "sha256": "cc3c659aa4b4fbca46875cda9907f1bba65e49c771f66d78331537a005ab2450",
+    "tar_member": "reference/mechanism/formal_summary.csv"
+  },
+  {
+    "historical_path": "evidence/executed/background/paired_changes.csv",
+    "repository_path": "base/engine/assets/base_source_data.tar.xz",
+    "sha256": "7ac73c0df971484957aec5211e4e8a20ab8043cf09723c66b0876becb1095611",
+    "tar_member": "reference/background/paired_changes.csv"
+  },
+  {
+    "historical_path": "evidence/external/costanzo/results/method_summary.csv",
+    "repository_path": "base/engine/assets/base_source_data.tar.xz",
+    "sha256": "7f2e548d15b4158adc6aeded127a24d661c5eaf646ef78710f81c39a321655cc",
+    "tar_member": "reference/costanzo/method_summary.csv"
+  },
+  {
+    "historical_path": "evidence/external/jonikas/results/method_summary.csv",
+    "repository_path": "base/engine/assets/base_source_data.tar.xz",
+    "sha256": "ba506f55023ee407a0ccacd0a34647e7ce94323f9e4dd2dd5f612b303ebea76a",
+    "tar_member": "reference/jonikas/method_summary.csv"
+  }
+]

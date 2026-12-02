@@ -1,0 +1,37 @@
+{
+  "base_files": {
+    "tools/exact_csv_codec.py": "45d113d8123c84bad0048b94088be5aabdb3a5f87798dab775fe391d28f2006d",
+    "engine/studies/parpi_external_v1/code/compact_evidence_v2.py": "2e80281ec7667bc4b9e25fb6c91ea054954d9e868ab4cfdd87a90b64135669ed",
+    "engine/studies/parpi_external_v1/code/score_frozen.py": "f227d49ad50f1cbc7d36d11a8c5881e3ca17bd55722ef1822471b7864628720b",
+    "engine/studies/parpi_optimization_v2/runtime_records.tar.xz": "a8507b0e663566509b74a3514f39dd16e47d22c8640df9bdf9684948fe9a0b49",
+    "references/PARPi_v2/protocol/algorithm_freeze.json": "25c32b6768f02d016de1e4682c7559a1f64883cda65cab1467466a78d3fdefbb",
+    "evidence/parpi_scores.padc": "0f0c73e9a63970881dcb1fba2b0e6169c8cdf16fa0ac2b2d86534f923f90a104",
+    "evidence/lineage.json": "bdbdf6716ba7c7bff084d97636861e48e545f6b8ef9685b978c91df33a48a44c",
+    "studies/within_gene_rho/pairs.csv.gz": "aa5afb55bfb63b949f57a14220d764a7b3aa0130a96450fc415283c512a4333f"
+  },
+  "outputs": {
+    "partners/anchor_reweighting.json": "146fedde53cb1c45813287bb6c4b3f5d5d38373dce18544bed29664082edf245",
+    "partners/changed_nominations.csv": "ced56be34eeac18a7ebe64489f94bb05b30c86b5d6317681c26dddb31e61c6d8",
+    "partners/comparison_ledger.csv.gz": "caa61774f622195d751f17053671cd422dd35c9f8791bc68f89f3f3349aaed49",
+    "partners/new_and_lost_hits.csv": "e09afd09e9c8cc4831cd48a5f07d1c8cc4520c093824b5fc07e51ad14c651248",
+    "partners/primary_rates.csv": "6eb5c866b4da35862816be82339d4000b6fa19d52058894075a3570cbe804bf3",
+    "partners/reproduction.json": "4ac652546234dcbea70647bdfbc08da48d1d1f08f1c2f1416312f974674e33e2",
+    "partners/scored_ledger.csv.gz": "65616af001d3ae6a3d3609facb75e9d39b3e303c08148d719981281c93c6d321",
+    "partners/seal.json": "41e8d451ab5661cbea6b8d0588679b3dd1d98ec7f5322c5e2267e46b551f5158",
+    "partners/sealed_nominations.csv.gz": "0f4e33f6091e379e499aa88768f17e7fb584d8db51ff2275e973e4bdee24c864",
+    "partners/task_counts.csv": "9a2f7e77143ec18625ca24303ceb82bf8ed0cf421d0dcc3c49c6ade293b72287",
+    "parpi/bootstrap_checks.csv": "2a38be56450864cc1e9f73e0ba741de0f51b9716069bad331608633fdf9933f1",
+    "parpi/coefficients.csv": "e72c60e715f654e491e09146a8cc1ee8dc2907a7cfcd1d3023312da64da6a4ae",
+    "parpi/extreme_pairs.csv": "e6e7a1c9c021eb9d51771af851580b64a3c94d84b6211b0a542d7cda8b373be4",
+    "parpi/metrics.csv": "25f7ab1b60e0d01e0725898c1a6d0537c994932eaf75149b35c3bd73c73c1699",
+    "parpi/pairs_evaluated.csv.gz": "d869a7b2924e815ae14c7382d120bc9ba840d14d2e87286650eef8eeb52dc50e",
+    "parpi/prediction_seal.json": "7c5fa6cd797162cbe04b35246c5ac063c7e2940f4d3e14c1f6e2506e0e553ec9",
+    "parpi/predictions.csv.gz": "ed5e2f8199b78785c4fb8a21f86bc939ff3ef2c42a233b211285095f3f2945b4",
+    "parpi/resplit_replay.csv": "3e070e4893fbaf5d90e697c32aa71ad68cf4d9e1128ec16de43822237c56da88",
+    "parpi/score_audit.json": "fb1f1eca507747563837727720b7ea5daf147e93ed01e8659f91e2aea3f4f0cd",
+    "parpi/three_seed_replay.csv": "69026f94bb54726de979ac7a9535144f98e8d8ae54449f6564d180fa9969c2ba",
+    "parpi/v42_all_10_warm_contrasts.csv": "ad25c83d32c38bb4dd03e694ba9b3b037b1643e4692cebf104cce95558ca882d",
+    "parpi/v42_all_11_original_models.csv": "f65c59b2b8e4e631017f25973ed53dbb0e9f91621679d52be6ec31c0eb122bc6",
+    "partners/v42_partner_verification.json": "346b35f8cd617e05c4b51a57b8994cfd974155bfe7020a33ceed544d10adfd7e"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "protocol_sha256": "92ffc49bf9bd9ae4fc3961469001c0047dbc795eebd4bd0ddcb38ba587fb6909",
+  "raw_four_gene_fits": 9206,
+  "raw_four_gene_rows": 18862,
+  "outer_scores_sha256": "f5a86d14090c045eb4bda46a4f1c3a5c3dfbf17eda34bf85ebadfae37abb5fb8",
+  "four_gene_score_source_sha256": "3a88dcc6c8b4f5b6e96a0deab4a6e77734b8847130221c9c3c034cb26f729936",
+  "historic_reference_max_error": 9.8879238130678e-17,
+  "beta_zero": 144,
+  "beta_distribution": {
+    "0.0": 144
+  },
+  "range_inner_pairs": [
+    118,
+    141
+  ],
+  "range_fit_rows": [
+    381,
+    454
+  ],
+  "max_swap_error": 0.0,
+  "max_abs_empirical_crossmoment": 1.2378986724570496e-15,
+  "all": {
+    "n": 144,
+    "baseline": 99,
+    "candidate": 99,
+    "retained": 99,
+    "fixed": 0,
+    "lost": 0
+  },
+  "switch": {
+    "n": 42,
+    "baseline": 5,
+    "candidate": 5,
+    "retained": 5,
+    "fixed": 0,
+    "lost": 0
+  },
+  "stable": {
+    "n": 102,
+    "baseline": 94,
+    "candidate": 94,
+    "retained": 94,
+    "fixed": 0,
+    "lost": 0
+  }
+}

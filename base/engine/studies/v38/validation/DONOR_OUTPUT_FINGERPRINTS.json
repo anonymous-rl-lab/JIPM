@@ -1,0 +1,47 @@
+{
+  "format": "pad-original-donor-csv-bytes-v1",
+  "files": [
+    {
+      "file": "all_ordered_reference_scores.csv",
+      "sha256": "0bdf1e0d2f19a6713c6d65e7c2b05d4348531bbeb6f85b4d8b670480c74090cf",
+      "bytes": 708369,
+      "match": true
+    },
+    {
+      "file": "all_sign_change_events.csv",
+      "sha256": "275e29ff25945ebf07d88a8692c98bb915f1ede41220e75061108b1937df6e24",
+      "bytes": 32067,
+      "match": true
+    },
+    {
+      "file": "donor_selections.csv",
+      "sha256": "0705911d203fbe5ae3b1bf97347e7a09b5f0134c5140d8a3795c085f16cb8e10",
+      "bytes": 148170,
+      "match": true
+    },
+    {
+      "file": "frozen_fold_scales.csv",
+      "sha256": "adf5589ca203480ada3b5d5a9f933d96d5e411650323f135b197eeca5d0441cc",
+      "bytes": 23280,
+      "match": true
+    },
+    {
+      "file": "known21_reference_scores.csv",
+      "sha256": "ba1853da91da7370966bf332a39816bf8b1ed866d412e07ea2afb2078385ec51",
+      "bytes": 87009,
+      "match": true
+    },
+    {
+      "file": "observed15_reference_scores.csv",
+      "sha256": "56c9ca82fb3d0e6e635409e339724fe5292ab1df17b1c03f47a6a4798af2ad98",
+      "bytes": 62504,
+      "match": true
+    },
+    {
+      "file": "summary_counts.csv",
+      "sha256": "f360c5121f0bb141ec09f703dc2e53e9ee71a077cbab03d7d56dc24417079b07",
+      "bytes": 2324,
+      "match": true
+    }
+  ]
+}

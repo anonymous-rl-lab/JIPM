@@ -1,0 +1,51 @@
+{
+  "protocol_sha256": "62621c6973e0e0cd03111236c9337dce91904cbc933cde7c18fea1bae7a72ca0",
+  "inner_fit": {
+    "n_rows": 15750,
+    "n_fit": 10080,
+    "n_training_genes": 178,
+    "rep_input": 1,
+    "max_landmarks": 1536,
+    "fit_pair_hash": "f91af08ef8a48d4b2f5cd191fdf91163435916783ee72c4ffe82f702276afce1",
+    "PCA_variance_32": 0.6120274632348096,
+    "PCA_variance_64": 0.748862760742212,
+    "missing_RNA": 965162
+  },
+  "training_labels_sha256": "3425f7d4042f9d5c9d2c32e304320dd51baf25d90cb80b96b5975522ed0b8865",
+  "source_sha256": "9e18cf18b02675f145fc51fdcbbd9e9f337219685a99216644d1228806aa9e07",
+  "atr_core_sha256": "e73a979dc1b976fc63ee1aa6d85ef0ea941b70ecdbae2bd1dc1afbccaea59422",
+  "split_sha256": "48398b3df563c36442834d97fe92e6a06452ce4311c894734dec7a1729a1815b",
+  "outer_labels_loaded": false,
+  "inner_landmark_sha256": "56aaa4c04d1cfb36cb7170c31e22727d48b380b0b5e4acf2d22bf76c2f916514",
+  "outer_fit": {
+    "n_rows": 15750,
+    "n_fit": 12600,
+    "n_training_genes": 178,
+    "rep_input": 1,
+    "max_landmarks": 1536,
+    "fit_pair_hash": "7dae5f9dcf19b14eaa900666afe05dd40f85a3f96a6c16bb5183c026cd778276",
+    "PCA_variance_32": 0.6120274632348096,
+    "PCA_variance_64": 0.748862760742212,
+    "missing_RNA": 965162
+  },
+  "outer_landmark_sha256": "dc65114a31b9f7e0f56856cf13012ba1335f47fd38c50236bde40fb5b213b003",
+  "outer_numerics": {
+    "sync": {
+      "norm": 0.7321866750717163,
+      "replay_error": 1.0440537323574972e-11,
+      "solver_residual": 1.6740688595678312e-16,
+      "rank": 1536,
+      "kernel_min_eigenvalue": 1.6478956599941055e-05
+    },
+    "independent": {
+      "norm": 0.7170740962028503,
+      "replay_error": 1.0378364834195963e-11,
+      "solver_residual": 2.8597766089100616e-16,
+      "rank": 1536,
+      "kernel_min_eigenvalue": 1.1670578101786312e-05
+    }
+  },
+  "runtime_seconds": 47.32955485900311,
+  "predictions_sha256": "3f41c36e0f43c79584e23a50abfb04e7044af46a760f21e3887c9c964e0e53bb",
+  "inner_grid_sha256": "60cef59fb62d4a7e44688d905b68b8c57dc2251b876a4def8beb309c735708d9"
+}

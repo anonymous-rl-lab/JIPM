@@ -1,0 +1,45 @@
+{
+  "qualifying_count": 0,
+  "candidates": 20,
+  "development_rows": 600,
+  "baseline": {
+    "n": 600,
+    "correct": 559,
+    "repairs_vs_B": 242,
+    "harms_vs_B": 15,
+    "old_repairs_retained": 242,
+    "old_repairs_lost": 0,
+    "old_harms_prevented": 0,
+    "old_harms_retained": 15,
+    "new_repairs": 0,
+    "new_harms": 0,
+    "net_correct_vs_old": 0
+  },
+  "chosen": {
+    "n": 600,
+    "correct": 559,
+    "repairs_vs_B": 242,
+    "harms_vs_B": 15,
+    "old_repairs_retained": 242,
+    "old_repairs_lost": 0,
+    "old_harms_prevented": 0,
+    "old_harms_retained": 15,
+    "new_repairs": 0,
+    "new_harms": 0,
+    "net_correct_vs_old": 0,
+    "cutoff": 0.05,
+    "mode": "cutoff_only",
+    "qualifies": false
+  },
+  "d_guard_from_train": 0.07490784116697854,
+  "inputs": {
+    "all_candidate_scores.npz": "96ee4cb1f52a03cd280e013d4c16abe1407296787e0f68defedbb0c982467728",
+    "development_selection.json": "e8ced0f6dce0826b8017684b4ee211990cce6065a1100a68794f5f4af28c37cf",
+    "development_AJ_fixed_alpha_probes.csv": "f30fc54309114c181e256987f597cbcf8f64b17297b139d172bd06b59514f36f",
+    "training_AJ_fixed_alpha_probes.csv": "a0741bf8c7c43ae8b275b78e67fa4e2fad9f762b2967dcfd4e0953b290c226d8"
+  },
+  "protocol_sha256": "f15091bd30c201a14f78b885c613eed8f294cdd59e2051b8063735fa0905eafe",
+  "script_sha256": "680ce7358bfee663300b1694512452030c6175495143da01ae034a5441f006fa",
+  "original_repair_ids_sha256": "588118096060a5af1c6463b9d46f3044736fb9fc41231fbc4368ae6ebbba0941",
+  "selection_status": "fallback_original"
+}

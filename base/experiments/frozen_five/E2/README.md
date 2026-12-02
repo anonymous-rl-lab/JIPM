@@ -1,0 +1,5 @@
+# Repaired and harmed directions under conditional evidence
+
+From the bundle root run `python reproduce.py base e2 --out ../e2-results` in the pinned Python environment. The study directory `../e2-results/e2/` receives independent statistical and SCM fits, paired decisions, same-world masking controls, the development-only selection, its signed decision, and the confirmation ledger. Model fitting reads only bundled inputs; the run requires no network connection.
+
+The original fitting engine verifies the individual decision and numeric-column fingerprints across all 81,920 statistical and 11,580 SCM rows. The new wrapper also compares every regenerated CSV decision, paired control, threshold diagnostic and summary with the archived reference, using SHA-256 of uncompressed payloads. Timings, the absolute output location, and time-dependent provenance in the native fitting reports are excluded from the scientific comparison. The newly generated development lock is integrity-checked before scoring the confirmation panel. The reference files are in `results/` and `guarded/results/`.

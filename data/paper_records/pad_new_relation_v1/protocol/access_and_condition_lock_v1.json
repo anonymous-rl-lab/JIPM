@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-26",
+  "new_reference_candidate": "GSE274661",
+  "access_scope": "Only public design, file names, barcodes/features, and planned globalQC; no cross-gene RNA outcomes used for nomination or fitting.",
+  "prior_use_check": "Targeted Library and prior-context search found no actual GSE274661 analysis record; this is not an exhaustive proof of no prior access.",
+  "distinguish_from": "E-MTAB-14004 was used in PermScore. GSE274661 has a different accession and 10X assay; sample/strain provenance remains to be checked.",
+  "DLD1": "Existing calibration-passed promoter and acceptable pure-double coverage intersection is zero. Cross-gene Y remains unexamined; source is deferred.",
+  "prediction_core_condition": {
+    "numerical_zero": 1e-08,
+    "conflict": "separately fitted P_only and D_only strictly opposite signs",
+    "D_context_change": "candidate d and fixed training-mean-D-context RMS reference have strictly opposite signs",
+    "reference_consistency": "raw mean-D-context and RMS-matched mean-D-context predictions have same strict sign",
+    "symmetric_P_context": "also retain corresponding P-context condition without choosing a winner using new truth"
+  },
+  "no_outcome_based_selection": [
+    "No genomic relationships chosen because known to be correct",
+    "All nominated pairs and reference-unresolved pairs retained",
+    "Reference semantics stay total RNA response orientation and do not become curated direct-edge truth",
+    "Previously used pairs and new pairs reported separately",
+    "A change in the feature encoder must be named and frozen before reference outcomes are read"
+  ]
+}

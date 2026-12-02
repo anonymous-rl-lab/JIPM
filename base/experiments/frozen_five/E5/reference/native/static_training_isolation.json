@@ -1,0 +1,10 @@
+{
+  "outer_targets_masked_then_refit": 144,
+  "inner_targets_masked_then_refit": 144,
+  "unique_four_gene_exclusion_sets_verified": 9206,
+  "inner_rows_audited": 18862,
+  "max_abs_difference_from_unmasked_archived_scores": {
+    "outer": 1.0061396160665481e-16,
+    "inner": 1.6653345369377348e-16
+  }
+}

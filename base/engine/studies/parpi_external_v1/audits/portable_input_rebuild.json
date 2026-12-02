@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "protocol_sha256": "33410b29e2e5734a9c628279ff56eddb352bba81f50d061819ac16f9fc743a05",
+  "batches": {
+    "2023": {
+      "all_scientific_inputs_byte_identical": true,
+      "output_sha256": {
+        "development_targets.csv": "46a2f8b3958b3cc42e40c31ce2f53fe8f14c531185aefdaaee8fea1a356a770e",
+        "eligible_double_constructs.csv": "521cad365de175a70562949a79a1b2d2e0b26af7c980d59b0b70a8838bb3c524",
+        "eligible_features.csv": "aba128bb845062a0fc7273ffcd0675abf95732a20ffa9ac06ab76c349054f4c6",
+        "full_split_with_QC.csv": "996f1c600d27267a3a3b3c1a5ffd1fc9e26c84bb16b5592303123034e4fc25a3",
+        "gene_expression.npz": "2498187fe37d6eda47cdfa8d7a7ab659768a2c9a28f4f431bec164d599092d36",
+        "gene_mapping_coverage.csv": "e88c5bb60a3b756aeb67edbbc10ab58e3e262a6f35c7d6325d7a7d82c02c1eb6",
+        "gene_quality.csv": "8702fe6ac90791aeb89d3f8e3b940a6d20469cffdd85b5946ffc26d34d1c12f1",
+        "normalization.json": "eb372610936eb1f488a2d0d999aae5f99934e568c07cd274ff9cb3fa1a3c93d0"
+      },
+      "heldout_drug_double_numeric_fields_parsed": 0
+    },
+    "2022": {
+      "all_scientific_inputs_byte_identical": true,
+      "output_sha256": {
+        "development_targets.csv": "04e4a43110b57d38766e7224e7e4b81c385e4b496023b24ce7a382c1ce73f32e",
+        "eligible_double_constructs.csv": "d07c3d3579d56ce1a46bf0f86933a9d692f4dc6399d88c2f55ad23acd843158a",
+        "eligible_features.csv": "41a22e71b65dff8d351232285ad990fb2f6e3b0cc2916b42f1442d6c95ffe6f8",
+        "full_split_with_QC.csv": "b5153112bc851515f5e0a57f1eafa46aac82442984d644b0d1d89f39e760c033",
+        "gene_expression.npz": "2498187fe37d6eda47cdfa8d7a7ab659768a2c9a28f4f431bec164d599092d36",
+        "gene_mapping_coverage.csv": "e88c5bb60a3b756aeb67edbbc10ab58e3e262a6f35c7d6325d7a7d82c02c1eb6",
+        "gene_quality.csv": "8702fe6ac90791aeb89d3f8e3b940a6d20469cffdd85b5946ffc26d34d1c12f1",
+        "normalization.json": "65b9a32e6349078245d53f8ccb1f4d3305d1d3dc879197202fd057e937c3c805"
+      },
+      "heldout_drug_double_numeric_fields_parsed": 0
+    }
+  },
+  "gene_expression_sha256": "2498187fe37d6eda47cdfa8d7a7ab659768a2c9a28f4f431bec164d599092d36",
+  "fresh_fitting_has_run": false,
+  "historical_completions_installed": false
+}

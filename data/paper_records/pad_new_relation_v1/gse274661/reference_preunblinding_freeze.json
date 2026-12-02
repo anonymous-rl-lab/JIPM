@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-11-26T07:29:13.093732+00:00",
+  "scope": "Control reference code/protocol frozen before nominated GSE274661 RNA reads",
+  "source_matrix_sha256": "758df52596e59ab24de3c47e247ac18e9dbd745185bc66ab346e30398f3de0d0",
+  "reference_protocol_sha256": "d91e48564f9381588c67d328e7aff97d9e0460fe21e960b145b9f96af62e981f",
+  "reference_script_sha256": "9a2124e883f7913e7a9b1a90b379bfc2c4fc1dd26a435bf15069dead0893838e",
+  "new_RNA_readouts_accessed": false,
+  "synthetic_end_to_end_debug": "Safe NPZ string dtype correction completed before freeze; synthetic result and seal-tamper rejection passed.",
+  "required_seal_fields": [
+    "nominees_path",
+    "nominees_sha256",
+    "prediction_path",
+    "prediction_sha256",
+    "reference_protocol_sha256",
+    "reference_script_sha256",
+    "source_matrix_sha256",
+    "allowed_sample"
+  ],
+  "required_nominee_columns": [
+    "pair_id",
+    "target_a",
+    "target_b",
+    "systematic_a",
+    "systematic_b"
+  ],
+  "allowed_sample": "GSM8454314"
+}

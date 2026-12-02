@@ -1,0 +1,76 @@
+{
+  "schema": "Costanzo_DMA30_original_12odd_21symmetric",
+  "fit_scope": "657 historical development pairs; no target labels used",
+  "n_pairs": 657,
+  "n_raw_records": 957,
+  "odd_rms": [
+    0.3166894412141965,
+    0.5030472644624975,
+    0.1954816980556018,
+    0.6339698005231679,
+    0.8496579043839706,
+    0.2172191761144529,
+    0.2993813377673173,
+    0.042798273463842657,
+    0.16672760305526602,
+    0.326974617901811,
+    0.03052910190695702,
+    0.03687428878510114
+  ],
+  "symmetric_rms": [
+    0.8565587416492451,
+    0.31668955519300107,
+    0.7487088948942372,
+    0.45997246319206686,
+    0.2172191761144529,
+    0.05884155621568754,
+    0.0606092139146616,
+    0.7450544534051268,
+    0.06053166510987557,
+    1.382167212624591,
+    2.7716866312523396,
+    0.001792824092919298,
+    0.01950685786602176,
+    0.901213805377167,
+    0.059773302710281806,
+    0.061412852957433796,
+    0.2172191761144529,
+    0.018931930388574304,
+    0.19486949302108217,
+    0.6603582810571323,
+    0.8732451417703798
+  ],
+  "feature_EPS": 0.05,
+  "rms_floor_rule": "replace RMS <1e-8 with 1",
+  "nonlinear_map": "tanh(raw_feature/fixed_historical_RMS)",
+  "aggregation": "Original row_features followed by coordinatewise median; append four layout scatter/agreement coordinates",
+  "input_sha256": {
+    "data/costanzo/costanzo_matched_records.json": "b9b1a591950a0e35818e8731fcf81478442a20855255a9616d356ce0efa49f07",
+    "data/prepared/Costanzo.csv": "bbd9361d03a305f2b73f2531d4a32990682734dc26e0bec2cbcdc9b303096e43",
+    "data/prepared/Costanzo.npz": "a35acb671402099337797a0b20aa2f481fe800c0081e6faf477b76eee3c70761"
+  },
+  "sources": {
+    "original_archive": "pad_new_relation_v1/adapter/sources/Proposer_Unified_Kernel_v4.zip",
+    "archive_sha256": "97f0c85930f9d41169ebe093eaf995d3b6fcf8fd14d1d3696d396dec92261de7",
+    "original_member": "Proposer_Unified_Kernel_v4/sources/costanzo/run_analysis.py",
+    "original_file_sha256": "f5a818ea8a040b69319707d852c59ee5624e81563e4f9a46fb578d474ee78031",
+    "extracted_function_sha256": "a417e32749fb2fe6bd30d5a0514401343f3973ff6380c2d3ad32a93ff97b5fd2",
+    "extraction": "AST source segment of row_features; no numeric formula edits",
+    "paper_frozen_manifest": {
+      "path": "pad_review_sources/PaD_Paper_v36/evidence/FROZEN_V4.json",
+      "sha256": "7ed0a90a44e9db1f3b16142e2b2f0360bb50603067ce3c8b110d27f0e8964408",
+      "verified_members": {
+        "sources/costanzo/run_analysis.py": {
+          "expected": "f5a818ea8a040b69319707d852c59ee5624e81563e4f9a46fb578d474ee78031",
+          "observed": "f5a818ea8a040b69319707d852c59ee5624e81563e4f9a46fb578d474ee78031",
+          "matches": true
+        },
+        "unified.py": {
+          "expected": "601add2adc02552e299653d0b1ee0281dddd5bf5a0c599944683aeb8f7cbef47",
+          "observed": "601add2adc02552e299653d0b1ee0281dddd5bf5a0c599944683aeb8f7cbef47",
+          "matches": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "original_npz_sha256": "2c8929a3c044208759d5f08a496edeff15becba234cb45140bec98e3854ab63f",
+  "original_shape": [
+    295,
+    8248
+  ],
+  "fields": {
+    "gene_ids": "354e962074791d90b0f888de682f2f1d30c747fe78576d70a22c5aad6ee96e8b",
+    "control_mean": "0ca9eace55d44697d75ff58b1370671b0d06985d96f8322a3e1d9452f45a5f61",
+    "num_cells_filtered": "08994c78503f5046fb8948baeeb50ff541e1cd44f14c936cf28f15ca13dd795b",
+    "target_transcript_indices": "7a80cea4e69ca35d0ad08d39fa1cecd3961b6c16862ecc1d4b49db9afadbf96e",
+    "used_row_indices": "959f3b35bffc2e209d98f0af1c8adfda15e2dc5eb8ea93b6a6ae75df28a6b68a",
+    "used_expression": "abdd2633d90bf0e446b4be4f64319146c9c7fbaf02585440a64f188a4f5e4991"
+  }
+}

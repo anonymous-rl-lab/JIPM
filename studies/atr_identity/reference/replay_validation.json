@@ -1,0 +1,116 @@
+{
+  "reference_check.json": {
+    "partition_mse.tsv": {
+      "byte_identical": true,
+      "numeric_match": true
+    },
+    "mapping_mse.tsv": {
+      "byte_identical": true,
+      "numeric_match": true
+    },
+    "effect_contrasts.tsv": {
+      "byte_identical": true,
+      "numeric_match": true
+    }
+  },
+  "independent_residuals.json": {
+    "linear_solver": "sparse LSQR, atol=btol=1e-13",
+    "mse_values": 48,
+    "max_abs_gap": 4.3021142204224816e-16,
+    "all_match": true
+  },
+  "scoring_receipt.json": {
+    "mappings": [
+      "real",
+      "perm01",
+      "perm02",
+      "perm03",
+      "perm04",
+      "perm05"
+    ],
+    "rows_per_mapping": 63000,
+    "pairs": 15750,
+    "genes": 178,
+    "per_mapping_jobs": 20,
+    "partitions_per_pair_and_direction": 2,
+    "gene_reweight_draws": 2000,
+    "node_resampling_seed": 20261130,
+    "max_raw_orthogonality_error": 3.1530333899354446e-14,
+    "max_projection_energy_difference": 1.27675647831893e-15,
+    "original_prediction_max_difference": 0.0,
+    "published_mse_max_difference": 2.7755575615628914e-17,
+    "evaluation_baseline_sha256": "f1fc65dee9ae6e74f744adaa4df7996158d8a0e789f5b990009b704315fce044"
+  },
+  "budget.json": {
+    "selection_rule_matches_every_arm_and_fold": true,
+    "recipient_identifiers_match_source": true,
+    "separate_training_and_test": true,
+    "no_new_training": true,
+    "mapping_sha256": "b85bf10e14d042a381ae47f44260613c80d4344d91fefc68943916679cd4a3cf",
+    "by_mapping": {
+      "perm01": {
+        "outer_jobs": 20,
+        "candidate_scores_across_both_arms": 1440,
+        "outer_arm_refits": 40,
+        "prediction_records_two_arms": 63000,
+        "selected_settings": {
+          "independent|0.1|1.0|0.01": 20,
+          "sync|0.1|1.0|0.01": 20
+        }
+      },
+      "perm02": {
+        "outer_jobs": 20,
+        "candidate_scores_across_both_arms": 1440,
+        "outer_arm_refits": 40,
+        "prediction_records_two_arms": 63000,
+        "selected_settings": {
+          "independent|0.1|1.0|0.001": 2,
+          "independent|0.1|1.0|0.01": 18,
+          "sync|0.1|1.0|0.01": 20
+        }
+      },
+      "perm03": {
+        "outer_jobs": 20,
+        "candidate_scores_across_both_arms": 1440,
+        "outer_arm_refits": 40,
+        "prediction_records_two_arms": 63000,
+        "selected_settings": {
+          "independent|0.1|1.0|0.01": 20,
+          "sync|0.1|1.0|0.01": 20
+        }
+      },
+      "perm04": {
+        "outer_jobs": 20,
+        "candidate_scores_across_both_arms": 1440,
+        "outer_arm_refits": 40,
+        "prediction_records_two_arms": 63000,
+        "selected_settings": {
+          "independent|0.1|1.0|0.001": 3,
+          "independent|0.1|1.0|0.01": 17,
+          "sync|0.1|1.0|0.01": 20
+        }
+      },
+      "perm05": {
+        "outer_jobs": 20,
+        "candidate_scores_across_both_arms": 1440,
+        "outer_arm_refits": 40,
+        "prediction_records_two_arms": 63000,
+        "selected_settings": {
+          "independent|0.1|1.0|0.001": 2,
+          "independent|0.1|1.0|0.01": 18,
+          "sync|0.1|1.0|0.01": 20
+        }
+      },
+      "real": {
+        "outer_jobs": 20,
+        "candidate_scores_across_both_arms": 1440,
+        "outer_arm_refits": 40,
+        "prediction_records_two_arms": 63000,
+        "selected_settings": {
+          "independent|0.1|1.0|0.01": 20,
+          "sync|0.1|1.0|0.01": 20
+        }
+      }
+    }
+  }
+}

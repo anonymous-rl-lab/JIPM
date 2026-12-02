@@ -1,0 +1,22 @@
+{
+  "protocol_id": "jonikas_J_fixed_model_train_RMS_neutral_P_reference_v1",
+  "status": "Fixed before computing RMS-reference outcomes; motivated by already observed mean-context attenuation. Not prospective independent confirmation.",
+  "model": "Archived pure product RBF J, width 0.5; use saved outer-fold alpha and training masks unchanged.",
+  "data": "Original Jonikas KEGG.npz and KEGG.csv; previously used development panel.",
+  "scope": "Exactly one scalar amplitude-reference sensitivity; no new data, refit, hyperparameter search, or outcome-selected scale.",
+  "neutral_context": "For each outer training set I and support j in I, c_j=mean_{l in I} kD_even(l,j).",
+  "training_actual_path": "r_l=sum_{j in I} alpha_j*kP_odd(l,j)*kD_even(l,j), for l in I.",
+  "training_neutral_path": "r0_l=sum_{j in I} alpha_j*kP_odd(l,j)*c_j, for l in I.",
+  "scale": "a_I=sqrt(mean_{l in I} r_l^2 / mean_{l in I} r0_l^2); require both RMS values >1e-15 or mark fold unavailable.",
+  "test_score": "a_I*neutral_P_path(test)+original_D_path(test). Original D path and alpha remain unchanged.",
+  "reference_filter": "Only the 21 archived annotated positive orientations have known direction truth. Labels are used only after all reference scores are calculated.",
+  "sign_tolerance": 1e-8,
+  "outputs": ["per-fold training RMS and scale", "known21 original/neutral/scaled direction scores", "complete-panel counts and both specified ALG6 examples"],
+  "interpretation_limits": [
+    "Training means and RMS include self-similar training inputs evaluated by their own fitted coefficients. Scale is a fixed-function amplitude reference, not an unbiased generalization or out-of-fold estimate.",
+    "RMS uses no labels beyond those already represented in the fixed fitted alpha. No test input or test label sets its scale.",
+    "The neutral context is an empirical function reference and is not guaranteed to be a realizable on-support biological state.",
+    "Residual differences would establish only that this one positive scalar calibration does not remove all functional context dependence.",
+    "Shared endpoints and prior analysis prevent treating the known directions as independent new biological replications."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "inner_profile_sha256": "c4309bb07cc8ff1588b7f1675c1ca5b1e6847a05a693fe290ce30363a3cad5ff",
+  "protocol_sha256": "0bf24612ac3ee4bf726c69fba42239a7ac44e0746035225c609d96e17a5d63f0",
+  "native_train_source_sha256": "04c5ea52139a8f202c45f7c6c6b67a0536f66d48bd3fc0f38aa708c51952ce96",
+  "n_folds": 84,
+  "n_profile_points": 756
+}

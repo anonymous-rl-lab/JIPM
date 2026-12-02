@@ -1,0 +1,7 @@
+panel,stratum,n,opportunities,accepted,base_both,adjusted_both,gains,losses,retained
+hsp36,all,36,2,0,21,21,0,0,21
+hsp36,switch,15,1,0,0,0,0,0,0
+hsp36,stable,21,1,0,21,21,0,0,21
+hsp56,all,56,3,0,37,37,0,0,37
+hsp56,switch,17,2,0,0,0,0,0,0
+hsp56,stable,39,1,0,37,37,0,0,37

@@ -1,0 +1,51 @@
+{
+  "protocol_sha256": "62621c6973e0e0cd03111236c9337dce91904cbc933cde7c18fea1bae7a72ca0",
+  "inner_fit": {
+    "n_rows": 7018,
+    "n_fit": 2947,
+    "n_training_genes": 99,
+    "rep_input": 1,
+    "max_landmarks": 1536,
+    "fit_pair_hash": "79ac30195f2b8dc4fee6a65ef13a8e4214bdd8c02cd4e9bf904ec93e5d79d6e3",
+    "PCA_variance_32": 0.6916996793055382,
+    "PCA_variance_64": 0.885511054605346,
+    "missing_RNA": 965162
+  },
+  "training_labels_sha256": "744d450fa5c5a4bd36966221f491fd7cb697a89c44b5ae7ec12240cd8a4b3081",
+  "source_sha256": "9e00e69e63009d2bd0c97c96b6d9a1fc2fb69df250a4daa0cb0a75020088833b",
+  "atr_core_sha256": "e73a979dc1b976fc63ee1aa6d85ef0ea941b70ecdbae2bd1dc1afbccaea59422",
+  "split_sha256": "6e7f216a98f896a76bbc827055b4341fa43590056cb5cb8fef451c5b9b1659cc",
+  "outer_labels_loaded": false,
+  "inner_landmark_sha256": "2a19352e443c730138298b5ad0c28cca4e0b42ea0501982047b6b1d7a7f4bfe0",
+  "outer_fit": {
+    "n_rows": 7018,
+    "n_fit": 5307,
+    "n_training_genes": 119,
+    "rep_input": 1,
+    "max_landmarks": 1536,
+    "fit_pair_hash": "b1f0d62682cabc1984b9b6c14d44d24f869e2c018446fe046d43b8b68ece246b",
+    "PCA_variance_32": 0.6894554620965458,
+    "PCA_variance_64": 0.8499360884381509,
+    "missing_RNA": 965162
+  },
+  "outer_landmark_sha256": "7907869f3ba497821a617884c0959ceedcfa559f62f63fcf79dc9565469d4b1d",
+  "outer_numerics": {
+    "sync": {
+      "norm": 0.7284526824951172,
+      "replay_error": 1.412203687323199e-13,
+      "solver_residual": 4.318383680207632e-17,
+      "rank": 1536,
+      "kernel_min_eigenvalue": 2.8380003725227127e-05
+    },
+    "independent": {
+      "norm": 0.7145137190818787,
+      "replay_error": 1.2101430968414206e-13,
+      "solver_residual": 5.809695115914545e-17,
+      "rank": 1536,
+      "kernel_min_eigenvalue": 1.9597642674177804e-05
+    }
+  },
+  "runtime_seconds": 24.41088466400106,
+  "predictions_sha256": "e082a980ffc2e0aae8855c25baced012bdfff9c41469ef1d231c9cc03fee473f",
+  "inner_grid_sha256": "125ae9e51e73aa59ba871eaacc04548a760bc57e39fbebf5b12a6f456e3b18c6"
+}

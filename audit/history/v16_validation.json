@@ -1,0 +1,686 @@
+{
+  "paper": "JIPM v51",
+  "code_release": "v16",
+  "source_code_release": "v15",
+  "environment": "Linux x86-64, CPython 3.12.14, pinned numerical libraries",
+  "prior_release_sha256": {
+    "manuscript": {
+      "name": "JIPM_v51_NCS_Paper.zip",
+      "bytes": 9938909,
+      "sha256": "b252204dcd5111a0867875fdc13a5de9a032b74cc04d8d6723fe2f2c3efd4fb1"
+    },
+    "prior_code": {
+      "name": "JIPM_GitHub_v15_Complete.zip",
+      "bytes": 178560976,
+      "sha256": "036ed7729161735e49b12837756449715956d4d8829000612b8e5f6c6915987b"
+    }
+  },
+  "native_core": {
+    "e1": {
+      "status": "PASS",
+      "B1_rows": 36864,
+      "B1_max_abs_score_difference": 0.0,
+      "B1_worst_risk_upper_bound": 0.09533714438413697,
+      "B1_additive_floor": 0.16361201644815632,
+      "B1_min_certification_gap_pp": 6.827487206401934,
+      "all_120_original_cell_metrics_exact": true,
+      "Dplus_source": "Published implementation reconstructing original generator and inputs. Original historical per-instance comparator unavailable.",
+      "Dplus_test_rows": 12288
+    },
+    "e2": {
+      "status": "PASS",
+      "unmasked_statistical_n": 10240,
+      "unmasked_scm_n": 3860,
+      "original_float64_and_decisions_exact": true
+    },
+    "e3": {
+      "status": "PASS",
+      "csv_text_byte_exact": 21,
+      "retained_csv_tables": 21,
+      "curve_crosscheck": {
+        "checked_ordered_scores": 168,
+        "checked_folds": 84,
+        "max_error_native_vs_independent_solve": 6.536993168992922e-13
+      }
+    },
+    "e4": {
+      "status": "PASS",
+      "csv_text_byte_exact": 36,
+      "retained_csv_tables": 36
+    },
+    "e5": {
+      "status": "PASS",
+      "verified_tables": 27
+    },
+    "fong": {
+      "status": "PASS",
+      "exact_endpoint_margins": 18184,
+      "strict_switch": [
+        164,
+        326
+      ],
+      "strict_stable": [
+        638,
+        813
+      ]
+    },
+    "atr": {
+      "status": "PASS",
+      "outer_jobs": 20,
+      "heldout_predictions_checked": 63000,
+      "unique_pairs_per_direction": 15750,
+      "exact_score_files": {
+        "summary.csv": "1eb9bc3a2d7de92fe144fa000fae83619be89bbf43a427367c4c74ca2e2b6115",
+        "all_oof.csv.gz": "94347f8d80a81c6f26070c880340269b43111b9ee83139a7a49ba1d42ce3866d",
+        "audit.json": "41ac23640e43ab7092033f28da3477242aa0cb3a2a0ff973c44e8ce9c6a8b81a",
+        "top_changes.csv": "d8b2727cf2edc88ff6a28ff27410794a0a5fecbef4cc1bc4708a9d556a19a80b",
+        "folds.csv": "e657b8635edd7806af4ceabe116544c29bd4b3964e7d21fe2c78527c798341e9",
+        "all_pairs.csv.gz": "fe17fb941285d71db922feb8d118397359e33be6e1487986142877d816290d92"
+      }
+    },
+    "parpi": {
+      "status": "PASS",
+      "replayed_original_mse_count": 198,
+      "primary_nominations": 1174,
+      "newly_fitted_parameters": 4
+    },
+    "partner": {
+      "status": "PASS"
+    }
+  },
+  "clean_extraction_tests": {
+    "paper": {
+      "command": [
+        "paper",
+        "all"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 50.53
+    },
+    "fong": {
+      "command": [
+        "base",
+        "fong"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 29.4
+    },
+    "parpi": {
+      "command": [
+        "base",
+        "parpi"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 108.38
+    },
+    "nominations": {
+      "command": [
+        "nominations",
+        "all"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 150.18
+    },
+    "identity": {
+      "command": [
+        "atr-identity",
+        "replay"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 58.29
+    },
+    "coverage": {
+      "command": [
+        "atr-coverage",
+        "replay"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 10.18
+    },
+    "overlap": {
+      "command": [
+        "overlap"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.49
+    },
+    "concordance": {
+      "command": [
+        "concordance"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.13
+    },
+    "diagnostics": {
+      "command": [
+        "diagnostics"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.48
+    },
+    "insights": {
+      "command": [
+        "insights"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 42.35
+    },
+    "atr_correspondence": {
+      "command": [
+        "atr-correspondence",
+        "score"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 15.91
+    },
+    "parpi_correspondence": {
+      "command": [
+        "parpi-correspondence",
+        "replay"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.54
+    }
+  },
+  "paper_claims_and_graphics": {
+    "manuscript": "JIPM v51",
+    "mode": "all",
+    "checks_or_renderers_passed": [
+      "paper/scripts/check_theory_yeast.py",
+      "paper/scripts/verify_sources.py",
+      "paper/scripts/verify_holdout.py",
+      "paper/scripts/verify_atr_and_opportunities.py",
+      "paper/scripts/verify_nominations.py",
+      "paper/scripts/verify_v51.py",
+      "paper/scripts/extract_fig6.py",
+      "paper/scripts/rebuild_fixed_choices.py",
+      "Diagnostics/reproduce.py",
+      "paper/scripts/plot_theory_yeast.py",
+      "paper/scripts/plot_atr.py",
+      "paper/scripts/plot_displays.py"
+    ],
+    "study_refitting_performed": false,
+    "figures_generated": [
+      "Fig1.pdf",
+      "Fig2.pdf",
+      "Fig3.pdf",
+      "Fig4.pdf",
+      "Fig5.pdf",
+      "Fig6.pdf",
+      "ATR_parent_coverage.pdf",
+      "parpi_component_attribution.pdf"
+    ],
+    "figure_pdf_bytes_match_v51": {
+      "Fig1.pdf": true,
+      "Fig2.pdf": true,
+      "Fig3.pdf": true,
+      "Fig4.pdf": true,
+      "Fig5.pdf": true,
+      "Fig6.pdf": true,
+      "ATR_parent_coverage.pdf": true,
+      "parpi_component_attribution.pdf": true
+    }
+  },
+  "additional_coverage_and_RNA_checks": {
+    "ATR_identity": {
+      "replay": {
+        "partition_mse.tsv": {
+          "byte_identical": true,
+          "numeric_match": true
+        },
+        "mapping_mse.tsv": {
+          "byte_identical": true,
+          "numeric_match": true
+        },
+        "effect_contrasts.tsv": {
+          "byte_identical": true,
+          "numeric_match": true
+        }
+      },
+      "secondary_solver": {
+        "linear_solver": "sparse LSQR, atol=btol=1e-13",
+        "mse_values": 48,
+        "max_abs_gap": 4.3021142204224816e-16,
+        "all_match": true
+      },
+      "source_predictions_reconstructed": 630000,
+      "one_fold_refit": {
+        "job": "perm01/r0_f0_D1_Y2",
+        "grid_max_abs": 1.131520230290839e-08,
+        "forecast_max_abs": 1.1165735003260124e-11,
+        "same_hyperparameters": true
+      }
+    },
+    "ATR_coverage": {
+      "matched_pairs": 5191,
+      "split_files_rebuilt_and_locked": 6,
+      "node_draws": 2000,
+      "predictions_rescored": 249168,
+      "pair_ledger_rows": 20764,
+      "exact_replay": {
+        "block_mse.tsv": "57257cdfc0165dabee5be17e7a74fd9f13d27dd303808b5151e1f121693f5293",
+        "mapping_mse.tsv": "ad58d61a9e3b9dc2974337a0091c4fb577a2c0d45b3815184de10138550402c7",
+        "paired_effects.tsv": "f94752c0b42e5d0d53a8691d5556ab0d9e1f0e72fd288d977df062dbb4565cb7",
+        "paired_ledger.tsv.gz": "8e075166dd86df4324f08b0422b0f607cd8c7bde0d893c155603718da4f80353"
+      },
+      "one_fold_refit_1_threads": {
+        "job": "real/b0_unseen_D1_Y2",
+        "threads": 1,
+        "pairs": 1711,
+        "forecasts": 3422,
+        "same_chosen_parameters": true,
+        "max_forecast_abs_difference": 2.247535491051167e-12,
+        "inner_candidates": 72,
+        "max_inner_loss_abs_difference": 5.4130392302398356e-06
+      },
+      "one_fold_refit_2_threads": {
+        "job": "real/b0_unseen_D1_Y2",
+        "threads": 2,
+        "pairs": 1711,
+        "forecasts": 3422,
+        "same_chosen_parameters": true,
+        "max_forecast_abs_difference": 0.0,
+        "inner_candidates": 72,
+        "max_inner_loss_abs_difference": 0.0
+      }
+    },
+    "diagnostics": {
+      "records": 88488,
+      "matched_across_year_pairs": 6257,
+      "cross_year_table_sha256": "76a985595ae14cfffda9f4da07ee3cc9fa02c37ac3b414aaa4d5d832fba17c3b",
+      "within_screen_table_sha256": "59eefcc7eba0b75d22984e78966eb34b316e211b650da6389b0d2549d7eb0454",
+      "reconstructed_NPZ_sha256": "563d0ac5940f715d54287db76f66bd5e09375ab54e647eb061be7bad5a9dacb9",
+      "byte_identical_to_paper": true
+    },
+    "ATR_concordance": {
+      "both_improve": 4436,
+      "both_worsen": 3543,
+      "mixed": 7771,
+      "ties": 0,
+      "n": 15750
+    },
+    "model_fits": {
+      "scope": "All sealed flows rescored. Refit sentinels re-trained one original dual-arm fold each for ATR RNA permutation and parent-coverage. The repository also supports full 120 and 72 dual-arm fits, respectively."
+    }
+  },
+  "independent_correspondence_refits": {
+    "PARPi_correspondence_refits": [
+      {
+        "job": "2022_D1",
+        "seed": 20281128,
+        "query_assignments": 6486,
+        "max_abs_error_both_arms": 0.0,
+        "exact_seed_npz": true
+      },
+      {
+        "job": "2022_D1",
+        "seed": 20281129,
+        "query_assignments": 6486,
+        "max_abs_error_both_arms": 0.0,
+        "exact_seed_npz": true
+      },
+      {
+        "job": "2022_D1",
+        "seed": 20281130,
+        "query_assignments": 6486,
+        "max_abs_error_both_arms": 0.0,
+        "exact_seed_npz": true
+      },
+      {
+        "job": "2022_D2",
+        "seed": 20281128,
+        "query_assignments": 6486,
+        "max_abs_error_both_arms": 0.0,
+        "exact_seed_npz": true
+      },
+      {
+        "job": "2022_D2",
+        "seed": 20281129,
+        "query_assignments": 6486,
+        "max_abs_error_both_arms": 0.0,
+        "exact_seed_npz": true
+      },
+      {
+        "job": "2022_D2",
+        "seed": 20281130,
+        "query_assignments": 6486,
+        "max_abs_error_both_arms": 0.0,
+        "exact_seed_npz": true
+      },
+      {
+        "job": "2023_D1",
+        "seed": 20281128,
+        "query_assignments": 6258,
+        "max_abs_error_both_arms": 0.0,
+        "exact_seed_npz": true
+      },
+      {
+        "job": "2023_D1",
+        "seed": 20281129,
+        "query_assignments": 6258,
+        "max_abs_error_both_arms": 0.0,
+        "exact_seed_npz": true
+      },
+      {
+        "job": "2023_D1",
+        "seed": 20281130,
+        "query_assignments": 6258,
+        "max_abs_error_both_arms": 0.0,
+        "exact_seed_npz": true
+      },
+      {
+        "job": "2023_D2",
+        "seed": 20281128,
+        "query_assignments": 6258,
+        "max_abs_error_both_arms": 0.0,
+        "exact_seed_npz": true
+      },
+      {
+        "job": "2023_D2",
+        "seed": 20281129,
+        "query_assignments": 6258,
+        "max_abs_error_both_arms": 0.0,
+        "exact_seed_npz": true
+      },
+      {
+        "job": "2023_D2",
+        "seed": 20281130,
+        "query_assignments": 6258,
+        "max_abs_error_both_arms": 0.0,
+        "exact_seed_npz": true
+      }
+    ],
+    "ATR_correspondence_refits": {
+      "primary": [
+        {
+          "job": "r0_f0_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f0_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f1_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f1_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f2_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f2_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f3_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f3_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f4_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f4_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f0_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f0_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f1_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f1_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f2_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f2_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f3_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f3_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f4_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f4_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        }
+      ],
+      "retuned": [
+        {
+          "job": "r0_f0_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f0_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f1_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f1_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f2_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f2_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f3_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f3_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f4_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r0_f4_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f0_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f0_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f1_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f1_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f2_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f2_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f3_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f3_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f4_D1_Y2",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        },
+        {
+          "job": "r1_f4_D2_Y1",
+          "n": 3150,
+          "max_abs_error_both_arms": 0.0,
+          "exact_prediction_export": true
+        }
+      ]
+    }
+  },
+  "final_nominations": {
+    "scope": "Fig. 6 / SI S18",
+    "program": "studies/parpi_supplement/reproduce.py",
+    "modes_executed": [
+      "summary",
+      "scores",
+      "all"
+    ],
+    "within_year_slots": 1174,
+    "cross_year_anchors_per_direction": 291,
+    "fitted_rank_four_candidate_rows": 75682,
+    "source_training_pair_counts": {
+      "2022": 36807,
+      "2023": 35408
+    },
+    "full_refit_verified_prediction_and_fit_files": 38,
+    "full_refit_verified_score_files": 15,
+    "fixed_replay_verified_score_files": 15,
+    "source_isolation_sha256": "e8d40c1146f45e570caad824d28612cb7961f3a29e4257e98aaea93f6ccab72d",
+    "all_scored_slots_sha256": "c166506451513a20e3f5b1cbc27029a126dafcaad2acc44b44fc3ca90de72b36",
+    "identical_summary_sha256": "e64840ee018b81fbdd5ea3481f3e0bf698d69b7a12ced1252af39d5329a1753d"
+  },
+  "testing_scope": {
+    "paper": "Numerical source data, confirmed contrasts and PDF checksums. No model fitting in paper mode.",
+    "RNA_permutation_and_two_parent_holdout": "Complete sealed scoring and one native outer refit each.",
+    "historical_external_adapters": "Frozen prediction rescoring. Optional external adapter source refits require upstream source measurements.",
+    "Dplus": "Reconstruction and published per-seed summary, original historical per-instance comparator unavailable."
+  },
+  "optional_external_adapter": {
+    "source_and_protocol_checks": 60,
+    "optional_cli_help_commands": 4,
+    "cpu_reference_validation": "pass",
+    "whitening_validation": "pass",
+    "upstream_files_needed_for_full_original_refit": 5,
+    "upstream_total_bytes": 415844713,
+    "full_external_refit_this_audit": false
+  },
+  "fresh_package_scoring": {
+    "atr_correspondence_fixed_outer_refits": 20,
+    "atr_correspondence_equal_budget_outer_refits": 20,
+    "atr_equal_budget_candidates_evaluated": 1440,
+    "atr_correspondence_frozen_exports_identical": 40,
+    "atr_correspondence_scored_CSVs_identical": 10,
+    "parpi_correspondence_seed_models_refit": 12,
+    "parpi_correspondence_sealed_record_rows": 25488
+  }
+}

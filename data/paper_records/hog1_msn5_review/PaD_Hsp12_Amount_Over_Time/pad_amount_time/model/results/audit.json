@@ -1,0 +1,7 @@
+{
+  "queries": 144,
+  "n_methods": 10,
+  "archive_max_abs_score_deviation": 4.996003610813204e-16,
+  "ridge": 0.3,
+  "measured_inputs_sha256": "38e8aebec75f4add927e5bacfbb5a0134b2d221a4be61a974fa7a110d3ed5620"
+}

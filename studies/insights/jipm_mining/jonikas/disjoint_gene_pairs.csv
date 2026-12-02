@@ -1,0 +1,4 @@
+panel,scope,n_comparisons,with_expression_net,without_expression_net,net_four_arm,G
+Jonikas_all,disjoint_genes_same_layout,574,99.0,-12.0,111.0,0.19337979094076654
+Jonikas_annotated,disjoint_genes_same_layout,80,10.0,-14.0,24.0,0.3
+Biochemical47,disjoint_genes_same_layout,1130,0.0,0.0,0.0,0.0

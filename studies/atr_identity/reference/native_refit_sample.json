@@ -1,0 +1,9 @@
+{
+  "job": "perm01/r0_f0_D1_Y2",
+  "native_v12_preparation_from_archive": true,
+  "candidate_scores": 72,
+  "prediction_values": 6300,
+  "selected_hyperparameters_match": true,
+  "forecast_max_abs": 0.0,
+  "inner_candidate_loss_max_abs": 0.0
+}

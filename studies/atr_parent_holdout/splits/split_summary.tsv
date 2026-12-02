@@ -1,0 +1,7 @@
+split	outer_train	outer_test	outer_train_genes	query_parent_count	query_parents_seen	inner_train	inner_dev	inner_buffer	inner_train_genes	inner_val_genes	inner_val_parents_seen	common_outer_rows
+b0_seen	5307	1711	119	59	59	2947	190	2170	99	20	20	1770
+b0_unseen	5307	1711	119	59	0	2947	190	2170	99	20	0	1770
+b1_seen	5310	1710	119	59	59	2950	190	2170	99	20	20	1770
+b1_unseen	5310	1710	119	59	0	2950	190	2170	99	20	0	1770
+b2_seen	5132	1770	118	60	60	2909	171	2052	99	19	19	1653
+b2_unseen	5132	1770	118	60	0	2909	171	2052	99	19	0	1653

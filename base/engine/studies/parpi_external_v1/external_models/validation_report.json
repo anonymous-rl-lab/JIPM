@@ -1,0 +1,69 @@
+{
+  "scope": "synthetic implementation verification only; no real-data files read",
+  "checks": {
+    "gradient_bias_False": {
+      "max_abs_error": 1.3186273406518012e-08,
+      "relative_l2_error": 7.1419827428946e-10
+    },
+    "gradient_bias_True": {
+      "max_abs_error": 1.8921556321771504e-08,
+      "relative_l2_error": 1.0448106247510619e-09
+    },
+    "masked_backing_values_invariant": true,
+    "ngmc_wrapper_matches_upstream_core_max_abs_diff": 0.0,
+    "frozen_coefficients_and_serialization_exact": true,
+    "asymmetric_mask_rejected": true,
+    "unchanged_ngmc_class_sha256": "2bdae2902a9634ed7c0b5aeaa1772d5c55fb81b85b1a3917a3135f2af8984e08"
+  },
+  "synthetic_N178_timings": [
+    {
+      "model": "EMF-b",
+      "rank": 8,
+      "runtime_seconds": 0.05776817900004971,
+      "iterations": 70,
+      "success": true,
+      "gradient_inf_norm": 0.0018697632220474325
+    },
+    {
+      "model": "K-EMF-b",
+      "rank": 8,
+      "runtime_seconds": 0.06751572799930727,
+      "iterations": 84,
+      "success": true,
+      "gradient_inf_norm": 0.0006994850112898021
+    },
+    {
+      "model": "EMF-b",
+      "rank": 64,
+      "runtime_seconds": 0.20193783499962592,
+      "iterations": 84,
+      "success": true,
+      "gradient_inf_norm": 0.0001122221355905062
+    },
+    {
+      "model": "K-EMF-b",
+      "rank": 64,
+      "runtime_seconds": 0.19571835700025986,
+      "iterations": 81,
+      "success": true,
+      "gradient_inf_norm": 0.0005520054007053521
+    },
+    {
+      "model": "NG-MC",
+      "rank": 12,
+      "runtime_seconds": 3.2284943209997436,
+      "iterations": 300,
+      "stopped_on_training_increase": false
+    },
+    {
+      "model": "NG-MC",
+      "rank": 60,
+      "runtime_seconds": 3.5109800780001024,
+      "iterations": 300,
+      "stopped_on_training_increase": false
+    }
+  ],
+  "all_checks_passed": true,
+  "numpy_version": "2.3.5",
+  "scipy_version": "1.17.0"
+}

@@ -1,0 +1,22 @@
+{
+  "year": 2022,
+  "train_rows": 36807,
+  "train_groups": {
+    "train": 30329,
+    "development": 6478
+  },
+  "n_complete_guide_overlap": 36274,
+  "n_guide_rho_rows_full": 1219918,
+  "eligible_count_rows": 68037,
+  "sha256": "43b9ce91286e47b2bb9376f3b026daf8165fdb700485833863a66937845ced55",
+  "geo_files": {
+    "GSE284018_phenotypes2022.txt.gz": "4b9a8c7e817723549bb13f21542a69e341fb2966b112ea59b1b104dba118999a",
+    "GSE284018_read_counts2022.txt.gz": "2b2b14f757adfb6f9a1fffe9850bbaf98696693922bd78f2fb37b9d3ed634842"
+  },
+  "evaluation_pairs_checked": 6486,
+  "target_guide_rebuild_max_error": {
+    "rho1": 2.220446049250313e-16,
+    "rho2": 2.220446049250313e-16
+  },
+  "train_test_overlap": 0
+}

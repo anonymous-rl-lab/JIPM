@@ -1,0 +1,82 @@
+{
+  "jipm_top3/inputs/truth_2022.csv.gz": {
+    "sha256": "16748b37f4bb7e848a9ac471b58e97d08b37f3de8fda494f7c50a1d1ce10eb33",
+    "codec": "gzip_xz",
+    "header": "1f8b08080000000002ff74727574685f323032322e63737600",
+    "level": 9,
+    "payload": "sources/top3/jipm_top3/inputs/truth_2022.csv.gz.xz",
+    "size": 151689,
+    "sync": true,
+    "trailer": "d07c0717cda10600"
+  },
+  "jipm_top3/inputs/truth_2023.csv.gz": {
+    "sha256": "b63742ecf7e16c3555dcabb2a75a0d111cd25bceb1e339b00aac9dd5b924fdde",
+    "codec": "gzip_xz",
+    "header": "1f8b08080000000002ff74727574685f323032332e63737600",
+    "level": 9,
+    "payload": "sources/top3/jipm_top3/inputs/truth_2023.csv.gz.xz",
+    "size": 146372,
+    "sync": true,
+    "trailer": "17c38e17f76c0600"
+  },
+  "jipm_top3/inputs/features_2022.csv.gz": {
+    "sha256": "e45510aa3320a1f009f1ea1873bf465e279b06a48f00597c90ee243b613623f1",
+    "codec": "gzip_xz",
+    "header": "1f8b08080000000002ff66656174757265735f323032322e63737600",
+    "level": 9,
+    "payload": "sources/top3/jipm_top3/inputs/features_2022.csv.gz.xz",
+    "size": 639688,
+    "sync": true,
+    "trailer": "bc04e49d0b302800"
+  },
+  "jipm_top3/inputs/features_2023.csv.gz": {
+    "sha256": "6cbf2682f20e430a35abc693d19dd999192283d4bfbd999b490463119994cea1",
+    "codec": "gzip_xz",
+    "header": "1f8b08080000000002ff66656174757265735f323032332e63737600",
+    "level": 9,
+    "payload": "sources/top3/jipm_top3/inputs/features_2023.csv.gz.xz",
+    "size": 615834,
+    "sync": true,
+    "trailer": "8129451f12d42600"
+  },
+  "jipm_top3/results/scored_nominations.csv.gz": {
+    "sha256": "a20b944006f5090bc21b8c6ed3f8ed0af7d8753b4b4689832d9016258990eb8e",
+    "codec": "gzip_xz",
+    "header": "1f8b08080000000002ff73636f7265645f6e6f6d696e6174696f6e732e63737600",
+    "level": 9,
+    "payload": "sources/top3/jipm_top3/results/scored_nominations.csv.gz.xz",
+    "size": 151745,
+    "sync": true,
+    "trailer": "83ee7d38180f1800"
+  },
+  "jipm_top3/history/original_27.csv": {
+    "sha256": "978acd0b02612b1caa5b62ec99bd75bf27c87bc4d72a85eafc0d5d22ebb0f1c4",
+    "codec": "plain",
+    "payload": "sources/top3/jipm_top3/history/original_27.csv",
+    "size": 5178
+  },
+  "jipm_top3/inputs/provenance.md": {
+    "sha256": "f7ffb1028271f2a696a11642ea4b29a8ca7d24cd84527890ab44d15155eada78",
+    "codec": "plain",
+    "payload": "sources/top3/jipm_top3/inputs/provenance.md",
+    "size": 3404
+  },
+  "jipm_top3/inputs/receipt.json": {
+    "sha256": "532b5799205e353a18a920cec307916f253e2020b007cb08fc1cc49e240f0589",
+    "codec": "plain",
+    "payload": "sources/top3/jipm_top3/inputs/receipt.json",
+    "size": 1027
+  },
+  "jipm_top3/PROTOCOL.md": {
+    "sha256": "11657d11e585f49d2591093839d4e6a14ded2eb0daaba80f7113e798d64f36ce",
+    "codec": "plain",
+    "payload": "sources/top3/jipm_top3/PROTOCOL.md",
+    "size": 3815
+  },
+  "u42/partners/results/inputs/partner_singles.csv": {
+    "sha256": "59075ceff0cced8197536395ab75c75743405bc13158086c067e3f779ad4352d",
+    "codec": "plain",
+    "payload": "sources/selection/u42/partners/results/inputs/partner_singles.csv",
+    "size": 54194
+  }
+}

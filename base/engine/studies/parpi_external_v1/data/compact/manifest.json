@@ -1,0 +1,28 @@
+{
+  "affine_dictionary_columns": 4,
+  "codec_sources": {
+    "code/compact_evidence.py": "800d95895e7b733f014e51c31ea77efc3a0eff6fceee02958b6aa291c24d3375",
+    "code/compact_evidence_v2.py": "2e80281ec7667bc4b9e25fb6c91ea054954d9e868ab4cfdd87a90b64135669ed",
+    "code/compact_target_tables.py": "4c7e45bccb7cab87e61e649db408ab0fd082206eabee8e55913a8cda85ffa4cb"
+  },
+  "decoder": "code/compact_evidence_v2.py",
+  "files": {
+    "metadata.json.xz": {
+      "bytes": 945344,
+      "sha256": "a1ef69715a70ee6bba0f5c190887af1e100c4308759c5e194cf3aa8ad72e991f"
+    },
+    "predictions.bin.xz": {
+      "bytes": 5650568,
+      "sha256": "907c68e065f5b01fcaf932fa3f9b87bd45549dda83c9d54c6b3e8b032712757b"
+    }
+  },
+  "format": "PARPi exact CSV ledger v2",
+  "jobs": 4,
+  "lowrank_dictionary_columns": 24,
+  "models_per_job": 14,
+  "precision": "Exact original ten CSV byte streams and binary64 values; all groups, models, directions and rows retained",
+  "prediction_files": 8,
+  "prediction_rows": 1714188,
+  "predictor": "separate_binary64_rank_loop_taylor18_v1",
+  "unique_numeric_columns": 51
+}

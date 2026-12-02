@@ -1,0 +1,11 @@
+{
+  "source_archive": "JIPM_ATR_Parent_Holdout_Reproduction.zip",
+  "source_sha256": "7f5f5c27a584fc8d3ce2d51b42aba767da203b8417da563acef2a479296cfb77",
+  "replay_generated_in_work_directory": [
+    "results/paired_ledger.tsv.gz"
+  ],
+  "replay_checksums": "results/replay_checksums.json",
+  "sealed_predictions": "sealed/fits_and_targets.npz",
+  "shared_input": "../../base/trio/atr/",
+  "regenerated_by_splits": "prepared/protocol/splits"
+}

@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14",
+  "source": "v12 prepared predictor and train/development input tables; identifiers and SHA256 in inventory",
+  "assay": "GSE284018; two batch-specific screens",
+  "preprocessing": "native v12; original coordinates, float precision and frozen source files retained",
+  "shared_input": "One identical RNA matrix and one identical quality table for both batches",
+  "training_target_columns": [
+    "rep1_target",
+    "rep2_target"
+  ]
+}

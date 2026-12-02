@@ -1,0 +1,11 @@
+{
+  "year": 2022,
+  "input_rep": 1,
+  "seed": 20281128,
+  "pairs": 6486,
+  "query_targets_read": false,
+  "max_absolute_prediction_difference": 8.241407556397462e-12,
+  "mean_absolute_prediction_difference": 7.61939454552519e-13,
+  "native_solver_residual": 1.5802724444181867e-16,
+  "native_basis_to_landmark_replay_max_abs": 5.362710275846894e-12
+}

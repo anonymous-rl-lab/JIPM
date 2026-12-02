@@ -1,0 +1,4 @@
+condition,parent_1,parent_2,P_1,P_2,D_1,D_2
+Recorded correspondence,A,B,1,-1,1,-1
+Both sources reversed,B,A,-1,1,-1,1
+RNA alone reversed,A,B,-1,1,1,-1

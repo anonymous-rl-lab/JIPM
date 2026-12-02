@@ -1,0 +1,9 @@
+{
+  "all_scored_slots.csv.gz": "c166506451513a20e3f5b1cbc27029a126dafcaad2acc44b44fc3ca90de72b36",
+  "anchor_sensitivity.csv": "c38ebc0585f2c35bc26b93610a1849d0a66dc5013f7c0c723325c79ab86b7db6",
+  "constraint_ceiling_summary.csv": "5f06a18a0d9d8a0d5864e1551df9d28eb7fd7c7208ed551e44efdff8b14857d1",
+  "paired_summary.csv": "697a781c472c0cebdce08fc4156cb8cd0860f185a0593bbeaaf20ef67431ce83",
+  "shortlist_candidate_evidence.csv.gz": "e8a974972f6bec40024d36bc9e21880a0ec69ad83060645f9248794a1a3f6ed5",
+  "within_188_summary.csv": "14482a76638747bb982c979da552c47ca1f369c23a96abdb8f196833d84a6bd6",
+  "within_disagreement_opportunities.csv": "634f8fd2116a530673b5db6cd86feb0399cb33bfe6caa7021f3f750c774ca314"
+}

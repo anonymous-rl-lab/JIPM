@@ -1,0 +1,14 @@
+{
+  "year": 2023,
+  "rep": 1,
+  "seed": 20281130,
+  "train": 35408,
+  "test": 6258,
+  "f_error": 1.4175327578413999e-11,
+  "crossed_reencoded_kernel_error": 0.0,
+  "representation_swapped_test_rows": 6258,
+  "untouched_phenotype_rows": 65399,
+  "ridge_residual": 1.9410707190766582e-16,
+  "target_read": false,
+  "sha256": "f686fcd9e7f484048ce86f15d4ea793c344905f709d0ca4cf4f54985c15f74a2"
+}

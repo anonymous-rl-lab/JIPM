@@ -1,0 +1,30 @@
+{
+  "edition": "v36",
+  "repository_mirror": {
+    "url": "https://anonymous.4open.science/r/PaD-6F27",
+    "service": "anonymous.4open.science",
+    "role": "experiment repository, anonymous review mirror (files only; no commit history or hosting account)",
+    "contents_independently_downloaded_for_this_revision": false
+  },
+  "python_toolkit": {
+    "distribution": "pad-causal",
+    "version": "0.1.1",
+    "location": "bundled wheel inside the mirrored repository",
+    "wheel": "tools/pad_causal-0.1.1-py3-none-any.whl",
+    "wheel_sha256": "78537382c4756926285a8265c0d971b02d7b8c84340065c55a56980f11df200f",
+    "install": "python -m pip install ./tools/pad_causal-0.1.1-py3-none-any.whl",
+    "import_module": "pad_causal",
+    "role": "reusable learning rule on prepared evidence; not a benchmark archive"
+  },
+  "included_materials": {
+    "experiments/": "prepared source-analysis inputs, refitting code, original prediction ledgers and fixed-prediction statistic generators",
+    "evidence/": "compact simulation, measured-panel, baseline and development evidence",
+    "verification/": "numerical reproduction, preserved-science, claim and export checks"
+  },
+  "manuscript_release_policy": {
+    "repository_publication_entry": "anonymous mirror only; no archive DOI, package-index page or named hosting account is cited during review",
+    "public_software_identifiers": "none until the camera-ready version",
+    "author_byline": "anonymous",
+    "linked_page_anonymity": "the mirror service withholds commit history and account identity; not certified by local file screening"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "release": "v17",
+  "paper": "v52",
+  "status": "PASS",
+  "procedure": "An isolated copy of v16 with the same frozen inputs and numerical study code was prepared with the repository entry point (61 original file digests matched). v17 changed the PARPi materialization step from hard links to copies; preflight, reseal, independent audit and editable-output isolation were tested again after installing this change in the prepared checkout. Both revised ATR module manifests and the v17 nominations summary entry point were checked there. The companion claim-by-claim test ran directly on v17.",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0"
+  },
+  "commands": [
+    {
+      "command": "python reproduce.py atr-correspondence score --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "analysis/final/gate.json": "a49ef902753aa13cf37a0f7b4fc853155de8526eac8a01adead160ae49dd567e",
+        "analysis/primary/effects.csv": "7519702d6d8d988976a57fd2c1be06bddd8e2747ada844a41cc3528c77921c2a",
+        "analysis/fair/effects.csv": "7519702d6d8d988976a57fd2c1be06bddd8e2747ada844a41cc3528c77921c2a"
+      }
+    },
+    {
+      "command": "python reproduce.py atr-coverage replay --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "results/scoring_receipt.json": "afdd6be01b1584af1319bd344ac26b6c255c206810fd859aec603389027b938b",
+        "results/paired_ledger.tsv.gz": "8e075166dd86df4324f08b0422b0f607cd8c7bde0d893c155603718da4f80353"
+      }
+    },
+    {
+      "command": "python reproduce.py atr-coverage splits --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "split_isolation.json": "5fbc62bc59d4c91c4427151b299673394eeaeae5b4e014346875b4e444a9ee44",
+        "splits/split_lock.json": "41fca58f6fafb1465b62e858b916856833a6bea34991e2855870422a3c5486ce"
+      }
+    },
+    {
+      "command": "python reproduce.py atr-identity replay --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "results/budget.json": "abf854c8499c34799d879c1603e8cd8f64a8829d0dfa8d227076cf916cf79616",
+        "results/independent_residuals.json": "7b4b0c756510754b2a335a6ddf42fb08923e3e2768524434c12cec701399c932",
+        "results/reference_check.json": "32bfec3286e5cc7d969d2d08a22081ccbeb8873cfa5645d69880a7f9f36697e8"
+      }
+    },
+    {
+      "command": "python reproduce.py atr-identity sample --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "sample_validation.json": "dff10a47da120489b16658f41250c4d5a8f9f578869c71709b69f11362cbcb98"
+      }
+    },
+    {
+      "command": "python reproduce.py parpi-correspondence replay --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "score/summary.csv": "97ced297f8100a15a1e5b6ad5d983a6d01c74968a5236fd2640ae70de8c15cbf",
+        "score/pair_ledger.csv.gz": "cb39c181620b9900f8f7a053594ee3774ee881e5e1c724edeb85a6a368dc5ef6",
+        "score/top_changes.csv": "3d51a76d81fb4b87adb8d8e8ea2c0e851d5618cb116e50a48e85bf70ab021fe9"
+      }
+    },
+    {
+      "command": "python reproduce.py parpi-correspondence audit --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "independent_audit.json": "a65c46ecf0ee16579ffa967b74328eb23fd02a2ab65f999e82272ddc4cb08144"
+      }
+    },
+    {
+      "command": "python reproduce.py parpi-correspondence preflight --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "observed_preflight.json": "d020788b069d21750ca3921a0fbf8eb697fb8399bb6312ccb92e5ae818c6fa19"
+      }
+    },
+    {
+      "command": "python reproduce.py parpi-correspondence reseal --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "fit/seal/predictions.csv.gz": "14ca6fc9a19ca03ddea7ef379446435ac7b367ee2b4a032b82e6568a9f273998",
+        "fit/seal/prediction_seal.json": "d952bbdc8a9a86a3dd169ca5c0227ab9c9fddeb7fec6439a31a7abcf693fc989"
+      }
+    },
+    {
+      "command": "python reproduce.py nominations all --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "full/evaluations/score_receipt.json": "e0d74faccaa52e42a434ad18ba3b0cbe9aba9fded18fde6b3252641d63dffba7",
+        "full/source_isolation_replay.json": "e8d40c1146f45e570caad824d28612cb7961f3a29e4257e98aaea93f6ccab72d",
+        "nomination_summary.csv": "e64840ee018b81fbdd5ea3481f3e0bf698d69b7a12ced1252af39d5329a1753d"
+      }
+    },
+    {
+      "command": "python reproduce.py nominations scores --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "nomination_summary.csv": "e64840ee018b81fbdd5ea3481f3e0bf698d69b7a12ced1252af39d5329a1753d"
+      }
+    },
+    {
+      "command": "python reproduce.py nominations summary --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "nomination_summary.csv": "e64840ee018b81fbdd5ea3481f3e0bf698d69b7a12ced1252af39d5329a1753d"
+      }
+    },
+    {
+      "command": "python reproduce.py diagnostics --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "within_screen.tsv": "59eefcc7eba0b75d22984e78966eb34b316e211b650da6389b0d2549d7eb0454",
+        "cross_year.tsv": "76a985595ae14cfffda9f4da07ee3cc9fa02c37ac3b414aaa4d5d832fba17c3b"
+      }
+    },
+    {
+      "command": "python reproduce.py overlap --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "pairs_absent_from_ATR.csv": "cb3a2c3d0241798f40531ea1a00768d7488b4850217335b4cd8be2d130bdbdea"
+      }
+    },
+    {
+      "command": "python reproduce.py concordance --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "atr_repeat_concordance.tsv": "13b9b95ddd0cf31b8a9f7b49f1009be22334c8519b66da3ede64a68477e8ce7e",
+        "atr_repeat_pair_gains.tsv": "a3af9d6a1485c0cbfb88e986c1657d8be6c1215d1d4f1fe9b64089030eb276d5"
+      }
+    },
+    {
+      "command": "python reproduce.py insights --out <fresh-directory>",
+      "exit_status": 0,
+      "output_sha256": {
+        "score_verification.json": "92a671d2151f890930d73101b6d47a674c9e02b356c8153cc5c41ebe84eca1a2"
+      }
+    },
+    {
+      "command": "python studies/atr_identity/reproduce.py verify",
+      "exit_status": 0
+    },
+    {
+      "command": "python studies/atr_parent_holdout/reproduce.py verify",
+      "exit_status": 0
+    }
+  ],
+  "installation_isolation_regression": {
+    "materialized_file_instances": 10,
+    "output_mutation_changes_source": false,
+    "all_source_output_bytes_identical_initially": true
+  },
+  "validation_scope": {
+    "ATR_identity": "Replayed all released permutations and refit one entire two-arm outer fold from native data (72 inner losses and 6300 forecasts).",
+    "ATR_coverage": "Replayed all 249168 forecasts, verified the 20764-row paired ledger and independently rebuilt six locked supervised splits.",
+    "ATR_correspondence": "Replayed both kernels and their advance rule. Primary and equal-budget fit outputs were rescored.",
+    "PARPi_correspondence": "Rebuilt predictions from all 12 stored seed fits and independently audited the measured outcomes, predictor-only folds and test memberships.",
+    "PARPi_nominations": "Refit the study models via nominations all and checked 38 prediction-stage and 15 scoring-stage file hashes. Also rescored the five frozen nomination files and checked the 15 derived outputs.",
+    "full_training_not_executed": [
+      "ATR identity all-fold refit",
+      "ATR covered/held-out parent all-fold refit",
+      "ATR correspondence primary or equal-budget all-fold kernel refits",
+      "PARPi correspondence train all 12 seeds from original inputs"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "2023": {
+    "all_eligible": 65399,
+    "warm": 6258,
+    "warm_with_official_labels": 6258,
+    "warm_overlap_all_constructs": 6112,
+    "warm_official_construct_hist": {
+      "3": 5,
+      "4": 84,
+      "5": 106,
+      "6": 272,
+      "7": 642,
+      "8": 5149
+    }
+  },
+  "2022": {
+    "all_eligible": 68037,
+    "warm": 6486,
+    "warm_with_official_labels": 6486,
+    "warm_overlap_all_constructs": 6392,
+    "warm_official_construct_hist": {
+      "4": 63,
+      "5": 76,
+      "6": 137,
+      "7": 330,
+      "8": 5880
+    }
+  }
+}

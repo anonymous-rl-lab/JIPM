@@ -1,0 +1,10 @@
+reference,factor,broken,repaired,net
+end_all_best,factor_differs_by_repeat,1,2,1
+end_all_best,midpoint_side,8,8,0
+end_all_best,parent_order,4,3,-1
+tm_legacy_add,factor_differs_by_repeat,3,10,7
+tm_legacy_add,midpoint_side,3,28,25
+tm_legacy_add,parent_order,6,7,1
+tm_legacy_simple,factor_differs_by_repeat,4,12,8
+tm_legacy_simple,midpoint_side,4,26,22
+tm_legacy_simple,parent_order,9,10,1

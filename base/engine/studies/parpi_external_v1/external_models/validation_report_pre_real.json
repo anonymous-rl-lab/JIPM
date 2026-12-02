@@ -1,0 +1,21 @@
+{
+  "scope": "synthetic implementation verification only; no real-data files read",
+  "checks": {
+    "gradient_bias_False": {
+      "max_abs_error": 1.3186273406518012e-08,
+      "relative_l2_error": 7.1419827428946e-10
+    },
+    "gradient_bias_True": {
+      "max_abs_error": 1.8921556321771504e-08,
+      "relative_l2_error": 1.0448106247510619e-09
+    },
+    "masked_backing_values_invariant": true,
+    "ngmc_wrapper_matches_upstream_core_max_abs_diff": 0.0,
+    "frozen_coefficients_and_serialization_exact": true,
+    "asymmetric_mask_rejected": true,
+    "unchanged_ngmc_class_sha256": "2bdae2902a9634ed7c0b5aeaa1772d5c55fb81b85b1a3917a3135f2af8984e08"
+  },
+  "all_checks_passed": true,
+  "numpy_version": "2.3.5",
+  "scipy_version": "1.17.0"
+}

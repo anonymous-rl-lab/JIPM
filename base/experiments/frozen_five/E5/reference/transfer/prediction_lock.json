@@ -1,0 +1,31 @@
+{
+  "base": "Frozen historical 99 statistical rule, trained with original development labels",
+  "query": 92,
+  "train_rows": 280,
+  "train_unordered_pairs": 228,
+  "train_genes": 39,
+  "eligible_both_labeled_training_pairs": 52,
+  "learned_gain": 1.0,
+  "ridge": 0.3,
+  "max_abs_original_36_vs_extended_p_coordinates": 3.3306690738754696e-16,
+  "pair_overlap_training": 0,
+  "union_36_test_genes_overlap_training": 0,
+  "56_query_with_exactly_one_training_gene": 56,
+  "paired_in_earlier_static144": 92,
+  "current_query_labels_passed_to_fit": 0,
+  "input_sha256": {
+    "hsp12_56/inputs/train.csv": "7908543494330b7bacf13c34fde8b0b5d418fcd9f2878831f092347e2f85262e",
+    "hsp12_56/inputs/pairs.csv": "06f809f62fd407f0e90c757e86e9f78d705fbeee473bd635048b4c3103936b18",
+    "hsp12_56/inputs/phenotypes.csv": "7852dfcc81d16dd6ff46a6be758c88f77f6edb06f49014ae69dfaaeb26234a29",
+    "hsp12_56/inputs/expression.npz": "b49163f05beebd0a1b96ce447442e31b66b9a95b636d45d67272dcfb6d8d02fb",
+    "hsp12_36/inputs/test_pairs.csv": "715338372bdb5ee614746e9179acb1cbf1a07de252d5a896076447e08e9322d6",
+    "hsp12_36/inputs/expression.npz": "34d81ce1d10c357e46ab103ddb1c55bce4b835b3d548a9e96f8ca1f560edd8d2",
+    "hsp12_36/inputs/phenotype.csv": "d53a49626d87b0df4cf8a2407c4d920f67dd28a78d6890089300d6945e66c96f"
+  },
+  "frozen_component_sha256": {
+    "archive/fit.py": "9152944ec64a051debfd4fb729d4826d84fd7db73b72ee01282513d49809b3db",
+    "archive/upstream/fit_pad.py": "3ae9481eeac3009c8682cdac50b949479793af954f369a372bcce0c9511a6651",
+    "paired_objectives.py": "21cbb95f6e74e3146d08ccd7b19e62bc42e1a10c5210f76090cee57dbd367b95"
+  },
+  "forecast_sha256": "9e76e8d8872c1262b88ece0254b3eb145eae69a3dddcb617498178ad7a5cdf9b"
+}

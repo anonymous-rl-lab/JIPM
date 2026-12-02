@@ -1,0 +1,38 @@
+{
+  "scoring_unit": "same held-out pair, pooled once per direction",
+  "directions": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "coverage": [
+    "seen",
+    "unseen"
+  ],
+  "mapping": [
+    "real",
+    "perm01",
+    "perm02",
+    "perm03",
+    "perm04",
+    "perm05"
+  ],
+  "n_pairs": 5191,
+  "n_parents": 178,
+  "block_pair_counts": [
+    1711,
+    1710,
+    1770
+  ],
+  "node_draws": 2000,
+  "node_seed": 20261130,
+  "archive_sha256": "781240380fccc887956bd7d3ee9d1e3bf80713c41f0742abb423829f4b049b14",
+  "max_orthogonality_error": 2.1649348980190553e-14,
+  "max_projection_energy_error": 5.828670879282072e-16,
+  "max_ledger_reconciliation_error": 3.443426099813962e-16
+}
