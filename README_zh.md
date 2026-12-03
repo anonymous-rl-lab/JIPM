@@ -1,6 +1,18 @@
-# PaD First · JIPM v52 复现代码 v17
+# JIPM v0.1.1 · 论文 v52.1 复现代码
 
 论文题目为 *When joint interpretation improves prediction from paired perturbation measurements*。按主图或 SI 章节查找实验，用[图与章节索引](paper/paper_index.tsv)。按表号查找证据，用[补充表 S1–S99 索引](paper/si_table_index.tsv)。核对论文 SourceData 的原始文件，用[47 个来源成员对照表](paper/source_crosswalk.tsv)。本次变更、数字核验和复现范围见[中文审计报告](AUDIT_zh.md)。
+
+## 软件引用与安装
+
+[GitHub 仓库](https://github.com/anonymous-rl-lab/JIPM)提供源码、版本历史和使用说明。论文 v52.1 对应 [GitHub 发布版 v0.1.1](https://github.com/anonymous-rl-lab/JIPM/releases/tag/v0.1.1)。引用该版本时请使用 [Zenodo 软件归档 DOI 10.5281/zenodo.24764515](https://doi.org/10.5281/zenodo.24764515)，也可下载 [BibTeX 引用条目](CITATION.bib)。
+
+从 [PyPI](https://pypi.org/project/jipm/0.1.1/) 安装论文使用的软件包，请运行以下命令。
+
+```bash
+python -m pip install jipm==0.1.1
+```
+
+以下复现实验所需的输入文件和研究脚本随 GitHub 发布版提供。v17 是这套复现代码的内部编号，原审计使用论文 v52 作为基线。论文 v52.1 沿用了该审计核对的图件和数值源文件。复现命令中的 v15 指原始工作流程。
 
 ## 首次使用
 
@@ -30,7 +42,7 @@ python reproduce.py records simulate --out ../jipm-reference-simulation
 | SI S16 原生提名与 S17 校正提名 | `base parpi`，或 `parpi-supplement all` | 前者计算 S16 校准后提名，后者重新拟合 S17 排名校正并核对候选选择 |
 | ATR 的 RNA、亲本留出与亲本对应关系 | `atr-identity replay`、`atr-parent-holdout replay`、`atr-correspondence score` | 逐项重评分。对相应模块使用 `refit` 可重估参数 |
 | PARPi 的亲本对应关系 | `parpi-correspondence replay` 或 `reseal` | 重评分或从封存的各随机种子拟合状态重建预测 |
-| 当前运行支持的全部选项 | `list` | 包括与 v52 SI 相符的命令及兼容简写 |
+| 当前运行支持的全部选项 | `list` | 包括 SI S18 的复现命令及兼容简写 |
 
 表中参数接在 `python reproduce.py` 之后。各科学命令末尾加 `--out ../新目录`，SI 使用的 `--work` 同样有效。复现精度、封存预测和外部适配器完整重训的条件见[英文使用说明](README.md)与[运行记录](audit/scientific_alignment_runs.json)。
 

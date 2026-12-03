@@ -1,9 +1,21 @@
 # Joint Interpretation of Perturbation Measurements
 
-**Code release v17 for manuscript v52**  
+**Software release v0.1.1 for manuscript v52.1**  
 *When joint interpretation improves prediction from paired perturbation measurements*
 
 Use the [figure and section index](paper/paper_index.tsv), [99-table supplement index](paper/si_table_index.tsv), and [source crosswalk](paper/source_crosswalk.tsv) to trace a result to its data and analysis. See the [Chinese guide](README_zh.md) and [v16-to-v17 audit](AUDIT_zh.md) for the release changes and evidence.
+
+## Cite and install JIPM
+
+Use the [GitHub repository](https://github.com/anonymous-rl-lab/JIPM) for source code, version history and instructions. The [v0.1.1 release](https://github.com/anonymous-rl-lab/JIPM/releases/tag/v0.1.1) identifies the source used in the paper. Cite its [Zenodo archive](https://doi.org/10.5281/zenodo.24764515) when reporting results obtained with this version. A [BibTeX entry](CITATION.bib) is available.
+
+To install the [Python package from PyPI](https://pypi.org/project/jipm/0.1.1/), run the following command.
+
+```bash
+python -m pip install jipm==0.1.1
+```
+
+The study-specific inputs and reproduction commands below are distributed in the GitHub release.
 
 ## Run from a clean checkout
 
@@ -40,6 +52,6 @@ The table gives arguments following `python reproduce.py`. Append `--out ../uniq
 
 ## Sources, versions and scope
 
-The v52 Methods and SI cite historical code release v15. This distribution was built from v16 and checked against the supplied v52 paper. The S18 command spellings and v16 short names are both accepted. In v17 the aggregate base receipt is `verification.json` in the requested output directory. The five-study and eight-study runs also write the S18-compatible `V12_REPLAY_REPORT.json`. Per-study outputs are under its named subdirectory, for example `../fong-run/fong/` for `base fong --out ../fong-run`. Compile the manuscript and SI with `build_paper.py` in the separate v52 paper package.
+The public release v0.1.1 corresponds to internal reproduction bundle v17. The v17 audit used manuscript v52 as its baseline. Manuscript v52.1 cites this software release and retains the figures and numerical source files used in that audit. The v15 identifiers in the reproduction instructions refer to the original workflows. The S18 command spellings and v16 short names are both accepted. In v17 the aggregate base receipt is `verification.json` in the requested output directory. The five-study and eight-study runs also write the S18-compatible `V12_REPLAY_REPORT.json`. Per-study outputs are under its named subdirectory, for example `../fong-run/fong/` for `base fong --out ../fong-run`. Compile the manuscript and SI with `build_paper.py` in the separate v52.1 paper package.
 
 [Manuscript and code archive hashes](paper/source_archives.json) and the [historical supplement records](audit/supplement_sources.tsv) identify the inputs. [Base execution results](audit/base_validation_v17.json) and [expanded-study results](audit/scientific_alignment_runs.json) identify the fits, frozen-state replays, and measurement-level checks performed for this release. Some historical comparisons depend on released predictions or coefficients. Re-estimation of the original external PARPi adapters requires upstream files specified in [FULL_REFIT.md](base/engine/studies/parpi_external_v1/docs/FULL_REFIT.md). Third-party notices and citation guidance are in [NOTICE.md](NOTICE.md).
